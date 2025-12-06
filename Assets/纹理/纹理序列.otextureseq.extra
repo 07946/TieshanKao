@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "28679cb3-850b-c567-1bd7-8b78def9d29b",
+      "b": ""
+    },
+    "extraType": "ResItemTextureSequence",
+    "name": "纹理序列",
+    "expandInPanel": false,
+    "objGuid": "",
+    "rttiType": "TextureSequence",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "premultiplyAlpha": false,
+    "compressionType": 1,
+    "quality": 0,
+    "maxResolution": 256
+  }
+]

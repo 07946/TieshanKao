@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "148bfcf1-5e7e-60d8-61fc-4545fb0fccf6",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "音频",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

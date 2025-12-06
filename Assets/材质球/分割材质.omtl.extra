@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "8e0ce4ff-21a5-4294-93a3-e683f8a30cc4",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "分割材质",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.6.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "resourceFilePath": "/Applications/Douyin AR.app/Contents/Resources/BuiltinResource/InternalPlugins/Segmentation/PluginResource/materials/Default_Segmentation_Material.omtl",
+    "skinObjGuid": "Guid(12773967830360878658, 10158795199048806837)",
+    "references": [
+      {
+        "propertyName": "_SegTex",
+        "guid": "307bb645-1323-437e-26b2-6909125819d4"
+      },
+      {
+        "propertyName": "_MainTex",
+        "guid": "00000000-0000-0000-0000-000000001544"
+      }
+    ],
+    "currAuslVersion": "1.0.0"
+  }
+]

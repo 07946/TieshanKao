@@ -1,0 +1,1 @@
+let BaseNode=require("../Utils/BaseNode").BaseNode,APJS=require("../../../amazingpro"),clamp=require("../Utils/GraphHelper").clamp;class CGAppendString extends BaseNode{constructor(){super()}getOutput(){let t="";for(let e=0;e<this.inputs.length;e++)null!=this.inputs[e]()&&(t=t.concat(this.inputs[e]()));return this.outputs[0]=t}}exports.CGAppendString=CGAppendString;

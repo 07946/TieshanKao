@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "5d578d58-4bfb-343f-5125-c2219e05f2f6",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "动画纹理",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

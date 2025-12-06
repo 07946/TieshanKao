@@ -1,0 +1,1 @@
+let APJS=require("../../../amazingpro"),BaseNode=require("../Utils/BaseNode").BaseNode;class CGArrayInfo extends BaseNode{constructor(){super()}getOutput(){var e=this.inputs[0]();return null==e?0:e.length}}exports.CGArrayInfo=CGArrayInfo;

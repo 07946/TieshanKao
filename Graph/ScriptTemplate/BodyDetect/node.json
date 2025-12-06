@@ -1,0 +1,63 @@
+{
+	"name": "Body Detection",
+	"id": "231D4B9C-F4D9-A416-39EA-26B40C60E72D",
+	"inputs": [],
+	"outputs": [
+		{
+			"name": "Begin",
+			"type": "Pulse",
+			"description": "Execute the next node when any part of the body is detected",
+			"displayType": "Exec",
+			"nameKey": "graph_body_detection_output_begin",
+			"descriptionKey": "graph_body_detection_output_begin_description",
+			"displayTypeKey": "graph_type_exec"
+		},
+		{
+			"name": "Stay",
+			"type": "Pulse",
+			"description": "Keep executing the next node when the body stays in the scene",
+			"displayType": "Exec",
+			"nameKey": "graph_body_detection_output_stay",
+			"descriptionKey": "graph_body_detection_output_stay_description",
+			"displayTypeKey": "graph_type_exec"
+		},
+		{
+			"name": "End",
+			"description": "Execute the next node when the body disappeared",
+			"type": "Pulse",
+			"displayType": "Exec",
+			"nameKey": "graph_body_detection_output_end",
+			"descriptionKey": "graph_body_detection_output_end_description",
+			"displayTypeKey": "graph_type_exec"
+		},
+		{
+			"name": "None",
+			"description": "Keep executing the next node when nobody is detected",
+			"type": "Pulse",
+			"displayType": "Exec",
+			"nameKey": "graph_body_detection_output_none",
+			"descriptionKey": "graph_body_detection_output_none_description",
+			"displayTypeKey": "graph_type_exec"
+		}
+	],
+	"js": "CGBodyDetect.js",
+	"category": "Body",
+	"nodeEvent": [
+		"onUpdate",
+		"resetOnRecord"
+	],
+	"description": "Detect body in the scene to create interacting effect.",
+	"graphAlgorithms": [
+		"avatar3d"
+	],
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"version": "1.0.2",
+	"onlineWebsite": "graph_body_detection_website",
+	"nameKey": "graph_body_detection_name",
+	"categoryKey": "graph_category_body",
+	"descriptionKey": "graph_body_detection_description"
+}

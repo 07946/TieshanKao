@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "21efaf4a-c364-a73d-75e0-39a69b3bae29",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "定时触发",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

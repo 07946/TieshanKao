@@ -1,0 +1,29 @@
+{
+	"name": "ParseJSONToVector2Array",
+	"id": "F8E3C98D-C7EE-1944-10F1-15006D03020F",
+	"inputs": [
+		{
+			"name": "JSON数据",
+			"type": "String",
+			"description": "输入关卡数据，格式为字符串：[{\"x\": 216, \"y\": 144}, {\"x\": 216, \"y\": 288}]",
+			"displayType": "String"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Vector2数组",
+			"type": "Array",
+			"generic": "Vector2f",
+			"description": "输出解析后的Vector2f数组",
+			"displayType": "{dataType} Array"
+		}
+	],
+	"productTypes": [
+		"EHD"
+	],
+	"showInLibrary":[],
+	"js": "ParseJSONToVector2Array.js",
+	"version": "1.0.0",
+	"category": "Utility",
+	"description": ""
+}

@@ -1,0 +1,165 @@
+[
+  {
+    "guid": {
+      "a": "ff1020f4-ee7c-b867-6078-8a130e4d7eb0",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "豆子",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "1.0.1",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "authorizationInfo": "",
+    "relatedResourceGuids": [
+      "1506677b-f1ec-dab7-5d15-1721872b147b"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "2b8b819f-f04c-4e76-e674-ba4ee89b814d",
+          "b": ""
+        },
+        "objGuid": "Guid(13061651222094897489, 16361228836184000178)",
+        "extraType": "Entity",
+        "name": "豆子",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_2D_foreground",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "667bbb46-eab8-4efd-9db6-ac4cf7080906",
+          "b": ""
+        },
+        "objGuid": "Guid(7008403530191821689, 2489582623980870794)",
+        "extraType": "ScreenTransform",
+        "name": "ScreenTransform",
+        "rttiType": "ScreenTransform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "linkageSize": 0,
+        "linkageScale": 0,
+        "inspectorUICtx": "{}"
+      },
+      {
+        "guid": {
+          "a": "26856f65-49e5-5a75-9182-260e218dc954",
+          "b": ""
+        },
+        "objGuid": "Guid(14790538728915785549, 1888643610270056623)",
+        "extraType": "Image",
+        "name": "Image",
+        "rttiType": "ImageRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "alphaNOPM": true,
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "sizeMode": 0,
+        "isScreenImage": true,
+        "drawMode": "Ellipse",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "inspectorUICtx": "{\"expanded\":true}"
+      },
+      {
+        "guid": {
+          "a": "4f3eb53a-626f-cdfd-df2d-0c1ceced39e1",
+          "b": ""
+        },
+        "objGuid": "Guid(3910347030288936000, 12681738619028552851)",
+        "extraType": "RigidBody2D",
+        "name": "RigidBody2D",
+        "rttiType": "RigidBody2D",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true
+      },
+      {
+        "guid": {
+          "a": "3bcd9e69-0143-97ac-137e-24c651210902",
+          "b": ""
+        },
+        "objGuid": "Guid(3048248082068355320, 135329072322238388)",
+        "extraType": "BoxCollider2D",
+        "name": "BoxCollider2D",
+        "rttiType": "BoxCollider2D",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true
+      }
+    ],
+    "effectNodeType": 6,
+    "dependencyData": [
+      {
+        "camData": {
+          "layerVisibleMask": "numbits:64; numblock:2; hexadecimal:0x0 1 ",
+          "far": 1000,
+          "near": 0.10000000149011612,
+          "clearColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "clearType": 2,
+          "fov": 60,
+          "alwaysClear": true,
+          "type": 1,
+          "renderOrder": 0,
+          "orthoHeight": 20,
+          "viewport": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "transformData": {
+          "localScale": [
+            1,
+            1,
+            1
+          ],
+          "localRotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "localPosition": [
+            0,
+            0,
+            40
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "guid": {
+      "a": "1506677b-f1ec-dab7-5d15-1721872b147b",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "豆子",
+    "expandInPanel": false,
+    "objGuid": "",
+    "rttiType": "Texture",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 1,
+    "quality": 0,
+    "maxResolution": 128,
+    "resourceFilePath": "/Users/haoshengli/Desktop/豆子.png"
+  }
+]

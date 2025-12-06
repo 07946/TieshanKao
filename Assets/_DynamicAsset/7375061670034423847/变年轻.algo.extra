@@ -1,0 +1,18 @@
+[
+  {
+    "guid": {
+      "a": "d81287f9-b296-b03e-2f52-664388337379",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "变年轻",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "AlgorithmAsset",
+    "authorizationInfo": "",
+    "resourceFilePath": "/Users/haoshengli/Library/Application Support/DouyinAR/package/7375061670034423847/变年轻.algo"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "cffb2591-412a-6999-8d98-2a2e5ecccd43",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "吃豆子",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "mccState": "SUCCESS",
+    "resourceFilePath": "/Users/haoshengli/Desktop/吃豆子.MP3"
+  }
+]

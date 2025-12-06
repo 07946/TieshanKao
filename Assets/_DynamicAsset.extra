@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "309bd51b-92af-887c-6f05-4796a0e20224",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "_DynamicAsset",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

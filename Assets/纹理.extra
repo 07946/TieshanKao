@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "dab98e6d-1fc8-b0ea-2a39-b790f421b36a",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "纹理",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "guid": {
+      "a": "307bb645-1323-437e-26b2-6909125819d4",
+      "b": ""
+    },
+    "extraType": "ResItemSegmentationTexture",
+    "name": "宠物抠图纹理",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "authorizationInfo": ""
+  }
+]

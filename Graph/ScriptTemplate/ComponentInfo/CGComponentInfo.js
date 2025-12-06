@@ -1,0 +1,1 @@
+let APJS=require("../../../amazingpro"),BaseNode=require("../Utils/BaseNode").BaseNode;class CGComponentInfo extends BaseNode{constructor(){super()}getOutput(e){var t=this.inputs[0]();if(t)switch(e){case 0:return t.getSceneObject();case 1:return t.getSceneObject()?t.getSceneObject().getComponent("Transform"):null;case 2:return t.enabled}}}exports.CGComponentInfo=CGComponentInfo;

@@ -1,0 +1,29 @@
+{
+	"name": "ParseJSONToVector2Array2",
+	"id": "47643561-1083-E51D-70B0-EB9E83EC8353",
+	"description": "将字符串输入转换为数值输出的节点",
+	"category": "Conversion",
+	"inputs": [
+		{
+			"name": "JSON数据",
+			"type": "String",
+			"description": "输入关卡数据，格式为字符串：[{\"x\": 216, \"y\": 144}, {\"x\": 216, \"y\": 288}]",
+			"displayType": "String"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Vector2数组",
+			"type": "Array",
+			"generic": "Vector2f",
+			"description": "输出解析后的Vector2f数组",
+			"displayType": "{dataType} Array"
+		}
+	],
+	"productTypes": [
+		"EHD"
+	],
+	"showInLibrary": [],
+	"js": "ParseJSONToVector2Array2.js",
+	"version": "1.0.0"
+}

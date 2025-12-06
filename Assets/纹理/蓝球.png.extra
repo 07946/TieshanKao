@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "fdb91066-8261-f947-4d77-3f408df4fe0c",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "蓝球",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\博弈论游戏\\蓝球.png"
+  }
+]

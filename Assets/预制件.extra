@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "540945ad-679b-348e-5dc4-07aba988ee4a",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "预制件",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

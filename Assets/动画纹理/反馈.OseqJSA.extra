@@ -1,0 +1,17 @@
+[
+  {
+    "guid": {
+      "a": "7aae39de-3b5f-4d4a-24cb-03fb93a47b63",
+      "b": ""
+    },
+    "extraType": "ResItemAnimatedTexture",
+    "name": "反馈",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "authorizationInfo": ""
+  }
+]

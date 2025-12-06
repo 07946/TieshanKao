@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "e834975e-8b3d-2bab-6da6-0381566719b4",
+      "b": ""
+    },
+    "extraType": "ResItemVSSubgraph",
+    "name": "归一化坐标转换2D坐标",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": "",
+    "assetPackageID": "7391784726958374948",
+    "resourceFilePath": "/Users/haoshengli/Library/Application Support/DouyinAR/package/7391784726958374948/归一化坐标转换2D坐标.ssubgraph",
+    "combinedWithNodeLibary": true,
+    "assetID": "7391784726958374948"
+  }
+]

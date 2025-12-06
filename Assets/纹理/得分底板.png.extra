@@ -1,0 +1,28 @@
+[
+  {
+    "guid": {
+      "a": "7a9543e4-ba3b-74b6-46a2-02c98cfe0448",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "得分底板",
+    "expandInPanel": false,
+    "objGuid": "",
+    "rttiType": "Texture",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 1,
+    "quality": 0,
+    "maxResolution": 256,
+    "resourceFilePath": "/Users/haoshengli/Desktop/得分底板.png"
+  }
+]

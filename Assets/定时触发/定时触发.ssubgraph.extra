@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "24f374ee-8c4a-92bd-565e-6d16ab25a1fd",
+      "b": ""
+    },
+    "extraType": "ResItemVSSubgraph",
+    "name": "定时触发",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": "",
+    "assetPackageID": "7391783562971922451",
+    "resourceFilePath": "/Users/haoshengli/Library/Application Support/DouyinAR/package/7391783562971922451/定时触发.ssubgraph",
+    "combinedWithNodeLibary": true,
+    "assetID": "7391783562971922451"
+  }
+]

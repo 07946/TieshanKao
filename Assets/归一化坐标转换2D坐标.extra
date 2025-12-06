@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "2620fc77-89b2-557c-448e-1c923af14f28",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "归一化坐标转换2D坐标",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "f2daa770-1f24-7648-0a9d-a3f4ad396835",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "播放反馈动效",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

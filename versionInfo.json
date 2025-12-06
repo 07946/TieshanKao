@@ -1,0 +1,15 @@
+{
+  "version": "4.9.0",
+  "handlers": {
+    "ComponentsCompatibilityHandler": {
+      "Transform": "2f91ec751391c0d8b5d698e286f891ed",
+      "Camera": "6c15527321cd6d2f396f968d191a3dd0",
+      "EffectNode": "6bc7cd5b83ea8f776f325b41e995f88d",
+      "ScreenTransform": "c1409ba5f1ba1ade7da4588e253e7595",
+      "TextJS": "2abd1587a391a532dc50e2d8a70a75ef",
+      "Image": "b30d53f52e514701723dd278432eefc1",
+      "GameRankingListJS": "fb532e50604b1580af06cdea3c354e07",
+      "BoxCollider2D": "f878cc5f1fff9b3079f373ddc3163c94"
+    }
+  }
+}

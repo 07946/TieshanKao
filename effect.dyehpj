@@ -1,6 +1,6 @@
 {
   "name": "动感吃豆人",
-  "lastModified": "Sat, 06 Dec 2025 11:43:38 GMT",
+  "lastModified": "Sun, 07 Dec 2025 14:56:36 GMT",
   "version": "7.5.1",
   "internalVersion": "4.0.0",
   "toolName": "Douyin AR",
@@ -77,19 +77,21 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 34746866616,
-  "durationCreation": 115334694,
-  "durationBackground": 22609,
+  "durationToCreate": 34844844119,
+  "durationCreation": 116199813,
+  "durationBackground": 100079,
   "autoResetEffect": true,
-  "selectedIdList": [],
+  "selectedIdList": [
+    "amz:Guid(12052451324709404623, 2108420910402433421)"
+  ],
   "effectHint": "",
   "perfTested": true,
   "lastSceneView": 1,
   "LastVideoInput": {
-    "type": "preview_fullbody",
-    "name": "preview_single_body_normal||女",
-    "index": 12,
-    "resourceUrl": "C:\\Users\\10799\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource/video/preview_fullbody/female/female_body_normal.mp4"
+    "type": "preview_localmedia",
+    "name": "C:\\Users\\10799\\Videos\\铁山靠.mp4",
+    "index": 85,
+    "resourceUrl": "C:\\Users\\10799\\Videos\\铁山靠.mp4"
   },
   "inhouse_extension": {
     "effectLinkTypes": "",
@@ -98,7 +100,7 @@
   "algorithm_extension": {
     "modelsConfig": ""
   },
-  "preUpgradeVersion": "4.9.0",
+  "preUpgradeVersion": "7.5.1",
   "previewProjID": "bdd8eacb-b4dc-3e3b-75fe-9362b703527c",
   "templateAuthorUid": "",
   "isThirdPartyTemplate": false,

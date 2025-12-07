@@ -11,7 +11,7 @@
     "isVisibleInInspector": true,
     "hideInPanel": false,
     "rttiType": "SceneObject",
-    "expanded": false,
+    "expanded": true,
     "type": "none",
     "isAnimatorBound": false,
     "modelGUID": "",
@@ -141,7 +141,7 @@
     "linkageSize": 0,
     "expanded": true,
     "editable": true,
-    "_lazyUpgrateVersion": "0.0.0"
+    "_lazyUpgrateVersion": "0.1.0"
   },
   {
     "guid": {
@@ -187,7 +187,7 @@
     "rttiType": "BoxCollider2D",
     "expanded": true,
     "editable": true,
-    "_lazyUpgrateVersion": "0.0.0"
+    "_lazyUpgrateVersion": "0.3.0"
   },
   {
     "guid": {
@@ -331,7 +331,7 @@
     "isVisibleInInspector": true,
     "hideInPanel": false,
     "rttiType": "SceneObject",
-    "expanded": false,
+    "expanded": true,
     "type": "none",
     "isAnimatorBound": false,
     "modelGUID": "",
@@ -651,253 +651,6 @@
   },
   {
     "guid": {
-      "a": "c1287f4f-a4ca-f2ab-28a9-1cb9deba07cf",
-      "b": ""
-    },
-    "objGuid": "Guid(6434318133049246320, 7284012755476837002)",
-    "extraType": "Entity",
-    "name": "核心功能区",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "SceneObject",
-    "expanded": true,
-    "type": "none",
-    "isAnimatorBound": false,
-    "modelGUID": "",
-    "createdEffectNodeKey": "",
-    "disableSelection": false,
-    "hiddenInHierarchy": false
-  },
-  {
-    "guid": {
-      "a": "aad40a5c-654d-5d6a-57eb-9559a3823e81",
-      "b": ""
-    },
-    "objGuid": "Guid(2831105110601759557, 12718927348338678193)",
-    "extraType": "Transform",
-    "name": "变换",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "Transform",
-    "eulerAngle": [
-      0,
-      0,
-      0
-    ],
-    "linkage": 0,
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0"
-  },
-  {
-    "guid": {
-      "a": "7024ce81-9211-e4b8-a755-3b50c1ad666a",
-      "b": ""
-    },
-    "objGuid": "Guid(15008049855292498829, 6969620403979628692)",
-    "extraType": "EffectNode",
-    "name": "Render Group",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "EffectNode",
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
-    "type": 6,
-    "sortMethod": 1,
-    "enableInputTexture": false,
-    "inputTexture": "00000000-0000-0000-0000-00000000004b"
-  },
-  {
-    "guid": {
-      "a": "de992094-ff9b-d963-9b45-514e082d3293",
-      "b": ""
-    },
-    "objGuid": "Guid(17962123192823070066, 6693263397897181070)",
-    "extraType": "Entity",
-    "name": "2D 摄像机",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "SceneObject",
-    "expanded": false,
-    "type": "none",
-    "isAnimatorBound": false,
-    "modelGUID": "",
-    "createdEffectNodeKey": "effect_node_scoreboard",
-    "disableSelection": false,
-    "hiddenInHierarchy": false
-  },
-  {
-    "guid": {
-      "a": "f2bd0152-8498-0d8f-885d-c5e99c0cc70f",
-      "b": ""
-    },
-    "objGuid": "Guid(12703648959605599773, 11069188263942339246)",
-    "extraType": "Transform",
-    "name": "变换",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "Transform",
-    "eulerAngle": [
-      0,
-      0,
-      0
-    ],
-    "linkage": 0,
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0"
-  },
-  {
-    "guid": {
-      "a": "af97c416-7bc6-5f7d-ebd8-f395ee769b32",
-      "b": ""
-    },
-    "objGuid": "Guid(8020599404652780904, 3823285174084871566)",
-    "extraType": "Camera",
-    "name": "摄像机",
-    "version": "0.4.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "Camera",
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
-    "enableMask": false,
-    "maskTexture": "00000000-0000-0000-0000-000000000802",
-    "physicalFovy": false,
-    "fov": 60,
-    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
-    "isAnimatorBound": false
-  },
-  {
-    "guid": {
-      "a": "a8a04a5d-1664-e26d-aa69-9283e75aba3b",
-      "b": ""
-    },
-    "objGuid": "Guid(1532685807233943508, 18248489916949238924)",
-    "extraType": "Entity",
-    "name": "游戏排行榜",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "SceneObject",
-    "expanded": true,
-    "type": "none",
-    "isAnimatorBound": false,
-    "modelGUID": "",
-    "createdEffectNodeKey": "effect_node_scoreboard",
-    "disableSelection": false,
-    "hiddenInHierarchy": false
-  },
-  {
-    "guid": {
-      "a": "f56ecabf-010c-fecd-693d-6cd2d39f5084",
-      "b": ""
-    },
-    "objGuid": "Guid(5279305931016844863, 17335620103758861733)",
-    "extraType": "ScreenTransform",
-    "name": "2D 变换",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "ScreenTransform",
-    "horizontalConstraint": 2,
-    "verticalConstraint": 2,
-    "linkageScale": 0,
-    "linkageSize": 0,
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0"
-  },
-  {
-    "guid": {
-      "a": "3c183e77-8829-814d-7835-1e34597adcaa",
-      "b": ""
-    },
-    "objGuid": "Guid(12991254198141038517, 15219477354822782352)",
-    "extraType": "GameRankingListJS",
-    "name": "游戏排行榜",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "JSScriptComponent",
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
-    "listCategory": 1,
-    "listType": 2,
-    "inspectorUICtx": "{}"
-  },
-  {
-    "guid": {
-      "a": "b323ee47-d0e5-be10-818c-9fcf73da8502",
-      "b": ""
-    },
-    "objGuid": "Guid(9531544314988543957, 17395614126246091693)",
-    "extraType": "Entity",
-    "name": "排行榜",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "SceneObject",
-    "expanded": false,
-    "type": "none",
-    "isAnimatorBound": false,
-    "modelGUID": "",
-    "createdEffectNodeKey": "",
-    "disableSelection": false,
-    "hiddenInHierarchy": false
-  },
-  {
-    "guid": {
-      "a": "9f43f748-6ad6-6614-be5e-962eaa9e5d53",
-      "b": ""
-    },
-    "objGuid": "Guid(14502285359148895565, 6990832493604956058)",
-    "extraType": "Transform",
-    "name": "变换",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "Transform",
-    "eulerAngle": [
-      0,
-      0,
-      0
-    ],
-    "linkage": 0,
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0"
-  },
-  {
-    "guid": {
-      "a": "789f0604-756a-1967-9cf2-57a82277e535",
-      "b": ""
-    },
-    "objGuid": "Guid(8596302263738599430, 15979809122855126929)",
-    "extraType": "EffectNode",
-    "name": "Render Group",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "rttiType": "EffectNode",
-    "expanded": true,
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
-    "type": 12,
-    "sortMethod": 1,
-    "enableInputTexture": false,
-    "inputTexture": "00000000-0000-0000-0000-00000000004b"
-  },
-  {
-    "guid": {
       "a": "6c01b587-baef-dc64-23a2-bcdebf059895",
       "b": ""
     },
@@ -1161,5 +914,252 @@
     "expanded": true,
     "editable": true,
     "_lazyUpgrateVersion": "0.0.0"
+  },
+  {
+    "guid": {
+      "a": "c1287f4f-a4ca-f2ab-28a9-1cb9deba07cf",
+      "b": ""
+    },
+    "objGuid": "Guid(6434318133049246320, 7284012755476837002)",
+    "extraType": "Entity",
+    "name": "核心功能区",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false
+  },
+  {
+    "guid": {
+      "a": "aad40a5c-654d-5d6a-57eb-9559a3823e81",
+      "b": ""
+    },
+    "objGuid": "Guid(2831105110601759557, 12718927348338678193)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Transform",
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0,
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0"
+  },
+  {
+    "guid": {
+      "a": "7024ce81-9211-e4b8-a755-3b50c1ad666a",
+      "b": ""
+    },
+    "objGuid": "Guid(15008049855292498829, 6969620403979628692)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "EffectNode",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "type": 6,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "de992094-ff9b-d963-9b45-514e082d3293",
+      "b": ""
+    },
+    "objGuid": "Guid(17962123192823070066, 6693263397897181070)",
+    "extraType": "Entity",
+    "name": "2D 摄像机",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_scoreboard",
+    "disableSelection": false,
+    "hiddenInHierarchy": false
+  },
+  {
+    "guid": {
+      "a": "f2bd0152-8498-0d8f-885d-c5e99c0cc70f",
+      "b": ""
+    },
+    "objGuid": "Guid(12703648959605599773, 11069188263942339246)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Transform",
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0,
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0"
+  },
+  {
+    "guid": {
+      "a": "af97c416-7bc6-5f7d-ebd8-f395ee769b32",
+      "b": ""
+    },
+    "objGuid": "Guid(8020599404652780904, 3823285174084871566)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Camera",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "a8a04a5d-1664-e26d-aa69-9283e75aba3b",
+      "b": ""
+    },
+    "objGuid": "Guid(1532685807233943508, 18248489916949238924)",
+    "extraType": "Entity",
+    "name": "游戏排行榜",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_scoreboard",
+    "disableSelection": false,
+    "hiddenInHierarchy": false
+  },
+  {
+    "guid": {
+      "a": "f56ecabf-010c-fecd-693d-6cd2d39f5084",
+      "b": ""
+    },
+    "objGuid": "Guid(5279305931016844863, 17335620103758861733)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "ScreenTransform",
+    "horizontalConstraint": 2,
+    "verticalConstraint": 2,
+    "linkageScale": 0,
+    "linkageSize": 0,
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0"
+  },
+  {
+    "guid": {
+      "a": "3c183e77-8829-814d-7835-1e34597adcaa",
+      "b": ""
+    },
+    "objGuid": "Guid(12991254198141038517, 15219477354822782352)",
+    "extraType": "GameRankingListJS",
+    "name": "游戏排行榜",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "JSScriptComponent",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "listCategory": 1,
+    "listType": 2,
+    "inspectorUICtx": "{}"
+  },
+  {
+    "guid": {
+      "a": "b323ee47-d0e5-be10-818c-9fcf73da8502",
+      "b": ""
+    },
+    "objGuid": "Guid(9531544314988543957, 17395614126246091693)",
+    "extraType": "Entity",
+    "name": "排行榜",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "SceneObject",
+    "expanded": false,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false
+  },
+  {
+    "guid": {
+      "a": "9f43f748-6ad6-6614-be5e-962eaa9e5d53",
+      "b": ""
+    },
+    "objGuid": "Guid(14502285359148895565, 6990832493604956058)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Transform",
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0,
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0"
+  },
+  {
+    "guid": {
+      "a": "789f0604-756a-1967-9cf2-57a82277e535",
+      "b": ""
+    },
+    "objGuid": "Guid(8596302263738599430, 15979809122855126929)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "EffectNode",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "type": 12,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
   }
 ]

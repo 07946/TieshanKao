@@ -1,17 +1,17 @@
 %YAML 1.1
 --- !Prefab &1
 name: !<str> ""
-guid: {a: 5077788315206841608, b: 7627949054953772712}
+guid: {a: 5735987101924100815, b: 8716529898659225514}
 entities:
   - __class: Entity
     name: !<str> 蓝球
-    guid: {a: 5686304801302293684, b: 8518546742478483635}
+    guid: {a: 5637003675747932832, b: 6841103135542393252}
     selfvisible: true
     components:
-      - {localId: 8}
+      - {localId: 14}
       - __class: ImageRenderer
         name: !<str> ""
-        guid: {a: 4915049389237053628, b: 12738761133975220890}
+        guid: {a: 4791854544102817194, b: 3120943204471795607}
         enabled: true
         sortingOrder: 0
         autoSortingOrder: true
@@ -40,11 +40,11 @@ entities:
           _startPoint: 0
       - __class: DynamicComponent
         name: !<str> RigidBody2D
-        guid: {a: 5069013057328306889, b: 11322804128412189623}
+        guid: {a: 5248949168177327921, b: 5597756854853083520}
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 5172499955722136975, b: 2640436258920290206}
+          guid: {a: 4981773319447453438, b: 14174355716209943476}
           properties:
             __class: Map
             _position: {x: 0, y: 0}
@@ -66,16 +66,16 @@ entities:
         className: !<str> RigidBody2D
       - __class: DynamicComponent
         name: !<str> CircleCollider2D
-        guid: {a: 4959970529614676286, b: 6861724905599712655}
+        guid: {a: 4726579047801703151, b: 8277838234929365926}
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 4925892244966888038, b: 14687215001723729843}
+          guid: {a: 5443535990658591242, b: 6012258638696632719}
           properties:
             __class: Map
             emitCollisionEvent: false
             fitImage: false
-            isTangible: true
+            isTangible: false
             offset: {x: 0, y: 0}
             radius: 1
             showCollider: true
@@ -84,9 +84,9 @@ entities:
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &8
+--- !ScreenTransform &14
 name: !<str> ""
-guid: {a: 5449995519263785581, b: 17944817536353782656}
+guid: {a: 5481730757291722868, b: 14897990965634356101}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}

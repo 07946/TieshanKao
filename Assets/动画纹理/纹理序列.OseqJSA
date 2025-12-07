@@ -47,4 +47,4 @@ wrapModeR:
   __class: WrapMode
   value: CLAMP
 maxAnisotropy: 1
-internalTexture: {localId: 1, path: Library/Artifact/28679cb3-850b-c567-1bd7-8b78def9d29b/4.png}
+internalTexture: {localId: 1, path: Library/Artifact/28679cb3-850b-c567-1bd7-8b78def9d29b/20.png}

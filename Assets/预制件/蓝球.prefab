@@ -8,12 +8,12 @@ entities:
     guid: {a: 5637003675747932832, b: 6841103135542393252}
     selfvisible: true
     components:
-      - {localId: 17}
+      - {localId: 241}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 4791854544102817194, b: 3120943204471795607}
         enabled: true
-        sortingOrder: 0
+        sortingOrder: 14
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -40,11 +40,11 @@ entities:
           _startPoint: 0
       - __class: DynamicComponent
         name: !<str> RigidBody2D
-        guid: {a: 5248949168177327921, b: 5597756854853083520}
+        guid: {a: 5530835754767906645, b: 17342345248921938103}
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 4981773319447453438, b: 14174355716209943476}
+          guid: {a: 4833207365827334644, b: 13515903315807105434}
           properties:
             __class: Map
             _position: {x: 0, y: 0}
@@ -53,38 +53,38 @@ entities:
             angularVelocity: 0
             damping: 0
             force: {x: 0, y: 0}
-            freezeX: false
-            freezeY: false
-            freezeZ: false
-            gravityScale: 0
+            freezeX: true
+            freezeY: true
+            freezeZ: true
+            gravityScale: 1
             mass: 1
             rotation: 0
-            static: false
+            static: true
             torque: 0
-            useGravity: true
+            useGravity: false
         enabled: true
         className: !<str> RigidBody2D
       - __class: DynamicComponent
         name: !<str> CircleCollider2D
-        guid: {a: 4726579047801703151, b: 8277838234929365926}
+        guid: {a: 5323909187379626744, b: 16372365702288233380}
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 5443535990658591242, b: 6012258638696632719}
+          guid: {a: 4931407793575649449, b: 6707474373805005963}
           properties:
             __class: Map
             emitCollisionEvent: false
-            fitImage: false
+            fitImage: true
             isTangible: false
             offset: {x: 0, y: 0}
-            radius: 1
+            radius: 1.5
             showCollider: true
         enabled: true
         className: !<str> CircleCollider2D
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &17
+--- !ScreenTransform &241
 name: !<str> ""
 guid: {a: 5481730757291722868, b: 14897990965634356101}
 enabled: true

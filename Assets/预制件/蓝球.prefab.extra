@@ -19,7 +19,7 @@
     "data": [
       {
         "guid": {
-          "a": "c20283c3-96a7-aab6-63af-ca7058dab585",
+          "a": "9f1234da-30f3-50cb-bf11-16d44708e456",
           "b": ""
         },
         "objGuid": "Guid(5637003675747932832, 6841103135542393252)",
@@ -34,12 +34,12 @@
         "isAnimatorBound": false,
         "modelGUID": "",
         "createdEffectNodeKey": "",
-        "disableSelection": false,
+        "disableSelection": true,
         "hiddenInHierarchy": false
       },
       {
         "guid": {
-          "a": "f6f37c39-2f2a-2985-a864-705f25191747",
+          "a": "74cd4d4c-72f0-2daa-a992-89e3c8cacfe8",
           "b": ""
         },
         "objGuid": "Guid(5481730757291722868, 14897990965634356101)",
@@ -59,7 +59,7 @@
       },
       {
         "guid": {
-          "a": "d268f4f1-67ae-0935-fab5-0d5a78cf8137",
+          "a": "c0e6c073-3892-e9cc-422e-465f08577bc5",
           "b": ""
         },
         "objGuid": "Guid(4791854544102817194, 3120943204471795607)",
@@ -89,10 +89,10 @@
       },
       {
         "guid": {
-          "a": "ee155c7a-11b7-5f5a-d5e2-24900cd4d6b6",
+          "a": "553a67a8-c8c2-95f9-9754-74a03eb9c4a6",
           "b": ""
         },
-        "objGuid": "Guid(5248949168177327921, 5597756854853083520)",
+        "objGuid": "Guid(5530835754767906645, 17342345248921938103)",
         "extraType": "RigidBody2D",
         "name": "2D 刚体",
         "version": "0.4.0",
@@ -105,10 +105,10 @@
       },
       {
         "guid": {
-          "a": "4cb15e79-056e-1c04-151d-f25cb1cf685f",
+          "a": "7a2cf23c-87c1-f635-66ea-3db199ff6868",
           "b": ""
         },
-        "objGuid": "Guid(4726579047801703151, 8277838234929365926)",
+        "objGuid": "Guid(5323909187379626744, 16372365702288233380)",
         "extraType": "CircleCollider2D",
         "name": "2D 圆形碰撞体",
         "version": "0.3.0",
@@ -120,7 +120,7 @@
         "_lazyUpgrateVersion": "0.3.0"
       }
     ],
-    "effectNodeType": 5,
+    "effectNodeType": 6,
     "dependencyData": []
   }
 ]

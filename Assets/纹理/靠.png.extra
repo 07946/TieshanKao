@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "c33de6b0-e85f-cfcc-8d97-bb68d137e3ca",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "靠",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\博弈论游戏\\靠.png"
+  }
+]

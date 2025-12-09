@@ -47,30 +47,6 @@ entities:
           value: CAMERA_CHANGED
     layer: 0
   - __class: Entity
-    name: !<str> 通用
-    guid: {a: 5623567889899376626, b: 10641889642880875921}
-    scene: {localId: 1}
-    selfvisible: false
-    components:
-      - {localId: 13}
-      - __class: EffectNode
-        name: !<str> ""
-        guid: {a: 5134503708244764378, b: 8082871293248196540}
-        enabled: true
-        algorithmInput: {localId: 1, path: share://input.texture}
-        outputTextures:
-          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
-        renderOrder: 8001
-        minorOrder: 0
-        type:
-          __class: EffectNodeTag
-          value: Other
-        version: 2
-        rendererType:
-          __class: RendererType
-          value: OpenGLES30
-    layer: 0
-  - __class: Entity
     name: !<str> 核心功能区
     guid: {a: 6434318133049246320, b: 7284012755476837002}
     scene: {localId: 1}
@@ -100,7 +76,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 4}
+      - {localId: 5}
     layer: 0
   - __class: Entity
     name: !<str> 得分
@@ -108,7 +84,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 9}
+      - {localId: 10}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 5210135718997577303, b: 17822331187824579243}
@@ -224,7 +200,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 8
+          sortingOrder: 6
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -238,7 +214,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 7}
+      - {localId: 8}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 16448173319905504818, b: 17485663593771509143}
@@ -354,7 +330,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 4
+          sortingOrder: 2
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -368,12 +344,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 6}
+      - {localId: 7}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 12269850623917453124, b: 7246031278478753154}
         enabled: true
-        sortingOrder: 3
+        sortingOrder: 1
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -405,12 +381,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 8}
+      - {localId: 9}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 10252114056183048943, b: 2240581213038866090}
         enabled: true
-        sortingOrder: 7
+        sortingOrder: 5
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -442,12 +418,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 10}
+      - {localId: 11}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 12991104211650665533, b: 21739226484487079}
         enabled: true
-        sortingOrder: 11
+        sortingOrder: 9
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -479,7 +455,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 11}
+      - {localId: 12}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 12412413212664856768, b: 17938037643217952385}
@@ -597,7 +573,7 @@ entities:
             - {localId: 18}
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 12
+          sortingOrder: 10
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -611,12 +587,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 12}
+      - {localId: 13}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 6792432032734937288, b: 601944283935562117}
         enabled: true
-        sortingOrder: 15
+        sortingOrder: 13
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -734,21 +710,21 @@ entities:
           score: 0
           scoreUnit: !<str> 分
           sortType: 0
-          sortingOrder: 16
+          sortingOrder: 15
           thumbnailMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000004001--00000000-0000-0000-0000-000000004001.material}
     layer: 0
   - __class: Entity
     name: !<str> 人1-点击此处更换素材
     guid: {a: 4199722771799737131, b: 6727660788092546453}
     scene: {localId: 1}
-    selfvisible: true
+    selfvisible: false
     components:
-      - {localId: 5}
+      - {localId: 6}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 1531353807379709628, b: 7356782082566426301}
         enabled: true
-        sortingOrder: 2
+        sortingOrder: 0
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -802,6 +778,7 @@ msaa:
 jsScriptSystems:
   - !<str> js/AmazingProRuntime.js
   - !<str> js/Graph/GraphSystem.js
+  - !<str> js/EventPanelSystem.js
   - !<str> js/IEJsEntrySystemScript.js
   - !<str> js/JSAssetSystem.js
   - !<str> js/GameRankingListSystem.js
@@ -819,29 +796,6 @@ prefabInstanceConfig:
     - __class: PrefabInstance
       name: !<str> ""
       overrides:
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 5481730757291722868, b: 14897990965634356101}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            siblingIndex: 0
-          modifyPropertiesPaths:
-            __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 4791854544102817194, b: 3120943204471795607}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-          modifyPropertiesPaths:
-            __class: Map
-            sharedMaterials:
-              - !<str> -#0
         - __class: EntityOverride
           name: !<str> ""
           overrideObjectGuid: {a: 5637003675747932832, b: 6841103135542393252}
@@ -851,7 +805,7 @@ prefabInstanceConfig:
           addedEntitySiblingIndex: -1
           modifyProperties:
             __class: Map
-            guid: {a: 5533547155465955693, b: 5868824891151514767}
+            selfvisible: false
         - __class: ComponentOverride
           name: !<str> ""
           overrideObjectGuid: {a: 5481730757291722868, b: 14897990965634356101}
@@ -860,7 +814,28 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            guid: {a: 4881088132673604263, b: 5486088538530028429}
+            siblingIndex: 1
+          modifyPropertiesPaths:
+            __class: Map
+        - __class: EntityOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 5637003675747932832, b: 6841103135542393252}
+          entityOverrideType:
+            __class: EntityOverrideType
+            value: Modify
+          addedEntitySiblingIndex: -1
+          modifyProperties:
+            __class: Map
+            guid: {a: 5068197544867277709, b: 15037639548784313245}
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 5481730757291722868, b: 14897990965634356101}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            guid: {a: 5643168739933284372, b: 4881254517185896108}
           modifyPropertiesPaths:
             __class: Map
         - __class: ComponentOverride
@@ -871,120 +846,34 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            guid: {a: 4709143158561374861, b: 4214407649478780303}
+            guid: {a: 5600249017211933878, b: 13122825368987415714}
           modifyPropertiesPaths:
             __class: Map
         - __class: ComponentOverride
           name: !<str> ""
-          overrideObjectGuid: {a: 5248949168177327921, b: 5597756854853083520}
+          overrideObjectGuid: {a: 5530835754767906645, b: 17342345248921938103}
           componentOverrideType:
             __class: ComponentOverrideType
             value: Modify
           modifyProperties:
             __class: Map
-            guid: {a: 5470036784117355011, b: 13313476282094878140}
+            guid: {a: 5207550941436825518, b: 14113955566439597974}
           modifyPropertiesPaths:
             __class: Map
         - __class: ComponentOverride
           name: !<str> ""
-          overrideObjectGuid: {a: 4726579047801703151, b: 8277838234929365926}
+          overrideObjectGuid: {a: 5323909187379626744, b: 16372365702288233380}
           componentOverrideType:
             __class: ComponentOverrideType
             value: Modify
           modifyProperties:
             __class: Map
-            guid: {a: 4751358322340943780, b: 3942920766437452211}
+            guid: {a: 4793204448919590973, b: 16127389200805506192}
           modifyPropertiesPaths:
             __class: Map
       prefab: {localId: 1, path: 79b82b0d-1bcc-2cf6-6259-3c90d64e1fd2}
       prefabInstancId: {a: 0, b: 0}
-      parentId: {a: 5623567889899376626, b: 10641889642880875921}
-      transformSiblingIndex: 0
-    - __class: PrefabInstance
-      name: !<str> ""
-      overrides:
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 7008403530191821689, b: 2489582623980870794}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            localPosition: {x: -1.5, y: -4.944053, z: 0}
-            siblingIndex: 1
-          modifyPropertiesPaths:
-            __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 14790538728915785549, b: 1888643610270056623}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            sortingOrder: 1
-          modifyPropertiesPaths:
-            __class: Map
-            sharedMaterials:
-              - !<str> -#0
-        - __class: EntityOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 13061651222094897489, b: 16361228836184000178}
-          entityOverrideType:
-            __class: EntityOverrideType
-            value: Modify
-          addedEntitySiblingIndex: -1
-          modifyProperties:
-            __class: Map
-            guid: {a: 5560465867951655712, b: 59211760685354686}
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 7008403530191821689, b: 2489582623980870794}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            guid: {a: 5517805061271548599, b: 3293147677551041213}
-          modifyPropertiesPaths:
-            __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 14790538728915785549, b: 1888643610270056623}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            guid: {a: 5579235593536752392, b: 11143634301971234967}
-          modifyPropertiesPaths:
-            __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 3910347030288936000, b: 12681738619028552851}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            guid: {a: 5453215297982992419, b: 16185645809130115210}
-          modifyPropertiesPaths:
-            __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 3048248082068355320, b: 135329072322238388}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            guid: {a: 4829943204588271634, b: 7828064246716098728}
-          modifyPropertiesPaths:
-            __class: Map
-      prefab: {localId: 1, path: ff1020f4-ee7c-b867-6078-8a130e4d7eb0}
-      prefabInstancId: {a: 0, b: 0}
-      parentId: {a: 5623567889899376626, b: 10641889642880875921}
+      parentId: {a: 6434318133049246320, b: 7284012755476837002}
       transformSiblingIndex: 1
 resourceRendererType:
   __class: RendererType
@@ -998,12 +887,12 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 3}
 children:
-  - {localId: 4}
   - {localId: 5}
   - {localId: 6}
-  - {localId: 8}
-  - {localId: 10}
-  - {localId: 12}
+  - {localId: 7}
+  - {localId: 9}
+  - {localId: 11}
+  - {localId: 13}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1019,7 +908,7 @@ children:
 mobility:
   __class: Mobility
   value: Dynamic
---- !ScreenTransform &4
+--- !ScreenTransform &5
 name: !<str> ""
 guid: {a: 18250736257599864219, b: 9025226426298266278}
 enabled: true
@@ -1036,7 +925,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &5
+--- !ScreenTransform &6
 name: !<str> ""
 guid: {a: 5928701599599525600, b: 4239787262684943252}
 enabled: true
@@ -1053,7 +942,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &6
+--- !ScreenTransform &7
 name: !<str> ""
 guid: {a: 14576482356956764959, b: 3510879632456017586}
 enabled: true
@@ -1062,7 +951,7 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
 children:
-  - {localId: 7}
+  - {localId: 8}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1072,14 +961,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &7
+--- !ScreenTransform &8
 name: !<str> ""
 guid: {a: 18322020699323617457, b: 16152217015198619551}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 6}
+parent: {localId: 7}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1089,7 +978,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &8
+--- !ScreenTransform &9
 name: !<str> ""
 guid: {a: 15512923792686520444, b: 3933880735050365840}
 enabled: true
@@ -1098,7 +987,7 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
 children:
-  - {localId: 9}
+  - {localId: 10}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1108,14 +997,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &9
+--- !ScreenTransform &10
 name: !<str> ""
 guid: {a: 2685039834826517633, b: 3748592932971300484}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 8}
+parent: {localId: 9}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1125,7 +1014,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &10
+--- !ScreenTransform &11
 name: !<str> ""
 guid: {a: 4415470178010973931, b: 10882553817156229537}
 enabled: true
@@ -1134,7 +1023,7 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
 children:
-  - {localId: 11}
+  - {localId: 12}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1144,14 +1033,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &11
+--- !ScreenTransform &12
 name: !<str> ""
 guid: {a: 5495355358096770087, b: 16707196601701076661}
 enabled: true
 localPosition: {x: 0, y: -10.29073, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 10}
+parent: {localId: 11}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1161,7 +1050,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &12
+--- !ScreenTransform &13
 name: !<str> ""
 guid: {a: 1679400808107688017, b: 2207463345827506818}
 enabled: true
@@ -1178,16 +1067,6 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !Transform &13
-name: !<str> ""
-guid: {a: 5706341522080573657, b: 1435212101821227448}
-enabled: true
-localPosition: {x: 0, y: 0, z: 0}
-localScale: {x: 1, y: 1, z: 1}
-localOrientation: {w: 1, x: 0, y: 0, z: 0}
-mobility:
-  __class: Mobility
-  value: Dynamic
 --- !LetterStyleLayer &18
 name: !<str> ""
 guid: {a: 5243732349022311768, b: 8198920272169383061}

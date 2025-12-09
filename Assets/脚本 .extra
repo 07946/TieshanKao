@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "52c78fe6-34bd-b673-6b74-bc7029acf8a1",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "脚本 ",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

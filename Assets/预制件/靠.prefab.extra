@@ -1,0 +1,126 @@
+[
+  {
+    "guid": {
+      "a": "859286ec-4f6d-f758-3bc8-fef6f7c2df14",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "靠",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "1.0.1",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "authorizationInfo": "",
+    "relatedResourceGuids": [
+      "c33de6b0-e85f-cfcc-8d97-bb68d137e3ca"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "25a011ea-af08-f313-f9a1-b64e5ab4a799",
+          "b": ""
+        },
+        "objGuid": "Guid(5138209877406193004, 1873757981058948753)",
+        "extraType": "Entity",
+        "name": "靠",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "69fc29a9-1f50-5a16-50c7-73915ceea19f",
+          "b": ""
+        },
+        "objGuid": "Guid(5020174545772643200, 11393865737441868701)",
+        "extraType": "ScreenTransform",
+        "name": "2D 变换",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "ScreenTransform",
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "linkageSize": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0"
+      },
+      {
+        "guid": {
+          "a": "a7fd00c3-6dd0-b0af-56f1-cc2aa03abee5",
+          "b": ""
+        },
+        "objGuid": "Guid(5473154918256392531, 13719078221185537192)",
+        "extraType": "Image",
+        "name": "图片",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Image",
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "sizeMode": 0,
+        "isScreenImage": true,
+        "drawMode": "Normal",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "alphaNOPM": true,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "e715f338-940a-d72e-a78d-c65dd5fc681f",
+          "b": ""
+        },
+        "objGuid": "Guid(5290059711493259003, 8794913323723157172)",
+        "extraType": "RigidBody2D",
+        "name": "2D 刚体",
+        "version": "0.4.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "RigidBody2D",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.4.0"
+      },
+      {
+        "guid": {
+          "a": "91ba0808-a764-3f0e-5833-1dd3fe6440a7",
+          "b": ""
+        },
+        "objGuid": "Guid(4829005975430315998, 1532973517924540809)",
+        "extraType": "CircleCollider2D",
+        "name": "2D 圆形碰撞体",
+        "version": "0.3.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "CircleCollider2D",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.3.0"
+      }
+    ],
+    "effectNodeType": 6,
+    "dependencyData": []
+  }
+]

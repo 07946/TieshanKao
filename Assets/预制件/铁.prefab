@@ -1,0 +1,102 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 5646861665911618596, b: 18289451033512203689}
+entities:
+  - __class: Entity
+    name: !<str> 铁
+    guid: {a: 5599459465192251280, b: 10431134400473418383}
+    selfvisible: true
+    components:
+      - {localId: 13}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5194306938480308855, b: 11802733639649383054}
+        enabled: true
+        sortingOrder: 15
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 7fef3ba3-821c-f177-0081-10803de9160c--7fef3ba3-821c-f177-0081-10803de9160c.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+      - __class: DynamicComponent
+        name: !<str> RigidBody2D
+        guid: {a: 5332264844618641697, b: 6761094658427171755}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5199436447864315826, b: 4579036176891694015}
+          properties:
+            __class: Map
+            _position: {x: 0, y: 0}
+            _velocity: {x: 0, y: 0}
+            angularDamping: 0
+            angularVelocity: 0
+            damping: 0
+            force: {x: 0, y: 0}
+            freezeX: false
+            freezeY: false
+            freezeZ: false
+            gravityScale: 1
+            mass: 1
+            rotation: 0
+            static: true
+            torque: 0
+            useGravity: false
+        enabled: true
+        className: !<str> RigidBody2D
+      - __class: DynamicComponent
+        name: !<str> CircleCollider2D
+        guid: {a: 5126147194139673981, b: 15979485759632239748}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4965739181882823416, b: 13881713681831887244}
+          properties:
+            __class: Map
+            emitCollisionEvent: false
+            fitImage: true
+            isTangible: false
+            offset: {x: 0.01496216, y: -0.007480919}
+            radius: 1.372823178768158
+            showCollider: true
+        enabled: true
+        className: !<str> CircleCollider2D
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !ScreenTransform &13
+name: !<str> ""
+guid: {a: 5335307899334714318, b: 4711227221424139142}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 96, y: 96}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false

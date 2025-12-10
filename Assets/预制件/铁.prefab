@@ -8,7 +8,7 @@ entities:
     guid: {a: 5599459465192251280, b: 10431134400473418383}
     selfvisible: true
     components:
-      - {localId: 34}
+      - {localId: 70}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5194306938480308855, b: 11802733639649383054}
@@ -96,7 +96,7 @@ entities:
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &34
+--- !ScreenTransform &70
 name: !<str> ""
 guid: {a: 5335307899334714318, b: 4711227221424139142}
 enabled: true

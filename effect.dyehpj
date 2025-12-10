@@ -1,6 +1,6 @@
 {
   "name": "动感吃豆人",
-  "lastModified": "Wed, 10 Dec 2025 01:55:45 GMT",
+  "lastModified": "Wed, 10 Dec 2025 03:38:56 GMT",
   "version": "7.5.1",
   "internalVersion": "4.0.0",
   "toolName": "Douyin AR",
@@ -77,16 +77,16 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 35057193148,
-  "durationCreation": 123312564,
-  "durationBackground": 928022,
+  "durationToCreate": 35063384396,
+  "durationCreation": 129463522,
+  "durationBackground": 4474434,
   "autoResetEffect": true,
   "selectedIdList": [
-    "editor:cad8d8b4-b0e8-e075-dda2-9d9ce5ce732c"
+    "editor:6ed21886-29ba-f668-28ce-ca2c55264b7d"
   ],
   "effectHint": "",
   "perfTested": true,
-  "lastSceneView": 1,
+  "lastSceneView": 0,
   "LastVideoInput": {
     "type": "preview_localmedia",
     "name": "C:\\Users\\10799\\Videos\\铁山靠.mp4",

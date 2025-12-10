@@ -8,7 +8,7 @@ entities:
     guid: {a: 4722592973474283091, b: 15964704327097286312}
     selfvisible: true
     components:
-      - {localId: 34}
+      - {localId: 70}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5739642108221155573, b: 10697928103026242968}
@@ -44,7 +44,7 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 4824649424017107783, b: 11680607654701988484}
+          guid: {a: 5112752389943309152, b: 13484354706072269977}
           properties:
             __class: Map
             _position: {x: 0, y: 0}
@@ -70,14 +70,14 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 4964015746486685833, b: 8393442853443737241}
+          guid: {a: 5209042781200263288, b: 17670800581845009284}
           properties:
             __class: Map
             emitCollisionEvent: false
             fitImage: true
             isTangible: false
-            offset: {x: 0, y: 0}
-            radius: 2.125
+            offset: {x: 0, y: -5.960464e-07}
+            radius: 1.397603631019592
             showCollider: true
         enabled: true
         className: !<str> CircleCollider2D
@@ -87,7 +87,7 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 4643430580999405898, b: 15511649547819102348}
+          guid: {a: 5035893735655253561, b: 1325567228734947252}
           properties:
             __class: Map
             delayStaticTime: 0.5
@@ -96,7 +96,7 @@ entities:
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &34
+--- !ScreenTransform &70
 name: !<str> ""
 guid: {a: 4957216125976967800, b: 15204535533582285460}
 enabled: true

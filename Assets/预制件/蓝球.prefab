@@ -8,7 +8,7 @@ entities:
     guid: {a: 5637003675747932832, b: 6841103135542393252}
     selfvisible: true
     components:
-      - {localId: 281}
+      - {localId: 317}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 4791854544102817194, b: 3120943204471795607}
@@ -90,12 +90,13 @@ entities:
           guid: {a: 5624254324039064757, b: 7825610220650355103}
           properties:
             __class: Map
+            delayStaticTime: 0.5
         enabled: true
         className: !<str> c55c60ac-861b-c634-fdab-d8c932e2895c
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &281
+--- !ScreenTransform &317
 name: !<str> ""
 guid: {a: 5481730757291722868, b: 14897990965634356101}
 enabled: true

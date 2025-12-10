@@ -200,7 +200,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 4
+          sortingOrder: 7
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -330,7 +330,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 2
+          sortingOrder: 3
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -349,7 +349,7 @@ entities:
         name: !<str> ""
         guid: {a: 12269850623917453124, b: 7246031278478753154}
         enabled: true
-        sortingOrder: 1
+        sortingOrder: 2
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -386,7 +386,7 @@ entities:
         name: !<str> ""
         guid: {a: 10252114056183048943, b: 2240581213038866090}
         enabled: true
-        sortingOrder: 3
+        sortingOrder: 6
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -423,7 +423,7 @@ entities:
         name: !<str> ""
         guid: {a: 12991104211650665533, b: 21739226484487079}
         enabled: true
-        sortingOrder: 5
+        sortingOrder: 10
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -573,7 +573,7 @@ entities:
             - {localId: 19}
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 6
+          sortingOrder: 11
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -592,7 +592,7 @@ entities:
         name: !<str> ""
         guid: {a: 6792432032734937288, b: 601944283935562117}
         enabled: true
-        sortingOrder: 7
+        sortingOrder: 14
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -710,7 +710,7 @@ entities:
           score: 0
           scoreUnit: !<str> 分
           sortType: 0
-          sortingOrder: 12
+          sortingOrder: 19
           thumbnailMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000004001--00000000-0000-0000-0000-000000004001.material}
     layer: 0
   - __class: Entity
@@ -724,7 +724,7 @@ entities:
         name: !<str> ""
         guid: {a: 1531353807379709628, b: 7356782082566426301}
         enabled: true
-        sortingOrder: 0
+        sortingOrder: 1
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -769,6 +769,43 @@ entities:
         enabled: true
         className: !<str> BoxCollider2D
     layer: 0
+  - __class: Entity
+    name: !<str> 铁山靠墙壁
+    guid: {a: 5271315470769318330, b: 14827711144625283467}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 25}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5649507539748543047, b: 14934454302065194908}
+        enabled: true
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 3608d312-a76d-05b6-a8d7-63cfbf87913c--3608d312-a76d-05b6-a8d7-63cfbf87913c.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+    layer: 0
 visible: true
 config:
   __class: Map
@@ -782,6 +819,7 @@ jsScriptSystems:
   - !<str> js/JSAssetSystem.js
   - !<str> js/GameRankingListSystem.js
   - !<str> js/AmazingProEditor.js
+  - !<str> js\Graph\GraphSystem.js
 enableMultiTouch: false
 enableLightMultiPass: false
 pixelLightCount: 4
@@ -826,7 +864,7 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            sortingOrder: 8
+            sortingOrder: 15
           modifyPropertiesPaths:
             __class: Map
             sharedMaterials:
@@ -934,7 +972,7 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            sortingOrder: 9
+            sortingOrder: 16
           modifyPropertiesPaths:
             __class: Map
             sharedMaterials:
@@ -950,7 +988,7 @@ prefabInstanceConfig:
             serializedProperty:
               __class: ScriptSerializedProperty
               name: !<str> ""
-              guid: {a: 5736119662982913417, b: 7341601557927543480}
+              guid: {a: 5078404692169281851, b: 12671832410509497023}
               properties:
                 __class: Map
                 emitCollisionEvent: false
@@ -1066,7 +1104,7 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            sortingOrder: 10
+            sortingOrder: 17
           modifyPropertiesPaths:
             __class: Map
             sharedMaterials:
@@ -1174,11 +1212,9 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            sortingOrder: 11
+            sortingOrder: 18
           modifyPropertiesPaths:
             __class: Map
-            sharedMaterials:
-              - !<str> -#0
         - __class: EntityOverride
           name: !<str> ""
           overrideObjectGuid: {a: 5138209877406193004, b: 1873757981058948753}
@@ -1261,6 +1297,7 @@ localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 3}
 children:
   - {localId: 8}
+  - {localId: 25}
   - {localId: 9}
   - {localId: 10}
   - {localId: 12}
@@ -1580,6 +1617,23 @@ mobility:
   value: Dynamic
 anchoredPosition: {x: -763.0201, y: 0}
 sizeDelta: {x: 525, y: 645}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &25
+name: !<str> ""
+guid: {a: 5161082731953462814, b: 8557180248791142292}
+enabled: true
+localPosition: {x: -9.126772, y: -3.623582, z: -40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: -292.0567, y: -115.9546}
+sizeDelta: {x: 135.8866, y: 951.2064}
 pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32

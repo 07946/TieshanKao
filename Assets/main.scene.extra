@@ -1371,5 +1371,75 @@
     "sortMethod": 1,
     "enableInputTexture": false,
     "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "ea20c140-2246-56be-05a8-081051823b3e",
+      "b": ""
+    },
+    "objGuid": "Guid(5271315470769318330, 14827711144625283467)",
+    "extraType": "Entity",
+    "name": "铁山靠墙壁",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false
+  },
+  {
+    "guid": {
+      "a": "9499457d-9302-5d46-92e3-2926910a3c89",
+      "b": ""
+    },
+    "objGuid": "Guid(5161082731953462814, 8557180248791142292)",
+    "extraType": "ScreenTransform",
+    "name": "2D 变换",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "ScreenTransform",
+    "horizontalConstraint": 2,
+    "verticalConstraint": 2,
+    "linkageScale": 0,
+    "linkageSize": 0,
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0"
+  },
+  {
+    "guid": {
+      "a": "0d6ecabc-fb7c-5f4a-e89b-1554d3e27c13",
+      "b": ""
+    },
+    "objGuid": "Guid(5649507539748543047, 14934454302065194908)",
+    "extraType": "Image",
+    "name": "图片",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Image",
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "sizeMode": 0,
+    "isScreenImage": true,
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true,
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0"
   }
 ]

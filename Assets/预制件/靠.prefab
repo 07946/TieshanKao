@@ -8,7 +8,7 @@ entities:
     guid: {a: 5138209877406193004, b: 1873757981058948753}
     selfvisible: true
     components:
-      - {localId: 68}
+      - {localId: 104}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5473154918256392531, b: 13719078221185537192}
@@ -44,7 +44,7 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 4708274026197458760, b: 11264226392175731098}
+          guid: {a: 5303375729573379133, b: 17836480681858541232}
           properties:
             __class: Map
             _position: {x: 0, y: 0}
@@ -70,7 +70,7 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 5343982563285607264, b: 12135265517996247735}
+          guid: {a: 5550139179501710634, b: 4512252912273563538}
           properties:
             __class: Map
             emitCollisionEvent: false
@@ -87,7 +87,7 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 5633210518072109885, b: 4624922711030984608}
+          guid: {a: 5119149729777759633, b: 17593591534547627959}
           properties:
             __class: Map
             delayStaticTime: 0.5
@@ -96,7 +96,7 @@ entities:
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &68
+--- !ScreenTransform &104
 name: !<str> ""
 guid: {a: 5020174545772643200, b: 11393865737441868701}
 enabled: true

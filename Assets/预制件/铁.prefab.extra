@@ -14,12 +14,13 @@
     "rttiType": "Prefab",
     "authorizationInfo": "",
     "relatedResourceGuids": [
-      "7fef3ba3-821c-f177-0081-10803de9160c"
+      "7fef3ba3-821c-f177-0081-10803de9160c",
+      "c55c60ac-861b-c634-fdab-d8c932e2895c"
     ],
     "data": [
       {
         "guid": {
-          "a": "c4aeaac7-0e57-81ac-7c07-455fe6664c62",
+          "a": "2860c0b6-1484-1d96-494d-032f682fbfd6",
           "b": ""
         },
         "objGuid": "Guid(5599459465192251280, 10431134400473418383)",
@@ -39,7 +40,7 @@
       },
       {
         "guid": {
-          "a": "a2eb5514-cda6-2b2d-862e-afb3d5bc53c2",
+          "a": "91a06653-5c3a-71e4-495c-bb97348e9d2f",
           "b": ""
         },
         "objGuid": "Guid(5335307899334714318, 4711227221424139142)",
@@ -59,7 +60,7 @@
       },
       {
         "guid": {
-          "a": "6710ea73-32ec-e121-dc95-d1cd15919371",
+          "a": "1e5fcb48-43a1-b587-b2ad-ae6773b5fbd1",
           "b": ""
         },
         "objGuid": "Guid(5194306938480308855, 11802733639649383054)",
@@ -89,7 +90,7 @@
       },
       {
         "guid": {
-          "a": "0d329f99-6b29-740b-853b-577e9b62329f",
+          "a": "3a457154-657a-c56f-ed0b-a88b8db4aab0",
           "b": ""
         },
         "objGuid": "Guid(5332264844618641697, 6761094658427171755)",
@@ -105,7 +106,7 @@
       },
       {
         "guid": {
-          "a": "1490eb99-e584-44e7-1a2f-4aff0013f36f",
+          "a": "f79ff2fd-a5e5-bbbb-5504-11231e005c87",
           "b": ""
         },
         "objGuid": "Guid(5126147194139673981, 15979485759632239748)",
@@ -118,6 +119,23 @@
         "expanded": true,
         "editable": true,
         "_lazyUpgrateVersion": "0.3.0"
+      },
+      {
+        "guid": {
+          "a": "19b095b6-d322-3ac9-8dc0-c25dbd2db0d2",
+          "b": ""
+        },
+        "objGuid": "Guid(5242320262010560179, 9392029386855455159)",
+        "extraType": "UserComponentEditor",
+        "name": "DelayStatic",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "DelayStatic",
+        "resGuid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
       }
     ],
     "effectNodeType": 6,

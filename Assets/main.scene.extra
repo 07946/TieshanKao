@@ -1303,5 +1303,73 @@
     "sortMethod": 1,
     "enableInputTexture": false,
     "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "0c839f0b-0908-6ba2-1815-6db1d3fb4985",
+      "b": ""
+    },
+    "objGuid": "Guid(5753723204159498967, 5857140201418619055)",
+    "extraType": "UserComponentEditor",
+    "name": "DelayStatic",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "DelayStatic",
+    "resGuid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0"
+  },
+  {
+    "guid": {
+      "a": "6b28b445-9297-7fbe-dac6-25bb7de2d008",
+      "b": ""
+    },
+    "objGuid": "Guid(5192303361883209516, 13032471469656156843)",
+    "extraType": "UserComponentEditor",
+    "name": "DelayStatic",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "DelayStatic",
+    "resGuid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0"
+  },
+  {
+    "guid": {
+      "a": "6d748f41-0e91-c7fe-8bfc-4911bb52d7ac",
+      "b": ""
+    },
+    "objGuid": "Guid(5388794665904530575, 9172237806428330906)",
+    "extraType": "UserComponentEditor",
+    "name": "DelayStatic",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "DelayStatic",
+    "resGuid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0"
+  },
+  {
+    "guid": {
+      "a": "66cf8eac-ecd9-ff85-5816-0bed5e084abf",
+      "b": ""
+    },
+    "objGuid": "Guid(5493404420519677431, 6882470979022581657)",
+    "extraType": "UserComponentEditor",
+    "name": "DelayStatic",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "DelayStatic",
+    "resGuid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0"
   }
 ]

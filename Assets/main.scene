@@ -200,7 +200,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 4
+          sortingOrder: 6
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -386,7 +386,7 @@ entities:
         name: !<str> ""
         guid: {a: 10252114056183048943, b: 2240581213038866090}
         enabled: true
-        sortingOrder: 3
+        sortingOrder: 5
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -423,7 +423,7 @@ entities:
         name: !<str> ""
         guid: {a: 12991104211650665533, b: 21739226484487079}
         enabled: true
-        sortingOrder: 5
+        sortingOrder: 9
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -573,7 +573,7 @@ entities:
             - {localId: 19}
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 6
+          sortingOrder: 10
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -592,7 +592,7 @@ entities:
         name: !<str> ""
         guid: {a: 6792432032734937288, b: 601944283935562117}
         enabled: true
-        sortingOrder: 7
+        sortingOrder: 13
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -710,7 +710,7 @@ entities:
           score: 0
           scoreUnit: !<str> 分
           sortType: 0
-          sortingOrder: 12
+          sortingOrder: 18
           thumbnailMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000004001--00000000-0000-0000-0000-000000004001.material}
     layer: 0
   - __class: Entity
@@ -818,17 +818,23 @@ prefabInstanceConfig:
             __class: Map
         - __class: ComponentOverride
           name: !<str> ""
-          overrideObjectGuid: {a: 4791854544102817194, b: 3120943204471795607}
+          overrideObjectGuid: {a: 5750549578640175032, b: 6736784066237144717}
           componentOverrideType:
             __class: ComponentOverrideType
             value: Modify
           modifyProperties:
             __class: Map
-            sortingOrder: 8
+            serializedProperty:
+              __class: ScriptSerializedProperty
+              name: !<str> ""
+              guid: {a: 5265071256851382215, b: 4182045833323588780}
+              properties:
+                __class: Map
+                delayStaticTime: 0.5
           modifyPropertiesPaths:
             __class: Map
-            sharedMaterials:
-              - !<str> -#0
+            serializedProperty:
+              - !<str> -properties-@delayStaticTime
         - __class: EntityOverride
           name: !<str> ""
           overrideObjectGuid: {a: 5637003675747932832, b: 6841103135542393252}
@@ -883,6 +889,17 @@ prefabInstanceConfig:
             guid: {a: 4793204448919590973, b: 16127389200805506192}
           modifyPropertiesPaths:
             __class: Map
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 5750549578640175032, b: 6736784066237144717}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            guid: {a: 5753723204159498967, b: 5857140201418619055}
+          modifyPropertiesPaths:
+            __class: Map
       prefab: {localId: 1, path: 79b82b0d-1bcc-2cf6-6259-3c90d64e1fd2}
       prefabInstancId: {a: 0, b: 0}
       parentId: {a: 6434318133049246320, b: 7284012755476837002}
@@ -911,19 +928,6 @@ prefabInstanceConfig:
             siblingIndex: 2
           modifyPropertiesPaths:
             __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 5194306938480308855, b: 11802733639649383054}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            sortingOrder: 9
-          modifyPropertiesPaths:
-            __class: Map
-            sharedMaterials:
-              - !<str> -#0
         - __class: EntityOverride
           name: !<str> ""
           overrideObjectGuid: {a: 5599459465192251280, b: 10431134400473418383}
@@ -978,6 +982,17 @@ prefabInstanceConfig:
             guid: {a: 4994421480932881896, b: 3010523879946731430}
           modifyPropertiesPaths:
             __class: Map
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 5242320262010560179, b: 9392029386855455159}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            guid: {a: 5192303361883209516, b: 13032471469656156843}
+          modifyPropertiesPaths:
+            __class: Map
       prefab: {localId: 1, path: 0359cb61-766d-0e2a-e020-09b79dc09aee}
       prefabInstancId: {a: 0, b: 0}
       parentId: {a: 6434318133049246320, b: 7284012755476837002}
@@ -1006,19 +1021,6 @@ prefabInstanceConfig:
             siblingIndex: 3
           modifyPropertiesPaths:
             __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 5739642108221155573, b: 10697928103026242968}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            sortingOrder: 10
-          modifyPropertiesPaths:
-            __class: Map
-            sharedMaterials:
-              - !<str> -#0
         - __class: EntityOverride
           name: !<str> ""
           overrideObjectGuid: {a: 4722592973474283091, b: 15964704327097286312}
@@ -1073,6 +1075,17 @@ prefabInstanceConfig:
             guid: {a: 5708409092142324095, b: 18412906145066842502}
           modifyPropertiesPaths:
             __class: Map
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 4765645003677270653, b: 683367649646483875}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            guid: {a: 5388794665904530575, b: 9172237806428330906}
+          modifyPropertiesPaths:
+            __class: Map
       prefab: {localId: 1, path: 0caa27e7-6c80-e395-82f6-4fb1e4b6bd78}
       prefabInstancId: {a: 0, b: 0}
       parentId: {a: 6434318133049246320, b: 7284012755476837002}
@@ -1101,19 +1114,6 @@ prefabInstanceConfig:
             siblingIndex: 4
           modifyPropertiesPaths:
             __class: Map
-        - __class: ComponentOverride
-          name: !<str> ""
-          overrideObjectGuid: {a: 5473154918256392531, b: 13719078221185537192}
-          componentOverrideType:
-            __class: ComponentOverrideType
-            value: Modify
-          modifyProperties:
-            __class: Map
-            sortingOrder: 11
-          modifyPropertiesPaths:
-            __class: Map
-            sharedMaterials:
-              - !<str> -#0
         - __class: EntityOverride
           name: !<str> ""
           overrideObjectGuid: {a: 5138209877406193004, b: 1873757981058948753}
@@ -1166,6 +1166,17 @@ prefabInstanceConfig:
           modifyProperties:
             __class: Map
             guid: {a: 4663001314559629928, b: 3776924350149896336}
+          modifyPropertiesPaths:
+            __class: Map
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 5104087721634668815, b: 2158852181050232486}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            guid: {a: 5493404420519677431, b: 6882470979022581657}
           modifyPropertiesPaths:
             __class: Map
       prefab: {localId: 1, path: 859286ec-4f6d-f758-3bc8-fef6f7c2df14}

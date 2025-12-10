@@ -8,7 +8,7 @@ entities:
     guid: {a: 5599459465192251280, b: 10431134400473418383}
     selfvisible: true
     components:
-      - {localId: 13}
+      - {localId: 34}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5194306938480308855, b: 11802733639649383054}
@@ -44,7 +44,7 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 5199436447864315826, b: 4579036176891694015}
+          guid: {a: 4736748066218857309, b: 9869844250911695533}
           properties:
             __class: Map
             _position: {x: 0, y: 0}
@@ -70,7 +70,7 @@ entities:
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 4965739181882823416, b: 13881713681831887244}
+          guid: {a: 5102698702246774704, b: 5064793683142967429}
           properties:
             __class: Map
             emitCollisionEvent: false
@@ -81,10 +81,22 @@ entities:
             showCollider: true
         enabled: true
         className: !<str> CircleCollider2D
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 5242320262010560179, b: 9392029386855455159}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4802517017354990422, b: 13421097722132818344}
+          properties:
+            __class: Map
+            delayStaticTime: 0.5
+        enabled: true
+        className: !<str> c55c60ac-861b-c634-fdab-d8c932e2895c
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &13
+--- !ScreenTransform &34
 name: !<str> ""
 guid: {a: 5335307899334714318, b: 4711227221424139142}
 enabled: true

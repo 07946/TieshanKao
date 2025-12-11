@@ -14,7 +14,7 @@
     "rttiType": "Material",
     "authorizationInfo": "",
     "resourceFilePath": "/Applications/Douyin AR.app/Contents/Resources/BuiltinResource/InternalPlugins/Segmentation/PluginResource/materials/Default_Segmentation_Material.omtl",
-    "skinObjGuid": "Guid(5502536235164048886, 3702213164063865760)",
+    "skinObjGuid": "Guid(5310274675102051747, 8170673979020891830)",
     "references": [
       {
         "propertyName": "_SegTex",

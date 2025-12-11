@@ -1374,10 +1374,10 @@
   },
   {
     "guid": {
-      "a": "ea20c140-2246-56be-05a8-081051823b3e",
+      "a": "4e5d4386-dee3-2fec-0ee1-da8b04dcc7d6",
       "b": ""
     },
-    "objGuid": "Guid(5271315470769318330, 14827711144625283467)",
+    "objGuid": "Guid(5109323131768903439, 5841315977861516712)",
     "extraType": "Entity",
     "name": "铁山靠墙壁",
     "version": "0.1.0",
@@ -1394,10 +1394,10 @@
   },
   {
     "guid": {
-      "a": "9499457d-9302-5d46-92e3-2926910a3c89",
+      "a": "d2591fc8-0225-a376-9ab2-d95727c71ada",
       "b": ""
     },
-    "objGuid": "Guid(5161082731953462814, 8557180248791142292)",
+    "objGuid": "Guid(4961359511322402724, 8915585839998607243)",
     "extraType": "ScreenTransform",
     "name": "2D 变换",
     "version": "0.1.0",
@@ -1410,14 +1410,14 @@
     "linkageSize": 0,
     "expanded": true,
     "editable": true,
-    "_lazyUpgrateVersion": "0.0.0"
+    "_lazyUpgrateVersion": "0.1.0"
   },
   {
     "guid": {
-      "a": "0d6ecabc-fb7c-5f4a-e89b-1554d3e27c13",
+      "a": "e4f07819-7611-3ee4-3112-1b6c049be4a6",
       "b": ""
     },
-    "objGuid": "Guid(5649507539748543047, 14934454302065194908)",
+    "objGuid": "Guid(5568750506575857722, 12206094388355016637)",
     "extraType": "Image",
     "name": "图片",
     "version": "0.1.0",
@@ -1441,5 +1441,54 @@
     "expanded": true,
     "editable": true,
     "_lazyUpgrateVersion": "0.0.0"
+  },
+  {
+    "guid": {
+      "a": "20d08117-0cb1-b8c3-264c-df92912a9b0a",
+      "b": ""
+    },
+    "objGuid": "Guid(5747042270274007613, 15344661532834841265)",
+    "extraType": "RigidBody2D",
+    "name": "2D 刚体",
+    "version": "0.4.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "RigidBody2D",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.4.0"
+  },
+  {
+    "guid": {
+      "a": "a003cd72-d763-fe81-136e-b2232f9aa9f3",
+      "b": ""
+    },
+    "objGuid": "Guid(5429189224620978914, 16980251071757749888)",
+    "extraType": "BoxCollider2D",
+    "name": "2D 方形碰撞体",
+    "version": "0.3.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "BoxCollider2D",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.3.0"
+  },
+  {
+    "guid": {
+      "a": "f0e8ae9f-6a5d-3f48-4acc-b8e36b560a00",
+      "b": ""
+    },
+    "objGuid": "Guid(5327436770553705383, 18316100431958376609)",
+    "extraType": "UserComponentEditor",
+    "name": "DelayStatic",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "DelayStatic",
+    "resGuid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+    "expanded": true,
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0"
   }
 ]

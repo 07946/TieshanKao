@@ -1,6 +1,6 @@
 {
   "name": "动感吃豆人",
-  "lastModified": "Wed, 10 Dec 2025 12:49:22 GMT",
+  "lastModified": "Thu, 11 Dec 2025 03:23:10 GMT",
   "version": "7.5.1",
   "internalVersion": "4.0.0",
   "toolName": "Douyin AR",
@@ -77,11 +77,13 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 35096410151,
-  "durationCreation": 136928673,
-  "durationBackground": 6803453,
+  "durationToCreate": 35148838995,
+  "durationCreation": 149712669,
+  "durationBackground": 14184835,
   "autoResetEffect": true,
-  "selectedIdList": [],
+  "selectedIdList": [
+    "editor:cffb2591-412a-6999-8d98-2a2e5ecccd43"
+  ],
   "effectHint": "",
   "perfTested": true,
   "lastSceneView": 0,

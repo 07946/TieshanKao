@@ -1,0 +1,144 @@
+[
+  {
+    "guid": {
+      "a": "a887539c-2074-75f7-0321-f5a8c612e581",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "铁山靠墙壁",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "1.0.1",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "authorizationInfo": "",
+    "relatedResourceGuids": [
+      "3608d312-a76d-05b6-a8d7-63cfbf87913c",
+      "c55c60ac-861b-c634-fdab-d8c932e2895c"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "c6462b4d-77b5-4537-b2d7-7c5e57e5519f",
+          "b": ""
+        },
+        "objGuid": "Guid(4936289925283822518, 14707316541082010532)",
+        "extraType": "Entity",
+        "name": "铁山靠墙壁",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "d393a87f-bdde-1815-07fa-1d356641e42c",
+          "b": ""
+        },
+        "objGuid": "Guid(5654383249720902535, 18428987764494787994)",
+        "extraType": "ScreenTransform",
+        "name": "2D 变换",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "ScreenTransform",
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "linkageSize": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0"
+      },
+      {
+        "guid": {
+          "a": "ef095d0c-59aa-6af4-0abc-81d4dad1f621",
+          "b": ""
+        },
+        "objGuid": "Guid(5452663310785377825, 11845314553223814039)",
+        "extraType": "Image",
+        "name": "图片",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Image",
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "sizeMode": 0,
+        "isScreenImage": true,
+        "drawMode": "Normal",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "alphaNOPM": true,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "169845ea-9d14-34bb-4986-031a94cf3395",
+          "b": ""
+        },
+        "objGuid": "Guid(4948915927763787223, 7069097707700022948)",
+        "extraType": "RigidBody2D",
+        "name": "2D 刚体",
+        "version": "0.4.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "RigidBody2D",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.4.0"
+      },
+      {
+        "guid": {
+          "a": "ca0c64b2-1614-d775-b567-7972d1be71ba",
+          "b": ""
+        },
+        "objGuid": "Guid(5669020586017513934, 14088166147758720413)",
+        "extraType": "BoxCollider2D",
+        "name": "2D 方形碰撞体",
+        "version": "0.3.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "BoxCollider2D",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.3.0"
+      },
+      {
+        "guid": {
+          "a": "65336ec4-5e81-3177-7911-ddfc9fb9756b",
+          "b": ""
+        },
+        "objGuid": "Guid(5174278040413408608, 11749840432603074469)",
+        "extraType": "UserComponentEditor",
+        "name": "DelayStatic",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "DelayStatic",
+        "resGuid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0"
+      }
+    ],
+    "effectNodeType": 6,
+    "dependencyData": []
+  }
+]

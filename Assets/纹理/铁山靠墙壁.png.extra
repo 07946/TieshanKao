@@ -1,7 +1,7 @@
 [
   {
     "guid": {
-      "a": "3608d312-a76d-05b6-a8d7-63cfbf87913c",
+      "a": "e71c0545-902f-4de1-661c-648e6389994d",
       "b": ""
     },
     "extraType": "ResItemPNGImage",
@@ -24,6 +24,6 @@
     "compressionType": 0,
     "quality": 0,
     "maxResolution": 512,
-    "resourceFilePath": "C:\\Users\\10799\\Desktop\\博弈论游戏\\铁山靠墙壁.png"
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\博弈论游戏\\铁山靠墙壁2.png"
   }
 ]

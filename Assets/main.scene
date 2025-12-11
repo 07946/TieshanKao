@@ -76,7 +76,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 11}
+      - {localId: 7}
     layer: 0
   - __class: Entity
     name: !<str> 得分
@@ -84,7 +84,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 16}
+      - {localId: 12}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 5210135718997577303, b: 17822331187824579243}
@@ -200,7 +200,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 9
+          sortingOrder: 13
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -214,7 +214,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 14}
+      - {localId: 10}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 16448173319905504818, b: 17485663593771509143}
@@ -330,7 +330,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 5
+          sortingOrder: 9
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -344,12 +344,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 13}
+      - {localId: 9}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 12269850623917453124, b: 7246031278478753154}
         enabled: true
-        sortingOrder: 4
+        sortingOrder: 8
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -381,12 +381,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 15}
+      - {localId: 11}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 10252114056183048943, b: 2240581213038866090}
         enabled: true
-        sortingOrder: 8
+        sortingOrder: 12
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -418,12 +418,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 17}
+      - {localId: 13}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 12991104211650665533, b: 21739226484487079}
         enabled: true
-        sortingOrder: 12
+        sortingOrder: 16
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -455,7 +455,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 18}
+      - {localId: 14}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 12412413212664856768, b: 17938037643217952385}
@@ -570,10 +570,10 @@ entities:
           shadowDistance: 10
           shadowEnable: false
           shadowLayers:
-            - {localId: 22}
+            - {localId: 18}
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 13
+          sortingOrder: 17
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -587,12 +587,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 19}
+      - {localId: 15}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 6792432032734937288, b: 601944283935562117}
         enabled: true
-        sortingOrder: 16
+        sortingOrder: 20
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -624,7 +624,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 25}
+      - {localId: 21}
       - __class: Camera
         name: !<str> ""
         guid: {a: 8020599404652780904, b: 3823285174084871566}
@@ -665,7 +665,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 26}
+      - {localId: 22}
       - __class: EffectNode
         name: !<str> ""
         guid: {a: 8596302263738599430, b: 15979809122855126929}
@@ -689,7 +689,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 27}
+      - {localId: 23}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 12991254198141038517, b: 15219477354822782352}
@@ -710,7 +710,7 @@ entities:
           score: 0
           scoreUnit: !<str> 分
           sortType: 0
-          sortingOrder: 17
+          sortingOrder: 21
           thumbnailMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000004001--00000000-0000-0000-0000-000000004001.material}
     layer: 0
   - __class: Entity
@@ -719,12 +719,12 @@ entities:
     scene: {localId: 1}
     selfvisible: false
     components:
-      - {localId: 12}
+      - {localId: 8}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 1531353807379709628, b: 7356782082566426301}
         enabled: true
-        sortingOrder: 3
+        sortingOrder: 7
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -775,7 +775,7 @@ entities:
     scene: {localId: 1}
     selfvisible: false
     components:
-      - {localId: 8}
+      - {localId: 4}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 5662956392745688791, b: 13300283124025306263}
@@ -831,7 +831,139 @@ entities:
           innerShadowTextureOffsetY: 0
           innerShadowTextureRange: -1
           innerShadowTextureScale: 1
-          input: !<str> "举\n起\n右\n手\n，\n\n高\n于\n肩\n膀"
+          input: !<str> "举\n起\n左\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
+          italic: false
+          keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
+          keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
+          keyboardRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+          letterAlpha: 1
+          letterBgAlpha: 1
+          letterBgColor: {r: 0, g: 0, b: 0, a: 1}
+          letterBgFillMode: 0
+          letterBgGradientAngle: 90
+          letterBgGradientColor1: {r: 0, g: 0, b: 0, a: 1}
+          letterBgGradientColor2: {r: 0, g: 0, b: 0, a: 1}
+          letterBgGradientColor3: {r: 0, g: 0, b: 0, a: 1}
+          letterBgGradientColorPos1: 0
+          letterBgGradientColorPos2: 1
+          letterBgGradientColorPos3: 0.5
+          letterBgGradientQuality: 0
+          letterBgHeightCustomized: 0
+          letterBgRoundRadiusScale: 0
+          letterBgTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+          letterBgTextureOffsetX: 0
+          letterBgTextureOffsetY: 0
+          letterBgTextureScale: 1
+          letterBgWidthCustomized: 0
+          letterColor: {r: 0.7625, g: 0.2859375, b: 0, a: 1}
+          letterFillMode: 0
+          letterGradientAngle: 90
+          letterGradientColor1: {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
+          letterGradientColor2: {r: 0.1, g: 0.38125, b: 1, a: 1}
+          letterGradientColor3: {r: 1, g: 1, b: 1, a: 1}
+          letterGradientColorPos1: 0
+          letterGradientColorPos2: 1
+          letterGradientColorPos3: 0.5
+          letterGradientQuality: 0
+          letterGradientRangeMode: 1
+          letterSpacing: 0
+          letterTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+          letterTextureAlpha: 1
+          letterTextureAngle: 0
+          letterTextureFlipX: false
+          letterTextureFlipY: false
+          letterTextureOffsetX: 0
+          letterTextureOffsetY: 0
+          letterTextureRange: -1
+          letterTextureScale: 1
+          lineBreakType: 1
+          lineSpacing: 0
+          maxInputWords: 50
+          outlineAlpha: 1
+          outlineColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+          outlineEnable: false
+          outlineWidth: 30
+          shadowAlpha: 0.9
+          shadowAngle: -45
+          shadowColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+          shadowDistance: 10
+          shadowEnable: false
+          shadowLayers:
+            - {localId: 24}
+            - {localId: 26}
+          shadowSmooth: 0
+          shadowSmoothVersion: 1
+          sortingOrder: 0
+          textAdaptiveCanvasEnabled: false
+          textinputLock: false
+          underline: false
+          userEditable: false
+          verticalAlignment: 1
+          writingDirection: 0
+    layer: 0
+  - __class: Entity
+    name: !<str> " 左提示 "
+    guid: {a: 4649765038289579217, b: 9118193922600718466}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 5}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 5590504492712536126, b: 11079499145239840404}
+        enabled: true
+        path: !<str> js/Text.js
+        properties:
+          __class: Map
+          TextGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001559--00000000-0000-0000-0000-000000001559.material}
+          TextNeonGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001568--00000000-0000-0000-0000-000000001568.material}
+          artText: {localId: 1, path: 00000000-0000-0000-0000-000000008000--00000000-0000-0000-0000-000000008000.ata}
+          autoFontSizeMax: 96
+          autoFontSizeMin: 24
+          autoSortingOrder: true
+          backgroundEnable: false
+          bloomColor: {r: 1, g: 1, b: 1, a: 1}
+          bloomOption: !<str> OutWard
+          bold: false
+          canvasSize: {x: 122.8135, y: 62.501}
+          enableRTL: false
+          extraType: !<str> TextJS
+          fontSize: 72
+          fontType: !<str> douyinti.otf
+          forceUpdateArtText: false
+          glow: false
+          glowHorizontalAngle: 0
+          glowIntensity: 0.5
+          glowRange: 0.5
+          glowVerticalAngle: 0
+          hasScreenTransform: true
+          horizontalAlignment: 1
+          innerShadowAlpha: 1
+          innerShadowAngle: 19
+          innerShadowColorRGBA: {r: 1, g: 0.875, b: 0, a: 0.9}
+          innerShadowDistance: 0.01999999955296516
+          innerShadowEnable: true
+          innerShadowFillMode: 0
+          innerShadowGradientAngle: 90
+          innerShadowGradientColor1: {r: 0, g: 0, b: 0, a: 1}
+          innerShadowGradientColor2: {r: 0, g: 0, b: 0, a: 1}
+          innerShadowGradientColor3: {r: 0, g: 0, b: 0, a: 1}
+          innerShadowGradientColorPos1: 0
+          innerShadowGradientColorPos2: 1
+          innerShadowGradientColorPos3: 0.5
+          innerShadowGradientQuality: 0
+          innerShadowGradientRangeMode: 1
+          innerShadowSmooth: 0.01666666753590107
+          innerShadowTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+          innerShadowTextureAlpha: 1
+          innerShadowTextureAngle: 0
+          innerShadowTextureFlipX: false
+          innerShadowTextureFlipY: false
+          innerShadowTextureOffsetX: 0
+          innerShadowTextureOffsetY: 0
+          innerShadowTextureRange: -1
+          innerShadowTextureScale: 1
+          input: !<str> "举\n起\n右\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
           italic: false
           keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
           keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
@@ -893,139 +1025,7 @@ entities:
             - {localId: 30}
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 0
-          textAdaptiveCanvasEnabled: false
-          textinputLock: false
-          underline: false
-          userEditable: false
-          verticalAlignment: 1
-          writingDirection: 0
-    layer: 0
-  - __class: Entity
-    name: !<str> " 左提示 "
-    guid: {a: 4649765038289579217, b: 9118193922600718466}
-    scene: {localId: 1}
-    selfvisible: false
-    components:
-      - {localId: 9}
-      - __class: JSScriptComponent
-        name: !<str> ""
-        guid: {a: 5590504492712536126, b: 11079499145239840404}
-        enabled: true
-        path: !<str> js/Text.js
-        properties:
-          __class: Map
-          TextGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001559--00000000-0000-0000-0000-000000001559.material}
-          TextNeonGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001568--00000000-0000-0000-0000-000000001568.material}
-          artText: {localId: 1, path: 00000000-0000-0000-0000-000000008000--00000000-0000-0000-0000-000000008000.ata}
-          autoFontSizeMax: 96
-          autoFontSizeMin: 24
-          autoSortingOrder: true
-          backgroundEnable: false
-          bloomColor: {r: 1, g: 1, b: 1, a: 1}
-          bloomOption: !<str> OutWard
-          bold: false
-          canvasSize: {x: 122.8135, y: 62.501}
-          enableRTL: false
-          extraType: !<str> TextJS
-          fontSize: 72
-          fontType: !<str> douyinti.otf
-          forceUpdateArtText: false
-          glow: false
-          glowHorizontalAngle: 0
-          glowIntensity: 0.5
-          glowRange: 0.5
-          glowVerticalAngle: 0
-          hasScreenTransform: true
-          horizontalAlignment: 1
-          innerShadowAlpha: 1
-          innerShadowAngle: 19
-          innerShadowColorRGBA: {r: 1, g: 0.875, b: 0, a: 0.9}
-          innerShadowDistance: 0.01999999955296516
-          innerShadowEnable: true
-          innerShadowFillMode: 0
-          innerShadowGradientAngle: 90
-          innerShadowGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColorPos1: 0
-          innerShadowGradientColorPos2: 1
-          innerShadowGradientColorPos3: 0.5
-          innerShadowGradientQuality: 0
-          innerShadowGradientRangeMode: 1
-          innerShadowSmooth: 0.01666666753590107
-          innerShadowTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          innerShadowTextureAlpha: 1
-          innerShadowTextureAngle: 0
-          innerShadowTextureFlipX: false
-          innerShadowTextureFlipY: false
-          innerShadowTextureOffsetX: 0
-          innerShadowTextureOffsetY: 0
-          innerShadowTextureRange: -1
-          innerShadowTextureScale: 1
-          input: !<str> "举\n起\n左\n手\n，\n\n高\n于\n肩\n膀"
-          italic: false
-          keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
-          keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
-          keyboardRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
-          letterAlpha: 1
-          letterBgAlpha: 1
-          letterBgColor: {r: 0, g: 0, b: 0, a: 1}
-          letterBgFillMode: 0
-          letterBgGradientAngle: 90
-          letterBgGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColorPos1: 0
-          letterBgGradientColorPos2: 1
-          letterBgGradientColorPos3: 0.5
-          letterBgGradientQuality: 0
-          letterBgHeightCustomized: 0
-          letterBgRoundRadiusScale: 0
-          letterBgTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          letterBgTextureOffsetX: 0
-          letterBgTextureOffsetY: 0
-          letterBgTextureScale: 1
-          letterBgWidthCustomized: 0
-          letterColor: {r: 0.7625, g: 0.2859375, b: 0, a: 1}
-          letterFillMode: 0
-          letterGradientAngle: 90
-          letterGradientColor1: {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
-          letterGradientColor2: {r: 0.1, g: 0.38125, b: 1, a: 1}
-          letterGradientColor3: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColorPos1: 0
-          letterGradientColorPos2: 1
-          letterGradientColorPos3: 0.5
-          letterGradientQuality: 0
-          letterGradientRangeMode: 1
-          letterSpacing: 0
-          letterTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
-          letterTextureAlpha: 1
-          letterTextureAngle: 0
-          letterTextureFlipX: false
-          letterTextureFlipY: false
-          letterTextureOffsetX: 0
-          letterTextureOffsetY: 0
-          letterTextureRange: -1
-          letterTextureScale: 1
-          lineBreakType: 1
-          lineSpacing: 0
-          maxInputWords: 50
-          outlineAlpha: 1
-          outlineColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          outlineEnable: false
-          outlineWidth: 30
-          shadowAlpha: 0.9
-          shadowAngle: -45
-          shadowColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          shadowDistance: 10
-          shadowEnable: false
-          shadowLayers:
-            - {localId: 32}
-            - {localId: 34}
-          shadowSmooth: 0
-          shadowSmoothVersion: 1
-          sortingOrder: 1
+          sortingOrder: 3
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -1090,7 +1090,7 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            sortingOrder: 2
+            sortingOrder: 6
           modifyPropertiesPaths:
             __class: Map
             sharedMaterials:
@@ -1176,14 +1176,14 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 3}
 children:
+  - {localId: 4}
+  - {localId: 5}
+  - {localId: 7}
   - {localId: 8}
   - {localId: 9}
   - {localId: 11}
-  - {localId: 12}
   - {localId: 13}
   - {localId: 15}
-  - {localId: 17}
-  - {localId: 19}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1199,11 +1199,11 @@ children:
 mobility:
   __class: Mobility
   value: Dynamic
---- !ScreenTransform &8
+--- !ScreenTransform &4
 name: !<str> ""
 guid: {a: 4845667859595861381, b: 12345842182813813636}
 enabled: true
-localPosition: {x: -8.509491, y: -10.84512, z: -40}
+localPosition: {x: -7.873074, y: -11.85442, z: -40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
@@ -1213,14 +1213,14 @@ mobility:
 anchoredPosition: {x: 0, y: 0}
 sizeDelta: {x: 0, y: 0}
 pivot: {x: 0.5, y: 0}
-anchors: {x: -0.5798016, y: 0.8234024, z: 0.2288721, w: 0.7550741}
+anchors: {x: -0.6398153, y: 0.9399864, z: 0.2036395, w: 0.7960656}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &9
+--- !ScreenTransform &5
 name: !<str> ""
 guid: {a: 5155411289853030575, b: 7394544360366978967}
 enabled: true
-localPosition: {x: 8.29978, y: -10.76408, z: -40}
+localPosition: {x: 8.119485, y: -11.8013, z: -40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
@@ -1230,10 +1230,10 @@ mobility:
 anchoredPosition: {x: 0, y: 0}
 sizeDelta: {x: 0, y: 0}
 pivot: {x: 0.5, y: 0}
-anchors: {x: 0.1672772, y: 1.570481, z: 0.230898, w: 0.7571}
+anchors: {x: 0.07517891, y: 1.646553, z: 0.2049676, w: 0.7942334}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &11
+--- !ScreenTransform &7
 name: !<str> ""
 guid: {a: 18250736257599864219, b: 9025226426298266278}
 enabled: true
@@ -1250,7 +1250,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &12
+--- !ScreenTransform &8
 name: !<str> ""
 guid: {a: 5928701599599525600, b: 4239787262684943252}
 enabled: true
@@ -1267,7 +1267,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &13
+--- !ScreenTransform &9
 name: !<str> ""
 guid: {a: 14576482356956764959, b: 3510879632456017586}
 enabled: true
@@ -1276,7 +1276,7 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
 children:
-  - {localId: 14}
+  - {localId: 10}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1286,14 +1286,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &14
+--- !ScreenTransform &10
 name: !<str> ""
 guid: {a: 18322020699323617457, b: 16152217015198619551}
 enabled: true
 localPosition: {x: 8.558703, y: 0.00970459, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 13}
+parent: {localId: 9}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1303,7 +1303,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &15
+--- !ScreenTransform &11
 name: !<str> ""
 guid: {a: 15512923792686520444, b: 3933880735050365840}
 enabled: true
@@ -1312,7 +1312,7 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
 children:
-  - {localId: 16}
+  - {localId: 12}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1322,14 +1322,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &16
+--- !ScreenTransform &12
 name: !<str> ""
 guid: {a: 2685039834826517633, b: 3748592932971300484}
 enabled: true
 localPosition: {x: 0.1467667, y: 0.01887131, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 15}
+parent: {localId: 11}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1339,7 +1339,7 @@ pivot: {x: 0.7771479, y: 0.858451}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &17
+--- !ScreenTransform &13
 name: !<str> ""
 guid: {a: 4415470178010973931, b: 10882553817156229537}
 enabled: true
@@ -1348,7 +1348,7 @@ localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 2}
 children:
-  - {localId: 18}
+  - {localId: 14}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1358,14 +1358,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &18
+--- !ScreenTransform &14
 name: !<str> ""
 guid: {a: 5495355358096770087, b: 16707196601701076661}
 enabled: true
 localPosition: {x: 0, y: -10.29073, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 17}
+parent: {localId: 13}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1375,7 +1375,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &19
+--- !ScreenTransform &15
 name: !<str> ""
 guid: {a: 1679400808107688017, b: 2207463345827506818}
 enabled: true
@@ -1392,7 +1392,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !LetterStyleLayer &22
+--- !LetterStyleLayer &18
 name: !<str> ""
 guid: {a: 5243732349022311768, b: 8198920272169383061}
 serializedProperty:
@@ -1444,8 +1444,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 23}
---- !LetterStyleLayer &23
+  - {localId: 19}
+--- !LetterStyleLayer &19
 name: !<str> ""
 guid: {a: 5373472244827654216, b: 14032771200256796073}
 serializedProperty:
@@ -1494,20 +1494,20 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !Transform &25
+--- !Transform &21
 name: !<str> ""
 guid: {a: 12703648959605599773, b: 11069188263942339246}
 enabled: true
 localPosition: {x: 0, y: 0, z: 40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 26}
+parent: {localId: 22}
 children:
-  - {localId: 27}
+  - {localId: 23}
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &26
+--- !Transform &22
 name: !<str> ""
 guid: {a: 14502285359148895565, b: 6990832493604956058}
 enabled: true
@@ -1515,18 +1515,18 @@ localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 children:
-  - {localId: 25}
+  - {localId: 21}
 mobility:
   __class: Mobility
   value: Dynamic
---- !ScreenTransform &27
+--- !ScreenTransform &23
 name: !<str> ""
 guid: {a: 5279305931016844863, b: 17335620103758861733}
 enabled: true
 localPosition: {x: -23.84438, y: 0, z: -40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 25}
+parent: {localId: 21}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1536,7 +1536,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !LetterStyleLayer &28
+--- !LetterStyleLayer &24
 name: !<str> ""
 guid: {a: 4710868592583539893, b: 1495256886244204727}
 serializedProperty:
@@ -1590,8 +1590,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 29}
---- !LetterStyleLayer &29
+  - {localId: 25}
+--- !LetterStyleLayer &25
 name: !<str> ""
 guid: {a: 4829434516183276391, b: 12861607758288196483}
 serializedProperty:
@@ -1643,7 +1643,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &30
+--- !LetterStyleLayer &26
 name: !<str> ""
 guid: {a: 5087236045420531926, b: 11513784443220059062}
 serializedProperty:
@@ -1697,8 +1697,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 31}
---- !LetterStyleLayer &31
+  - {localId: 27}
+--- !LetterStyleLayer &27
 name: !<str> ""
 guid: {a: 5316096405558108415, b: 5404558936533070259}
 serializedProperty:
@@ -1750,7 +1750,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &32
+--- !LetterStyleLayer &28
 name: !<str> ""
 guid: {a: 4924099446084648570, b: 9176674933891738003}
 serializedProperty:
@@ -1804,8 +1804,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 33}
---- !LetterStyleLayer &33
+  - {localId: 29}
+--- !LetterStyleLayer &29
 name: !<str> ""
 guid: {a: 4813199589328640325, b: 10195091613728774054}
 serializedProperty:
@@ -1857,7 +1857,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &34
+--- !LetterStyleLayer &30
 name: !<str> ""
 guid: {a: 4933739981884299124, b: 1131934480070876325}
 serializedProperty:
@@ -1911,8 +1911,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 35}
---- !LetterStyleLayer &35
+  - {localId: 31}
+--- !LetterStyleLayer &31
 name: !<str> ""
 guid: {a: 4981764642541384380, b: 15698218064354975401}
 serializedProperty:

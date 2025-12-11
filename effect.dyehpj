@@ -1,6 +1,6 @@
 {
   "name": "动感吃豆人",
-  "lastModified": "Thu, 11 Dec 2025 10:43:49 GMT",
+  "lastModified": "Thu, 11 Dec 2025 11:10:23 GMT",
   "version": "7.5.1",
   "internalVersion": "4.0.0",
   "toolName": "Douyin AR",
@@ -77,12 +77,12 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 35175277874,
-  "durationCreation": 176120865,
-  "durationBackground": 34627949,
+  "durationToCreate": 35176871896,
+  "durationCreation": 177681764,
+  "durationBackground": 35091667,
   "autoResetEffect": true,
   "selectedIdList": [
-    "amz:Guid(8016544346187904349, 8109713142016674182)"
+    "amz:Guid(4649765038289579217, 9118193922600718466)"
   ],
   "effectHint": "",
   "perfTested": true,
@@ -108,11 +108,11 @@
   "templateName": "动感吃豆人",
   "soundStartTime": 0,
   "soundEndTime": 0,
-  "effectSize": 1889050,
+  "effectSize": 1965505,
   "effectPackagePath": "C:\\Users\\10799\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\submit\\package\\effect.zip",
   "effectUploadResult": {
-    "uri": "eSN3/s1uuuPY4joEZmwUz2bFbtb7Q0LnXpnObbKG9iYxPNlRkOv+abw4WRGsExIOklCuKwjtt+VUNQRVTX7APc+VsI/7ZiPqwvFWBQ==",
-    "decrypted_uri": "ies.fe.effect/f8303cca6f41355bd0e1e113d561e3a5",
-    "url": "https://lf3-effectplatform-sign.byteeffecttos.com/ies.fe.effect/f8303cca6f41355bd0e1e113d561e3a5?x-expires=1766049405&x-signature=l2Y3DndtekIeKgsSNtRe4H4ACCQ%3D"
+    "uri": "KlDTuQa1mJLs9cpntpX70O0R97tm4WNZ+qrFFqfFFi4gfX1h5k7iTXXA+jwVGT3S2e/GSTACFCpPoIZPEbgYK/glTy5aBJHx9wMh3A==",
+    "decrypted_uri": "ies.fe.effect/356bc9421bc50df4ce8b2981cb6a475a",
+    "url": "https://lf9-effectplatform-sign.byteeffecttos.com/ies.fe.effect/356bc9421bc50df4ce8b2981cb6a475a?x-expires=1766055461&x-signature=JUeKNa3OEL87xUxyXgk6HTU4Mp0%3D"
   }
 }

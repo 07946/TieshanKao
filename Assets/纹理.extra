@@ -6,7 +6,7 @@
     },
     "extraType": "ResItemFolder",
     "name": "纹理",
-    "expandInPanel": true,
+    "expandInPanel": false,
     "objGuid": "",
     "version": "0.1.0",
     "isVisibleInInspector": true,

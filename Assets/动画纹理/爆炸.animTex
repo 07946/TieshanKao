@@ -1,6 +1,6 @@
 %YAML 1.1
 --- !TextureDelegate &1
-name: !<str> 纹理序列
+name: !<str> 爆炸
 guid: {a: 5063218430638596630, b: 15983232237809920682}
 serializedProperty:
   __class: ScriptSerializedProperty
@@ -47,4 +47,4 @@ wrapModeR:
   __class: WrapMode
   value: CLAMP
 maxAnisotropy: 1
-internalTexture: {localId: 1, path: Library/Artifact/90ff8355-29e9-f257-230d-3ed29eb0e2fb/6.png}
+internalTexture: {localId: 1, path: Library/Artifact/90ff8355-29e9-f257-230d-3ed29eb0e2fb/1.png}

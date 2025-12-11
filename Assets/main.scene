@@ -774,11 +774,12 @@ config:
   __class: Map
 msaa:
   __class: MSAAMode
-  value: NONE
+  value: _4X
 jsScriptSystems:
   - !<str> js/AmazingProRuntime.js
   - !<str> js/Graph/GraphSystem.js
   - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/JSAssetSystem.js
   - !<str> js/GameRankingListSystem.js
   - !<str> js/AmazingProEditor.js
 enableMultiTouch: false

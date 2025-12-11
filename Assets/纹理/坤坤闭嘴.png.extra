@@ -1,0 +1,29 @@
+[
+  {
+    "guid": {
+      "a": "7b278a02-0507-18bc-f76b-267f762e20f4",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "坤坤闭嘴",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\kunkun\\坤坤闭嘴.png"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "8609729a-565d-564c-e09d-02eddb7fca5c",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "MP4",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

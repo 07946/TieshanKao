@@ -1,0 +1,16 @@
+[
+  {
+    "guid": {
+      "a": "ab9e462c-c7c0-56b3-47aa-d774d964dd81",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "MP4纹理",
+    "expandInPanel": true,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "authorizationInfo": ""
+  }
+]

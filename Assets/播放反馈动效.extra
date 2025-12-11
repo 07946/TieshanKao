@@ -6,7 +6,7 @@
     },
     "extraType": "ResItemFolder",
     "name": "播放反馈动效",
-    "expandInPanel": false,
+    "expandInPanel": true,
     "objGuid": "",
     "version": "0.1.0",
     "isVisibleInInspector": true,

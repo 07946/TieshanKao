@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "d55ab59b-7697-7179-669a-045fc78e65f8",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "鸡叫",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "alphaBlend": false,
+    "videoFileMD5": "cf76d052f3a472bf608c12a8f0fed826",
+    "resourceFilePath": "C:\\Users\\10799\\Downloads\\鸡叫.mp4"
+  }
+]

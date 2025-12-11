@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "6e41ba85-a60a-9eee-bf19-883b03f6c28f",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "鸡叫",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "mccState": "SUCCESS",
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\kunkun\\鸡叫.MP3"
+  }
+]

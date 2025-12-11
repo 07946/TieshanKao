@@ -1,20 +1,22 @@
 [
   {
     "guid": {
-      "a": "28679cb3-850b-c567-1bd7-8b78def9d29b",
+      "a": "90ff8355-29e9-f257-230d-3ed29eb0e2fb",
       "b": ""
     },
     "extraType": "ResItemTextureSequence",
     "name": "纹理序列",
     "expandInPanel": false,
     "objGuid": "",
-    "rttiType": "TextureSequence",
     "version": "0.1.0",
     "isVisibleInInspector": true,
     "hideInPanel": false,
+    "rttiType": "TextureSequence",
+    "authorizationInfo": "",
     "premultiplyAlpha": false,
-    "compressionType": 1,
+    "compressionType": 0,
     "quality": 0,
-    "maxResolution": 256
+    "maxResolution": 512,
+    "resourceFilePath": "D:\\DouyinProject\\动感吃豆人改\\Assets\\纹理\\纹理序列.otextureseq"
   }
 ]

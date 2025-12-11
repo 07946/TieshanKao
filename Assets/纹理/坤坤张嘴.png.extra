@@ -1,7 +1,7 @@
 [
   {
     "guid": {
-      "a": "6ed21886-29ba-f668-28ce-ca2c55264b7d",
+      "a": "1b086988-8e93-1362-cd94-1174de1b7396",
       "b": ""
     },
     "extraType": "ResItemPNGImage",
@@ -24,6 +24,6 @@
     "compressionType": 0,
     "quality": 0,
     "maxResolution": 512,
-    "resourceFilePath": "C:\\Users\\10799\\Desktop\\博弈论游戏\\坤坤张嘴.png"
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\kunkun\\坤坤张嘴.png"
   }
 ]

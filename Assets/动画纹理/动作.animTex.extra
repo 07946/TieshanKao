@@ -1,0 +1,18 @@
+[
+  {
+    "guid": {
+      "a": "d88edc0c-4d49-fd5e-ab4b-49fd13415325",
+      "b": ""
+    },
+    "extraType": "ResItemAnimatedTexture",
+    "name": "动作",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "resourceFilePath": "D:\\DouyinAR\\Douyin AR\\Resources\\BuiltinResource\\assets\\jsAssets\\default.animTex"
+  }
+]

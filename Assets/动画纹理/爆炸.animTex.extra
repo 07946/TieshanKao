@@ -1,0 +1,18 @@
+[
+  {
+    "guid": {
+      "a": "5195aecc-51d4-d10b-87ff-9116622a046c",
+      "b": ""
+    },
+    "extraType": "ResItemAnimatedTexture",
+    "name": "爆炸",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "resourceFilePath": "D:\\DouyinAR\\Douyin AR\\Resources\\BuiltinResource\\assets\\jsAssets\\default.animTex"
+  }
+]

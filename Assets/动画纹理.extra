@@ -6,7 +6,7 @@
     },
     "extraType": "ResItemFolder",
     "name": "动画纹理",
-    "expandInPanel": false,
+    "expandInPanel": true,
     "objGuid": "",
     "version": "0.1.0",
     "isVisibleInInspector": true,

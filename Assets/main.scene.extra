@@ -1068,9 +1068,9 @@
     "rttiType": "JSScriptComponent",
     "expanded": true,
     "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
-    "listCategory": 1,
-    "listType": 2,
+    "_lazyUpgrateVersion": "0.1.0",
+    "listCategory": 0,
+    "listType": 0,
     "inspectorUICtx": "{}"
   },
   {

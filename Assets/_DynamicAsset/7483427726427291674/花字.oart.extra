@@ -58,10 +58,10 @@
     "shadowLayers": [
       {
         "_rtti": {
-          "handle": 488177989
+          "handle": 47468350
         },
         "_typedRtti": {
-          "handle": 488177989
+          "handle": 47468350
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -88,10 +88,10 @@
       },
       {
         "_rtti": {
-          "handle": 1502966595
+          "handle": 2664186195
         },
         "_typedRtti": {
-          "handle": 1502966595
+          "handle": 2664186195
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -120,10 +120,10 @@
     "innerShadowLayers": [
       {
         "_rtti": {
-          "handle": 1768894997
+          "handle": 518123259
         },
         "_typedRtti": {
-          "handle": 1768894997
+          "handle": 518123259
         },
         "_gradientQuality": 0,
         "_gradientColor1": {

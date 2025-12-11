@@ -200,7 +200,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 13
+          sortingOrder: 7
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -330,7 +330,7 @@ entities:
           shadowEnable: false
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 9
+          sortingOrder: 5
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -349,7 +349,7 @@ entities:
         name: !<str> ""
         guid: {a: 12269850623917453124, b: 7246031278478753154}
         enabled: true
-        sortingOrder: 8
+        sortingOrder: 4
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -386,7 +386,7 @@ entities:
         name: !<str> ""
         guid: {a: 10252114056183048943, b: 2240581213038866090}
         enabled: true
-        sortingOrder: 12
+        sortingOrder: 6
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -423,7 +423,7 @@ entities:
         name: !<str> ""
         guid: {a: 12991104211650665533, b: 21739226484487079}
         enabled: true
-        sortingOrder: 16
+        sortingOrder: 8
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -573,7 +573,7 @@ entities:
             - {localId: 18}
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 17
+          sortingOrder: 9
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -592,7 +592,7 @@ entities:
         name: !<str> ""
         guid: {a: 6792432032734937288, b: 601944283935562117}
         enabled: true
-        sortingOrder: 20
+        sortingOrder: 10
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -703,14 +703,14 @@ entities:
           footerGroupTitle: !<str> "我的贡献分数: "
           footerNationTitle: !<str> "我的全国排名: "
           imageRendererMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000132--00000000-0000-0000-0000-000000000132.material}
-          listCategory: 1
-          listType: 2
-          maxScore: 1000
+          listCategory: 0
+          listType: 0
+          maxScore: 500
           minScore: 0
           score: 0
           scoreUnit: !<str> 分
           sortType: 0
-          sortingOrder: 21
+          sortingOrder: 11
           thumbnailMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000004001--00000000-0000-0000-0000-000000004001.material}
     layer: 0
   - __class: Entity
@@ -724,7 +724,7 @@ entities:
         name: !<str> ""
         guid: {a: 1531353807379709628, b: 7356782082566426301}
         enabled: true
-        sortingOrder: 7
+        sortingOrder: 3
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -1025,7 +1025,7 @@ entities:
             - {localId: 30}
           shadowSmooth: 0
           shadowSmoothVersion: 1
-          sortingOrder: 3
+          sortingOrder: 1
           textAdaptiveCanvasEnabled: false
           textinputLock: false
           underline: false
@@ -1090,7 +1090,7 @@ prefabInstanceConfig:
             value: Modify
           modifyProperties:
             __class: Map
-            sortingOrder: 6
+            sortingOrder: 2
           modifyPropertiesPaths:
             __class: Map
             sharedMaterials:

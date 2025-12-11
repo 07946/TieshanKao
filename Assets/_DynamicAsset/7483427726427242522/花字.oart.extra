@@ -57,10 +57,10 @@
     "outlineLayers": [
       {
         "_rtti": {
-          "handle": 4282205784
+          "handle": 4119661133
         },
         "_typedRtti": {
-          "handle": 4282205784
+          "handle": 4119661133
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -89,10 +89,10 @@
     "shadowLayers": [
       {
         "_rtti": {
-          "handle": 3245356109
+          "handle": 2684659402
         },
         "_typedRtti": {
-          "handle": 3245356109
+          "handle": 2684659402
         },
         "_gradientQuality": 0,
         "_gradientColor1": {

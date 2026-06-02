@@ -2,8 +2,10 @@
 
 #### 介绍
 
-基于像塑APP开发的铁山靠体感游戏。
+基于像塑APP开发的铁山靠体感游戏。 
 应该是目前制作体感游戏最简单的方式了，也可以很方便地在上线抖音特效游戏。
+
+介绍视频：https://www.bilibili.com/video/BV1ZfVz6GEK9/?spm_id_from=333.1387.homepage.video_card.click&vd_source=ea99d27dcfa53cfb01cdeef9c7830d56
 
 #### 使用说明
 

@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "4bb09e4e-c6a7-6bd2-4d03-0f47c0975a75",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "CaculateHight",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

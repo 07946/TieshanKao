@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "c4dee4d0-77cb-62d0-6049-d22300f5d968",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "CreateInstant",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

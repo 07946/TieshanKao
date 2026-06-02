@@ -1,16 +1,7 @@
 declare namespace APJS {
   /**
-   * @description FaceBindingAnchorType
-   * @enum {number}
-   * @property FaceCenter - Face center, vertex index in stardard face mesh: 0.
-   * @property LeftEye - Left eye, vertex index in stardard face mesh: 816.
-   * @property RightEye - Right eye, vertex index in stardard face mesh: 83.
-   * @property Forehead - Forehead, vertex index in stardard face mesh: 641.
-   * @property Mouth - Mouth center, vertex index in stardard face mesh: 144.
-   * @property Chin - Chin, vertex index in stardard face mesh: 133.
-   * @property LeftEarlobe - Left earlobe, vertex index in stardard face mesh: 2233.
-   * @property RightEarlobe - Right earlobe, vertex index in stardard face mesh: 2049.
-   * @property Custom - Custom anchor, fake vertex index: 9999.
+   * @description Enumeration of face binding anchor types with corresponding vertex indices in the standard face mesh.
+   * @enum
    */
   enum FaceBindingAnchorType {
     FaceCenter,
@@ -25,30 +16,31 @@ declare namespace APJS {
   }
   
   /**
-   * @class FaceBinding
-   * @extends DynamicComponent
+   * @namespace FaceBinding
+   * @description Class responsible for binding 3D objects to specific points on a detected face.
+   *               Supports various anchor points like eyes, forehead, mouth, etc.
    */
   class FaceBinding extends DynamicComponent {
     protected constructor();
   
     /**
      * @description The anchor type, default is FaceCenter.
-     * @type {FaceBindingAnchorType}
      */
     anchorType: FaceBindingAnchorType;
   
     /**
      * @description The custom anchor point, only valid when anchorType is Custom.
-     * @type {Vector3f}
      */
     customAnchorPoint: Vector3f;
   
     /**
-     * @description The face ID of the face binding, must be between 1 and 5.
-     * @type {number}
+     * @description Gets the face ID of the face binding, must be between 1 and 5.
      */
     get faceID(): number;
   
+    /**
+     * @description Sets the face ID for the face binding, must be between 1 and 5.
+     */
     set faceID(value: number);
   }
 }

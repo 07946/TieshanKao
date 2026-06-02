@@ -6,21 +6,33 @@
     },
     "extraType": "ResItemPrefab",
     "name": "蓝球",
-    "expandInPanel": false,
-    "objGuid": "",
-    "version": "1.0.1",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
+    "version": "1.0.3",
     "rttiType": "Prefab",
     "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
     "relatedResourceGuids": [
       "fdb91066-8261-f947-4d77-3f408df4fe0c",
       "c55c60ac-861b-c634-fdab-d8c932e2895c"
     ],
+    "objGuid": "",
+    "references": [
+      {
+        "guid": "fdb91066-8261-f947-4d77-3f408df4fe0c",
+        "propertyName": "0"
+      },
+      {
+        "guid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+        "propertyName": "1"
+      }
+    ],
     "data": [
       {
         "guid": {
-          "a": "3009def2-d2c2-f646-cbd6-879bd15dd86b",
+          "a": "28fc352c-baeb-52c8-8844-2bfb24649130",
           "b": ""
         },
         "objGuid": "Guid(5637003675747932832, 6841103135542393252)",
@@ -40,7 +52,7 @@
       },
       {
         "guid": {
-          "a": "9601871d-a6f4-eaf5-4053-cb6e36377f5a",
+          "a": "3414ad42-9993-b9e4-7066-e7c9c453882e",
           "b": ""
         },
         "objGuid": "Guid(5481730757291722868, 14897990965634356101)",
@@ -60,7 +72,7 @@
       },
       {
         "guid": {
-          "a": "ff874e19-c4c3-40b5-600c-3db354fece19",
+          "a": "17d40596-b38c-5f42-2d0a-cbb52e190df8",
           "b": ""
         },
         "objGuid": "Guid(4791854544102817194, 3120943204471795607)",
@@ -90,7 +102,7 @@
       },
       {
         "guid": {
-          "a": "3182fff3-68d3-77da-914a-e0b69d5c1aef",
+          "a": "9399cbaa-268f-df32-9657-acada624786f",
           "b": ""
         },
         "objGuid": "Guid(5530835754767906645, 17342345248921938103)",
@@ -106,7 +118,7 @@
       },
       {
         "guid": {
-          "a": "4493f84d-9fca-2ee1-7667-8137f816175c",
+          "a": "74d5dd25-db2d-5738-57a3-6d39165a0079",
           "b": ""
         },
         "objGuid": "Guid(5323909187379626744, 16372365702288233380)",
@@ -122,7 +134,7 @@
       },
       {
         "guid": {
-          "a": "dd0d65b3-b2bc-727e-9939-7dfcf4a9cc94",
+          "a": "bc870c56-0b73-6dd7-1eda-a8e81f238330",
           "b": ""
         },
         "objGuid": "Guid(5750549578640175032, 6736784066237144717)",

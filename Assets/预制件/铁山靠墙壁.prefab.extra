@@ -6,21 +6,33 @@
     },
     "extraType": "ResItemPrefab",
     "name": "铁山靠墙壁",
-    "expandInPanel": false,
-    "objGuid": "",
-    "version": "1.0.1",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
+    "version": "1.0.3",
     "rttiType": "Prefab",
     "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
     "relatedResourceGuids": [
       "e71c0545-902f-4de1-661c-648e6389994d",
       "c55c60ac-861b-c634-fdab-d8c932e2895c"
     ],
+    "objGuid": "",
+    "references": [
+      {
+        "guid": "e71c0545-902f-4de1-661c-648e6389994d",
+        "propertyName": "0"
+      },
+      {
+        "guid": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+        "propertyName": "1"
+      }
+    ],
     "data": [
       {
         "guid": {
-          "a": "e12f199c-b309-9665-e35d-59ca66107b9f",
+          "a": "997d182b-1639-7ffe-4d65-174e41a82fc1",
           "b": ""
         },
         "objGuid": "Guid(4828365036917385987, 4838761706436382885)",
@@ -40,7 +52,7 @@
       },
       {
         "guid": {
-          "a": "4e9f2c83-c400-e8cb-c34e-34da31456af6",
+          "a": "3ef60ebd-7d35-9134-65cf-52c4b386b320",
           "b": ""
         },
         "objGuid": "Guid(5533560666591649383, 14723610311856229249)",
@@ -60,7 +72,7 @@
       },
       {
         "guid": {
-          "a": "d7545310-5889-33f2-7508-79db3f32af8a",
+          "a": "d4794b2c-8536-18b5-03f4-60c9d6090d54",
           "b": ""
         },
         "objGuid": "Guid(5034150513337824809, 12144937977973303991)",
@@ -90,7 +102,7 @@
       },
       {
         "guid": {
-          "a": "2e16cc3d-c8d7-ec9c-bc93-98d92bea4646",
+          "a": "26ba92b2-06b0-cf5a-132a-ae8c8915dee5",
           "b": ""
         },
         "objGuid": "Guid(5143341460056218713, 3598571914601647778)",
@@ -106,7 +118,7 @@
       },
       {
         "guid": {
-          "a": "ab3e8779-6689-c399-1314-90a8b5e3729c",
+          "a": "6b2524ab-aab7-fd7c-f4c1-fca850571677",
           "b": ""
         },
         "objGuid": "Guid(5208995039498966987, 3026371853725093022)",
@@ -122,7 +134,7 @@
       },
       {
         "guid": {
-          "a": "cf2e38e1-dc99-5e39-9db9-de4c904911c1",
+          "a": "02cda7b6-501a-bd31-7dd3-0afe57e2506a",
           "b": ""
         },
         "objGuid": "Guid(4884012838554453128, 8210296319861933244)",

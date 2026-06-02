@@ -6,11 +6,14 @@
     },
     "extraType": "ResItemFolder",
     "name": "动画纹理",
-    "expandInPanel": false,
-    "objGuid": "",
     "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
-    "authorizationInfo": ""
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
   }
 ]

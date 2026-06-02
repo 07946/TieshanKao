@@ -6,14 +6,17 @@
     },
     "extraType": "ResItemMP3",
     "name": "鸡叫",
-    "expandInPanel": false,
-    "objGuid": "",
     "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
     "rttiType": "AudioAsset",
     "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
     "mccState": "SUCCESS",
-    "resourceFilePath": "C:\\Users\\10799\\Desktop\\kunkun\\鸡叫.MP3"
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\kunkun\\鸡叫.MP3",
+    "references": []
   }
 ]

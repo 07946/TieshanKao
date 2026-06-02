@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "b1cc5061-4cf7-e2dd-76b2-a57c6b77c6b7",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "Conf",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": false,
+    "isUserScript": true
+  }
+]

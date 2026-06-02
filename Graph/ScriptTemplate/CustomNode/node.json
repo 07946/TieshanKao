@@ -29,9 +29,6 @@
 	],
 	"category": "Custom Node",
 	"version": "1.0.0",
-	"checkRules": [
-		"SYSTEM_GRAPH_ONLY"
-	],
 	"js": "CGCustomNode.js",
 	"builtinClass": "CustomNode",
 	"description": "Script logic can be implemented through TypeScript (TS) code, allowing users to configure input and output nodes.",

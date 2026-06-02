@@ -8,7 +8,7 @@
     "name": "铁山靠墙壁",
     "expandInPanel": false,
     "objGuid": "",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "isVisibleInInspector": true,
     "hideInPanel": false,
     "rttiType": "Texture",
@@ -22,8 +22,8 @@
     "wrapModeR": 0,
     "premultiplyAlpha": false,
     "compressionType": 0,
-    "quality": 0,
-    "maxResolution": 512,
-    "resourceFilePath": "C:\\Users\\10799\\Desktop\\博弈论游戏\\铁山靠墙壁2.png"
+    "resourceFilePath": "C:\\Users\\10799\\Desktop\\博弈论游戏\\铁山靠墙壁2.png",
+    "compressMaxResolution": 512,
+    "compressQuality": 0
   }
 ]

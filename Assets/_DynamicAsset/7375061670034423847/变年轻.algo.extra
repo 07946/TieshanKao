@@ -6,13 +6,16 @@
     },
     "extraType": "ResItemAlgorithmAsset",
     "name": "变年轻",
-    "expandInPanel": true,
-    "objGuid": "",
     "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
     "rttiType": "AlgorithmAsset",
     "authorizationInfo": "",
-    "resourceFilePath": "/Users/haoshengli/Library/Application Support/DouyinAR/package/7375061670034423847/变年轻.algo"
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "/Users/haoshengli/Library/Application Support/DouyinAR/package/7375061670034423847/变年轻.algo",
+    "references": []
   }
 ]

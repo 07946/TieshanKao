@@ -8,15 +8,15 @@
     "name": "动作",
     "expandInPanel": false,
     "objGuid": "",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "isVisibleInInspector": true,
     "hideInPanel": false,
     "rttiType": "TextureSequence",
     "authorizationInfo": "",
     "premultiplyAlpha": false,
     "compressionType": 0,
-    "quality": 0,
-    "maxResolution": 512,
-    "resourceFilePath": "D:\\DouyinProject\\动感吃豆人改\\Assets\\纹理\\纹理序列 (2).otextureseq"
+    "resourceFilePath": "D:\\DouyinProject\\动感吃豆人改\\Assets\\纹理\\纹理序列 (2).otextureseq",
+    "compressMaxResolution": 512,
+    "compressQuality": 0
   }
 ]

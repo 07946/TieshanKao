@@ -8,7 +8,7 @@ entities:
     guid: {a: 5637003675747932832, b: 6841103135542393252}
     selfvisible: true
     components:
-      - {localId: 501}
+      - {localId: 507}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 4791854544102817194, b: 3120943204471795607}
@@ -31,6 +31,13 @@ entities:
         stretchMode:
           __class: ImageStretchMode
           value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
         imageMaterialProperties:
           __class: Map
           _ellipseX: 1
@@ -38,6 +45,8 @@ entities:
           _filledRange: 1
           _filledType: 0
           _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
       - __class: DynamicComponent
         name: !<str> RigidBody2D
         guid: {a: 5530835754767906645, b: 17342345248921938103}
@@ -48,15 +57,15 @@ entities:
           properties:
             __class: Map
             _position: {x: 0, y: 0}
-            _velocity: {x: 0, y: 0}
             angularDamping: 0
-            angularVelocity: 0
             damping: 0
             force: {x: 0, y: 0}
             freezeX: true
             freezeY: true
             freezeZ: true
             gravityScale: 1
+            initialAngularVelocity: 0
+            initialVelocity: {x: 0, y: 0}
             mass: 1
             rotation: 0
             static: true
@@ -90,13 +99,12 @@ entities:
           guid: {a: 5624254324039064757, b: 7825610220650355103}
           properties:
             __class: Map
-            delayStaticTime: 0.5
         enabled: true
         className: !<str> c55c60ac-861b-c634-fdab-d8c932e2895c
     layer: 0
 standaloneResources:
   __class: Map
---- !ScreenTransform &501
+--- !ScreenTransform &507
 name: !<str> ""
 guid: {a: 5481730757291722868, b: 14897990965634356101}
 enabled: true

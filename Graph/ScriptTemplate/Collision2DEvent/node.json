@@ -54,7 +54,7 @@
 			"name": "Other Collider",
 			"type": "Component",
 			"description": "Outputs the collider body component of the collided object.",
-			"displayType": "Component",
+			"displayType": "Component",  
 			"nameKey": "graph_collision_event_2d_output_othercollider",
 			"descriptionKey": "graph_collision_event_2d_output_othercollider_description",
 			"displayTypeKey": "graph_type_component"

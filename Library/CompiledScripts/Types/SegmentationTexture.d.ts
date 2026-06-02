@@ -50,7 +50,7 @@ declare namespace APJS {
   }
   
   /**
-   * @class SegmentationTexture
+   * @namespace SegmentationTexture
    * @description Represents a provider specifically designed for the SegmentationTexture asset.
    */
   class SegmentationTextureProvider extends ScreenTextureProvider implements IDynamicAsset {

@@ -1,0 +1,26 @@
+{
+  "files.exclude": {
+    "Assets/temp.folder": true,
+    "Assets/main.scene": true,
+    "EffectSettings": true,
+    "EventChains": true,
+    "Graph": true,
+    "Icon": true,
+    "Library": true,
+    "userjson": true,
+    "Record": true,
+    "**/*.extra": true
+  },
+  "search.exclude": {
+    "Assets/temp.folder": true,
+    "Assets/main.scene": true,
+    "EffectSettings": true,
+    "EventChains": true,
+    "Graph": true,
+    "Icon": true,
+    "Library": true,
+    "userjson": true,
+    "Record": true,
+    "**/*.extra": true
+  }
+}

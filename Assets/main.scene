@@ -85,128 +85,100 @@ entities:
     selfvisible: true
     components:
       - {localId: 12}
-      - __class: JSScriptComponent
+      - __class: Text
         name: !<str> ""
-        guid: {a: 5210135718997577303, b: 17822331187824579243}
+        guid: {a: 5654585261396897574, b: 16190876713981564575}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5629412540693056912, b: 4886999589552369586}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 0
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 1
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> 0
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 50
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 0
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 0
         enabled: true
-        path: !<str> js/Text.js
-        properties:
+        sortingOrder: 7
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        activeTextStyle: {localId: 16}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5364197992939673307, b: 18248448870082046597}
+            utf8: !<str> 0
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 16}
+        str: !<str> 0
+        richStr: !<str> 0
+        typeSettingParam: {localId: 19}
+        canvas: {localId: 20}
+        globalBackground: {localId: 21}
+        textLocale:
+          __class: TextLocale
+          value: LTRLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
           __class: Map
-          TextGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001559--00000000-0000-0000-0000-000000001559.material}
-          TextNeonGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001568--00000000-0000-0000-0000-000000001568.material}
-          artText: {localId: 1, path: 00000000-0000-0000-0000-000000008000--00000000-0000-0000-0000-000000008000.ata}
-          autoFontSizeMax: 96
-          autoFontSizeMin: 24
-          autoSortingOrder: true
-          backgroundEnable: false
-          bloomColor: {r: 1, g: 1, b: 1, a: 1}
-          bloomOption: !<str> OutWard
-          bold: false
-          canvasSize: {x: -1, y: -1}
-          enableRTL: false
-          extraType: !<str> TextJS
-          fontSize: 100
-          fontType: !<str> douyinti.otf
-          forceUpdateArtText: false
-          glow: false
-          glowHorizontalAngle: 0
-          glowIntensity: 0.5
-          glowRange: 0.5
-          glowVerticalAngle: 0
-          hasScreenTransform: true
-          horizontalAlignment: 1
-          innerShadowAlpha: 1
-          innerShadowAngle: -30
-          innerShadowColorRGBA: {r: 0, g: 0, b: 0, a: 0.9}
-          innerShadowDistance: 5
-          innerShadowEnable: false
-          innerShadowFillMode: 0
-          innerShadowGradientAngle: 90
-          innerShadowGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColorPos1: 0
-          innerShadowGradientColorPos2: 1
-          innerShadowGradientColorPos3: 0.5
-          innerShadowGradientQuality: 0
-          innerShadowGradientRangeMode: 1
-          innerShadowSmooth: 0
-          innerShadowTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          innerShadowTextureAlpha: 1
-          innerShadowTextureAngle: 0
-          innerShadowTextureFlipX: false
-          innerShadowTextureFlipY: false
-          innerShadowTextureOffsetX: 0
-          innerShadowTextureOffsetY: 0
-          innerShadowTextureRange: -1
-          innerShadowTextureScale: 1
-          input: !<str> 0
-          isPreview: true
-          italic: false
-          keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
-          keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
-          keyboardRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
-          letterAlpha: 1
-          letterBgAlpha: 1
-          letterBgColor: {r: 0, g: 0, b: 0, a: 1}
-          letterBgFillMode: 0
-          letterBgGradientAngle: 90
-          letterBgGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColorPos1: 0
-          letterBgGradientColorPos2: 1
-          letterBgGradientColorPos3: 0.5
-          letterBgGradientQuality: 0
-          letterBgHeightCustomized: 0
-          letterBgRoundRadiusScale: 0
-          letterBgTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          letterBgTextureOffsetX: 0
-          letterBgTextureOffsetY: 0
-          letterBgTextureScale: 1
-          letterBgWidthCustomized: 0
-          letterColor: {r: 1, g: 1, b: 1, a: 1}
-          letterFillMode: 0
-          letterGradientAngle: 90
-          letterGradientColor1: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColor2: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColor3: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColorPos1: 0
-          letterGradientColorPos2: 1
-          letterGradientColorPos3: 0.5
-          letterGradientQuality: 0
-          letterGradientRangeMode: 1
-          letterSpacing: 0
-          letterTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
-          letterTextureAlpha: 1
-          letterTextureAngle: 0
-          letterTextureFlipX: false
-          letterTextureFlipY: false
-          letterTextureOffsetX: 0
-          letterTextureOffsetY: 0
-          letterTextureRange: -1
-          letterTextureScale: 1
-          lineBreakType: 1
-          lineSpacing: 0
-          maxInputWords: 50
-          outlineAlpha: 1
-          outlineColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          outlineEnable: false
-          outlineWidth: 30
-          shadowAlpha: 0.9
-          shadowAngle: -45
-          shadowColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          shadowDistance: 10
-          shadowEnable: false
-          shadowSmooth: 0
-          shadowSmoothVersion: 1
-          sortingOrder: 7
-          textAdaptiveCanvasEnabled: false
-          textinputLock: false
-          underline: false
-          userEditable: false
-          verticalAlignment: 1
-          writingDirection: 0
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: true
     layer: 0
   - __class: Entity
     name: !<str> 计时器
@@ -215,128 +187,136 @@ entities:
     selfvisible: true
     components:
       - {localId: 10}
-      - __class: JSScriptComponent
+      - __class: Text
         name: !<str> ""
-        guid: {a: 16448173319905504818, b: 17485663593771509143}
+        guid: {a: 4764196523084084631, b: 5281137006868740284}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5614312233097686524, b: 14055679696935765381}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 0
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 0
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> 0:40
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 50
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 0
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 0
         enabled: true
-        path: !<str> js/Text.js
-        properties:
+        sortingOrder: 5
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        activeTextStyle: {localId: 22}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4661733433381738531, b: 12470830644140268473}
+            utf8: !<str> 0
+            initialPosition: {x: -6759.19, y: 0}
+            position: {x: -6759.19, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 22}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4615127011964726729, b: 334552614503936384}
+            utf8: !<str> ":"
+            initialPosition: {x: -6128.494, y: -165.7745}
+            position: {x: -6128.494, y: -165.7745}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 22}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5333859275173742223, b: 3589296566188092549}
+            utf8: !<str> 4
+            initialPosition: {x: -5513.621, y: 0}
+            position: {x: -5513.621, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 22}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5317056208036543803, b: 11903028169062848386}
+            utf8: !<str> 0
+            initialPosition: {x: -4647.826, y: 0}
+            position: {x: -4647.826, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 22}
+        str: !<str> 0:40
+        richStr: !<str> 0:40
+        typeSettingParam: {localId: 25}
+        canvas: {localId: 26}
+        globalBackground: {localId: 27}
+        textLocale:
+          __class: TextLocale
+          value: LTRLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
           __class: Map
-          TextGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001559--00000000-0000-0000-0000-000000001559.material}
-          TextNeonGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001568--00000000-0000-0000-0000-000000001568.material}
-          artText: {localId: 1, path: 00000000-0000-0000-0000-000000008000--00000000-0000-0000-0000-000000008000.ata}
-          autoFontSizeMax: 96
-          autoFontSizeMin: 24
-          autoSortingOrder: true
-          backgroundEnable: false
-          bloomColor: {r: 1, g: 1, b: 1, a: 1}
-          bloomOption: !<str> OutWard
-          bold: false
-          canvasSize: {x: 720, y: 1280}
-          enableRTL: false
-          extraType: !<str> TextJS
-          fontSize: 100
-          fontType: !<str> douyinti.otf
-          forceUpdateArtText: false
-          glow: false
-          glowHorizontalAngle: 0
-          glowIntensity: 0.5
-          glowRange: 0.5
-          glowVerticalAngle: 0
-          hasScreenTransform: true
-          horizontalAlignment: 0
-          innerShadowAlpha: 1
-          innerShadowAngle: -30
-          innerShadowColorRGBA: {r: 0, g: 0, b: 0, a: 0.9}
-          innerShadowDistance: 5
-          innerShadowEnable: false
-          innerShadowFillMode: 0
-          innerShadowGradientAngle: 90
-          innerShadowGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColorPos1: 0
-          innerShadowGradientColorPos2: 1
-          innerShadowGradientColorPos3: 0.5
-          innerShadowGradientQuality: 0
-          innerShadowGradientRangeMode: 1
-          innerShadowSmooth: 0
-          innerShadowTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          innerShadowTextureAlpha: 1
-          innerShadowTextureAngle: 0
-          innerShadowTextureFlipX: false
-          innerShadowTextureFlipY: false
-          innerShadowTextureOffsetX: 0
-          innerShadowTextureOffsetY: 0
-          innerShadowTextureRange: -1
-          innerShadowTextureScale: 1
-          input: !<str> 0:40
-          isPreview: true
-          italic: false
-          keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
-          keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
-          keyboardRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
-          letterAlpha: 1
-          letterBgAlpha: 1
-          letterBgColor: {r: 0, g: 0, b: 0, a: 1}
-          letterBgFillMode: 0
-          letterBgGradientAngle: 90
-          letterBgGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColorPos1: 0
-          letterBgGradientColorPos2: 1
-          letterBgGradientColorPos3: 0.5
-          letterBgGradientQuality: 0
-          letterBgHeightCustomized: 0
-          letterBgRoundRadiusScale: 0
-          letterBgTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          letterBgTextureOffsetX: 0
-          letterBgTextureOffsetY: 0
-          letterBgTextureScale: 1
-          letterBgWidthCustomized: 0
-          letterColor: {r: 1, g: 1, b: 1, a: 1}
-          letterFillMode: 0
-          letterGradientAngle: 90
-          letterGradientColor1: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColor2: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColor3: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColorPos1: 0
-          letterGradientColorPos2: 1
-          letterGradientColorPos3: 0.5
-          letterGradientQuality: 0
-          letterGradientRangeMode: 1
-          letterSpacing: 0
-          letterTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
-          letterTextureAlpha: 1
-          letterTextureAngle: 0
-          letterTextureFlipX: false
-          letterTextureFlipY: false
-          letterTextureOffsetX: 0
-          letterTextureOffsetY: 0
-          letterTextureRange: -1
-          letterTextureScale: 1
-          lineBreakType: 1
-          lineSpacing: 0
-          maxInputWords: 50
-          outlineAlpha: 1
-          outlineColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          outlineEnable: false
-          outlineWidth: 30
-          shadowAlpha: 0.9
-          shadowAngle: -45
-          shadowColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          shadowDistance: 10
-          shadowEnable: false
-          shadowSmooth: 0
-          shadowSmoothVersion: 1
-          sortingOrder: 5
-          textAdaptiveCanvasEnabled: false
-          textinputLock: false
-          underline: false
-          userEditable: false
-          verticalAlignment: 1
-          writingDirection: 0
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: true
     layer: 0
   - __class: Entity
     name: !<str> 倒计时底板-点击此处更换素材
@@ -367,6 +347,13 @@ entities:
         stretchMode:
           __class: ImageStretchMode
           value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
         imageMaterialProperties:
           __class: Map
           _ellipseX: 1
@@ -374,6 +361,8 @@ entities:
           _filledRange: 1
           _filledType: 0
           _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
     layer: 0
   - __class: Entity
     name: !<str> 得分底板-点击此处更换素材
@@ -404,6 +393,13 @@ entities:
         stretchMode:
           __class: ImageStretchMode
           value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
         imageMaterialProperties:
           __class: Map
           _ellipseX: 1
@@ -411,6 +407,8 @@ entities:
           _filledRange: 1
           _filledType: 0
           _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
     layer: 0
   - __class: Entity
     name: !<str> 全身出镜引导-点击此处更换素材
@@ -441,6 +439,13 @@ entities:
         stretchMode:
           __class: ImageStretchMode
           value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
         imageMaterialProperties:
           __class: Map
           _ellipseX: 1
@@ -448,6 +453,8 @@ entities:
           _filledRange: 1
           _filledType: 0
           _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
     layer: 0
   - __class: Entity
     name: !<str> 引导文案
@@ -456,130 +463,220 @@ entities:
     selfvisible: true
     components:
       - {localId: 14}
-      - __class: JSScriptComponent
+      - __class: Text
         name: !<str> ""
-        guid: {a: 12412413212664856768, b: 17938037643217952385}
+        guid: {a: 4633008155024281836, b: 10605902666997527740}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5113274866642493009, b: 12435879961876342451}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 0
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 1
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> "开拍后进行\n需全身出镜"
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 50
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 0
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 0
         enabled: true
-        path: !<str> js/Text.js
-        properties:
+        sortingOrder: 9
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        activeTextStyle: {localId: 28}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4885228946246766096, b: 7714513926516471718}
+            utf8: !<str> 开
+            initialPosition: {x: -1809.353, y: 420.0123}
+            position: {x: -1809.353, y: 420.0123}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5318593992026861603, b: 294537079149457593}
+            utf8: !<str> 拍
+            initialPosition: {x: -920.5003, y: 454.825}
+            position: {x: -920.5003, y: 454.825}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5497875277436652452, b: 177173754169389743}
+            utf8: !<str> 后
+            initialPosition: {x: 4.521057, y: 444.4264}
+            position: {x: 4.521057, y: 444.4264}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4648734747269306971, b: 1141385622448847006}
+            utf8: !<str> 进
+            initialPosition: {x: 903.7728, y: 450.3039}
+            position: {x: 903.7728, y: 450.3039}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4623193317317581615, b: 14103186182116097190}
+            utf8: !<str> 行
+            initialPosition: {x: 1802.572, y: 449.3997}
+            position: {x: 1802.572, y: 449.3997}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4619191575221772902, b: 3199393394409450384}
+            utf8: !<str> "\n"
+            initialPosition: {x: 2079.717, y: 587.746}
+            position: {x: 2079.717, y: 587.746}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5108569973930098937, b: 10777996895006302643}
+            utf8: !<str> 需
+            initialPosition: {x: -1807.545, y: -460.7024}
+            position: {x: -1807.545, y: -460.7024}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4903518868589996602, b: 10400523031658444174}
+            utf8: !<str> 全
+            initialPosition: {x: -905.1288, y: -432.6715}
+            position: {x: -905.1288, y: -432.6715}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4700906566166433975, b: 6724642846177616801}
+            utf8: !<str> 身
+            initialPosition: {x: -0.4517822, y: -453.9208}
+            position: {x: -0.4517822, y: -453.9208}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5701949912961744210, b: 14697624579399311504}
+            utf8: !<str> 出
+            initialPosition: {x: 904.2244, y: -438.5489}
+            position: {x: 904.2244, y: -438.5489}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5165110493265988124, b: 14586900574913979048}
+            utf8: !<str> 镜
+            initialPosition: {x: 1807.093, y: -454.825}
+            position: {x: 1807.093, y: -454.825}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 28}
+        str: !<str> "开拍后进行\n需全身出镜"
+        richStr: !<str> "开拍后进行\n需全身出镜"
+        typeSettingParam: {localId: 33}
+        canvas: {localId: 34}
+        globalBackground: {localId: 35}
+        textLocale:
+          __class: TextLocale
+          value: LTRLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
           __class: Map
-          TextGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001559--00000000-0000-0000-0000-000000001559.material}
-          TextNeonGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001568--00000000-0000-0000-0000-000000001568.material}
-          artText: {localId: 1, path: 00000000-0000-0000-0000-000000008000--00000000-0000-0000-0000-000000008000.ata}
-          autoFontSizeMax: 96
-          autoFontSizeMin: 24
-          autoSortingOrder: true
-          backgroundEnable: false
-          bloomColor: {r: 1, g: 1, b: 1, a: 1}
-          bloomOption: !<str> OutWard
-          bold: false
-          canvasSize: {x: -1, y: -1}
-          enableRTL: false
-          extraType: !<str> TextJS
-          fontSize: 60
-          fontType: !<str> douyinti.otf
-          forceUpdateArtText: false
-          glow: false
-          glowHorizontalAngle: 0
-          glowIntensity: 0.5
-          glowRange: 0.5
-          glowVerticalAngle: 0
-          hasScreenTransform: true
-          horizontalAlignment: 1
-          innerShadowAlpha: 1
-          innerShadowAngle: -30
-          innerShadowColorRGBA: {r: 0, g: 0, b: 0, a: 0.9}
-          innerShadowDistance: 5
-          innerShadowEnable: false
-          innerShadowFillMode: 0
-          innerShadowGradientAngle: 90
-          innerShadowGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColorPos1: 0
-          innerShadowGradientColorPos2: 1
-          innerShadowGradientColorPos3: 0.5
-          innerShadowGradientQuality: 0
-          innerShadowGradientRangeMode: 1
-          innerShadowSmooth: 0
-          innerShadowTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          innerShadowTextureAlpha: 1
-          innerShadowTextureAngle: 0
-          innerShadowTextureFlipX: false
-          innerShadowTextureFlipY: false
-          innerShadowTextureOffsetX: 0
-          innerShadowTextureOffsetY: 0
-          innerShadowTextureRange: -1
-          innerShadowTextureScale: 1
-          input: !<str> "开拍后进行\n需全身出镜"
-          isPreview: true
-          italic: false
-          keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
-          keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
-          keyboardRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
-          letterAlpha: 1
-          letterBgAlpha: 1
-          letterBgColor: {r: 0, g: 0, b: 0, a: 1}
-          letterBgFillMode: 0
-          letterBgGradientAngle: 90
-          letterBgGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColorPos1: 0
-          letterBgGradientColorPos2: 1
-          letterBgGradientColorPos3: 0.5
-          letterBgGradientQuality: 0
-          letterBgHeightCustomized: 0
-          letterBgRoundRadiusScale: 0
-          letterBgTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          letterBgTextureOffsetX: 0
-          letterBgTextureOffsetY: 0
-          letterBgTextureScale: 1
-          letterBgWidthCustomized: 0
-          letterColor: {r: 1, g: 1, b: 1, a: 1}
-          letterFillMode: 0
-          letterGradientAngle: 90
-          letterGradientColor1: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColor2: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColor3: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColorPos1: 0
-          letterGradientColorPos2: 1
-          letterGradientColorPos3: 0.5
-          letterGradientQuality: 0
-          letterGradientRangeMode: 1
-          letterSpacing: 0
-          letterTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
-          letterTextureAlpha: 1
-          letterTextureAngle: 0
-          letterTextureFlipX: false
-          letterTextureFlipY: false
-          letterTextureOffsetX: 0
-          letterTextureOffsetY: 0
-          letterTextureRange: -1
-          letterTextureScale: 1
-          lineBreakType: 1
-          lineSpacing: 0
-          maxInputWords: 50
-          outlineAlpha: 1
-          outlineColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          outlineEnable: false
-          outlineWidth: 30
-          shadowAlpha: 0.9
-          shadowAngle: -45
-          shadowColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          shadowDistance: 10
-          shadowEnable: false
-          shadowLayers:
-            - {localId: 18}
-          shadowSmooth: 0
-          shadowSmoothVersion: 1
-          sortingOrder: 9
-          textAdaptiveCanvasEnabled: false
-          textinputLock: false
-          underline: false
-          userEditable: false
-          verticalAlignment: 1
-          writingDirection: 0
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: true
     layer: 0
   - __class: Entity
     name: !<str> 反馈特效-点击此处更换素材
@@ -610,6 +707,13 @@ entities:
         stretchMode:
           __class: ImageStretchMode
           value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
         imageMaterialProperties:
           __class: Map
           _ellipseX: 1
@@ -617,6 +721,8 @@ entities:
           _filledRange: 1
           _filledType: 0
           _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
     layer: 0
   - __class: Entity
     name: !<str> 2D 摄像机
@@ -624,7 +730,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 21}
+      - {localId: 36}
       - __class: Camera
         name: !<str> ""
         guid: {a: 8020599404652780904, b: 3823285174084871566}
@@ -665,7 +771,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 22}
+      - {localId: 37}
       - __class: EffectNode
         name: !<str> ""
         guid: {a: 8596302263738599430, b: 15979809122855126929}
@@ -689,7 +795,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 23}
+      - {localId: 38}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 12991254198141038517, b: 15219477354822782352}
@@ -742,6 +848,13 @@ entities:
         stretchMode:
           __class: ImageStretchMode
           value: Stretch
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
         imageMaterialProperties:
           __class: Map
           _ellipseX: 1
@@ -749,6 +862,8 @@ entities:
           _filledRange: 1
           _filledType: 0
           _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
       - __class: DynamicComponent
         name: !<str> BoxCollider2D
         guid: {a: 16303690071452659726, b: 13570384594851018171}
@@ -776,130 +891,364 @@ entities:
     selfvisible: false
     components:
       - {localId: 4}
-      - __class: JSScriptComponent
+      - __class: Text
         name: !<str> ""
-        guid: {a: 5662956392745688791, b: 13300283124025306263}
+        guid: {a: 5206670971988336860, b: 2611878162274877334}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4984640297772276804, b: 12084337777829007278}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 0
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 1
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> "举\n起\n左\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 50
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 0
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 0
         enabled: true
-        path: !<str> js/Text.js
-        properties:
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        activeTextStyle: {localId: 39}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5345375569666952390, b: 17598183823302961071}
+            utf8: !<str> 举
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4902837697204734177, b: 10240002264825812362}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5546730232581361068, b: 4525327311475609755}
+            utf8: !<str> 起
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5134407372059639865, b: 3821585755637196715}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5616413675543626720, b: 9262875913209247879}
+            utf8: !<str> 左
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4887200841600901853, b: 15818268567260010382}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4868628090624685111, b: 10183518370461452201}
+            utf8: !<str> 手
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5583441480839099433, b: 70061066952924087}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5185026620558717267, b: 3604693602093680556}
+            utf8: !<str> ，
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4965039680411348612, b: 11832112786860992897}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5586554061119032484, b: 6931446111922283929}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4713667054582613825, b: 2962088516454231946}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5066862139713668045, b: 4969825690982037377}
+            utf8: !<str> 位
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4956158598146706432, b: 13561071472402521279}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5437982451798070538, b: 9734983211291185329}
+            utf8: !<str> 于
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5201072081278498075, b: 6482984478281825951}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5050480182405593126, b: 12614248981629450125}
+            utf8: !<str> 屏
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4948342975759739497, b: 13221674019475810955}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5017827077998234114, b: 13684879671363895718}
+            utf8: !<str> 幕
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5664551647160204683, b: 9084916074959825572}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4928840619749821628, b: 5237968702879647423}
+            utf8: !<str> 上
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5648634207334195470, b: 12349520765057708709}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4893144143251129561, b: 13167274654349321657}
+            utf8: !<str> 方
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 39}
+        str: !<str> "举\n起\n左\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
+        richStr: !<str> "举\n起\n左\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
+        typeSettingParam: {localId: 46}
+        canvas: {localId: 47}
+        globalBackground: {localId: 48}
+        textLocale:
+          __class: TextLocale
+          value: LTRLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
           __class: Map
-          TextGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001559--00000000-0000-0000-0000-000000001559.material}
-          TextNeonGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001568--00000000-0000-0000-0000-000000001568.material}
-          artText: {localId: 1, path: 00000000-0000-0000-0000-000000008000--00000000-0000-0000-0000-000000008000.ata}
-          autoFontSizeMax: 96
-          autoFontSizeMin: 24
-          autoSortingOrder: true
-          backgroundEnable: false
-          bloomColor: {r: 1, g: 1, b: 1, a: 1}
-          bloomOption: !<str> OutWard
-          bold: false
-          canvasSize: {x: 122.8135, y: 62.501}
-          enableRTL: false
-          extraType: !<str> TextJS
-          fontSize: 72
-          fontType: !<str> douyinti.otf
-          forceUpdateArtText: false
-          glow: false
-          glowHorizontalAngle: 0
-          glowIntensity: 0.5
-          glowRange: 0.5
-          glowVerticalAngle: 0
-          hasScreenTransform: true
-          horizontalAlignment: 1
-          innerShadowAlpha: 1
-          innerShadowAngle: 19
-          innerShadowColorRGBA: {r: 1, g: 0.875, b: 0, a: 0.9}
-          innerShadowDistance: 0.01999999955296516
-          innerShadowEnable: true
-          innerShadowFillMode: 0
-          innerShadowGradientAngle: 90
-          innerShadowGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColorPos1: 0
-          innerShadowGradientColorPos2: 1
-          innerShadowGradientColorPos3: 0.5
-          innerShadowGradientQuality: 0
-          innerShadowGradientRangeMode: 1
-          innerShadowSmooth: 0.01666666753590107
-          innerShadowTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          innerShadowTextureAlpha: 1
-          innerShadowTextureAngle: 0
-          innerShadowTextureFlipX: false
-          innerShadowTextureFlipY: false
-          innerShadowTextureOffsetX: 0
-          innerShadowTextureOffsetY: 0
-          innerShadowTextureRange: -1
-          innerShadowTextureScale: 1
-          input: !<str> "举\n起\n左\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
-          italic: false
-          keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
-          keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
-          keyboardRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
-          letterAlpha: 1
-          letterBgAlpha: 1
-          letterBgColor: {r: 0, g: 0, b: 0, a: 1}
-          letterBgFillMode: 0
-          letterBgGradientAngle: 90
-          letterBgGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColorPos1: 0
-          letterBgGradientColorPos2: 1
-          letterBgGradientColorPos3: 0.5
-          letterBgGradientQuality: 0
-          letterBgHeightCustomized: 0
-          letterBgRoundRadiusScale: 0
-          letterBgTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          letterBgTextureOffsetX: 0
-          letterBgTextureOffsetY: 0
-          letterBgTextureScale: 1
-          letterBgWidthCustomized: 0
-          letterColor: {r: 0.7625, g: 0.2859375, b: 0, a: 1}
-          letterFillMode: 0
-          letterGradientAngle: 90
-          letterGradientColor1: {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
-          letterGradientColor2: {r: 0.1, g: 0.38125, b: 1, a: 1}
-          letterGradientColor3: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColorPos1: 0
-          letterGradientColorPos2: 1
-          letterGradientColorPos3: 0.5
-          letterGradientQuality: 0
-          letterGradientRangeMode: 1
-          letterSpacing: 0
-          letterTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
-          letterTextureAlpha: 1
-          letterTextureAngle: 0
-          letterTextureFlipX: false
-          letterTextureFlipY: false
-          letterTextureOffsetX: 0
-          letterTextureOffsetY: 0
-          letterTextureRange: -1
-          letterTextureScale: 1
-          lineBreakType: 1
-          lineSpacing: 0
-          maxInputWords: 50
-          outlineAlpha: 1
-          outlineColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          outlineEnable: false
-          outlineWidth: 30
-          shadowAlpha: 0.9
-          shadowAngle: -45
-          shadowColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          shadowDistance: 10
-          shadowEnable: false
-          shadowLayers:
-            - {localId: 24}
-            - {localId: 26}
-          shadowSmooth: 0
-          shadowSmoothVersion: 1
-          sortingOrder: 0
-          textAdaptiveCanvasEnabled: false
-          textinputLock: false
-          underline: false
-          userEditable: false
-          verticalAlignment: 1
-          writingDirection: 0
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: true
     layer: 0
   - __class: Entity
     name: !<str> " 左提示 "
@@ -908,130 +1257,364 @@ entities:
     selfvisible: false
     components:
       - {localId: 5}
-      - __class: JSScriptComponent
+      - __class: Text
         name: !<str> ""
-        guid: {a: 5590504492712536126, b: 11079499145239840404}
+        guid: {a: 4902160471762800023, b: 3184684145648034185}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4715860480695828808, b: 13895877036391306159}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 0
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 1
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> "举\n起\n右\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 50
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 0
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 0
         enabled: true
-        path: !<str> js/Text.js
-        properties:
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        activeTextStyle: {localId: 49}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5499615788273908334, b: 812760910362269831}
+            utf8: !<str> 举
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4766814880824819310, b: 16802611535092871098}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5592382839653294555, b: 329348135303534209}
+            utf8: !<str> 起
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4764469610064906361, b: 15052796729337467275}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4685896153245347121, b: 1954086372461403296}
+            utf8: !<str> 右
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5679413223387397652, b: 787911816167534221}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5526804789987123971, b: 2944903504924309636}
+            utf8: !<str> 手
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5615283982154544269, b: 8004067217727597458}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5642342860242901982, b: 15426019701746907812}
+            utf8: !<str> ，
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5135716604122194983, b: 4651679159545718417}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5456669748001342371, b: 1539139702471665301}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5177124864150134409, b: 5852290722969924531}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4823146125567125919, b: 10295404277963199898}
+            utf8: !<str> 位
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5137222889114307271, b: 1348871331015286696}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5667255281522005205, b: 16689630404941631121}
+            utf8: !<str> 于
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4957389477731180005, b: 2672713163768550304}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5322568145317983005, b: 17171541177145945274}
+            utf8: !<str> 屏
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5260691580841845776, b: 7756539361152222878}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4645916786341395058, b: 14343576110256851077}
+            utf8: !<str> 幕
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5635139282079705191, b: 15513427739525065121}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5644125777430336864, b: 3106300603329569930}
+            utf8: !<str> 上
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5079238083330959124, b: 1095158880905314447}
+            utf8: !<str> "\n"
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5221043891241228335, b: 12358833201891936898}
+            utf8: !<str> 方
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 49}
+        str: !<str> "举\n起\n右\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
+        richStr: !<str> "举\n起\n右\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
+        typeSettingParam: {localId: 56}
+        canvas: {localId: 57}
+        globalBackground: {localId: 58}
+        textLocale:
+          __class: TextLocale
+          value: LTRLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
           __class: Map
-          TextGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001559--00000000-0000-0000-0000-000000001559.material}
-          TextNeonGlowMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001568--00000000-0000-0000-0000-000000001568.material}
-          artText: {localId: 1, path: 00000000-0000-0000-0000-000000008000--00000000-0000-0000-0000-000000008000.ata}
-          autoFontSizeMax: 96
-          autoFontSizeMin: 24
-          autoSortingOrder: true
-          backgroundEnable: false
-          bloomColor: {r: 1, g: 1, b: 1, a: 1}
-          bloomOption: !<str> OutWard
-          bold: false
-          canvasSize: {x: 122.8135, y: 62.501}
-          enableRTL: false
-          extraType: !<str> TextJS
-          fontSize: 72
-          fontType: !<str> douyinti.otf
-          forceUpdateArtText: false
-          glow: false
-          glowHorizontalAngle: 0
-          glowIntensity: 0.5
-          glowRange: 0.5
-          glowVerticalAngle: 0
-          hasScreenTransform: true
-          horizontalAlignment: 1
-          innerShadowAlpha: 1
-          innerShadowAngle: 19
-          innerShadowColorRGBA: {r: 1, g: 0.875, b: 0, a: 0.9}
-          innerShadowDistance: 0.01999999955296516
-          innerShadowEnable: true
-          innerShadowFillMode: 0
-          innerShadowGradientAngle: 90
-          innerShadowGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          innerShadowGradientColorPos1: 0
-          innerShadowGradientColorPos2: 1
-          innerShadowGradientColorPos3: 0.5
-          innerShadowGradientQuality: 0
-          innerShadowGradientRangeMode: 1
-          innerShadowSmooth: 0.01666666753590107
-          innerShadowTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          innerShadowTextureAlpha: 1
-          innerShadowTextureAngle: 0
-          innerShadowTextureFlipX: false
-          innerShadowTextureFlipY: false
-          innerShadowTextureOffsetX: 0
-          innerShadowTextureOffsetY: 0
-          innerShadowTextureRange: -1
-          innerShadowTextureScale: 1
-          input: !<str> "举\n起\n右\n手\n，\n \n位\n于\n屏\n幕\n上\n方"
-          italic: false
-          keyboardImage: {localId: 1, path: 00000000-0000-0000-0000-000000001669--00000000-0000-0000-0000-000000001669.png}
-          keyboardMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000001659--00000000-0000-0000-0000-000000001659.material}
-          keyboardRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
-          letterAlpha: 1
-          letterBgAlpha: 1
-          letterBgColor: {r: 0, g: 0, b: 0, a: 1}
-          letterBgFillMode: 0
-          letterBgGradientAngle: 90
-          letterBgGradientColor1: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor2: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColor3: {r: 0, g: 0, b: 0, a: 1}
-          letterBgGradientColorPos1: 0
-          letterBgGradientColorPos2: 1
-          letterBgGradientColorPos3: 0.5
-          letterBgGradientQuality: 0
-          letterBgHeightCustomized: 0
-          letterBgRoundRadiusScale: 0
-          letterBgTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-          letterBgTextureOffsetX: 0
-          letterBgTextureOffsetY: 0
-          letterBgTextureScale: 1
-          letterBgWidthCustomized: 0
-          letterColor: {r: 0.7625, g: 0.2859375, b: 0, a: 1}
-          letterFillMode: 0
-          letterGradientAngle: 90
-          letterGradientColor1: {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
-          letterGradientColor2: {r: 0.1, g: 0.38125, b: 1, a: 1}
-          letterGradientColor3: {r: 1, g: 1, b: 1, a: 1}
-          letterGradientColorPos1: 0
-          letterGradientColorPos2: 1
-          letterGradientColorPos3: 0.5
-          letterGradientQuality: 0
-          letterGradientRangeMode: 1
-          letterSpacing: 0
-          letterTexture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
-          letterTextureAlpha: 1
-          letterTextureAngle: 0
-          letterTextureFlipX: false
-          letterTextureFlipY: false
-          letterTextureOffsetX: 0
-          letterTextureOffsetY: 0
-          letterTextureRange: -1
-          letterTextureScale: 1
-          lineBreakType: 1
-          lineSpacing: 0
-          maxInputWords: 50
-          outlineAlpha: 1
-          outlineColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          outlineEnable: false
-          outlineWidth: 30
-          shadowAlpha: 0.9
-          shadowAngle: -45
-          shadowColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-          shadowDistance: 10
-          shadowEnable: false
-          shadowLayers:
-            - {localId: 28}
-            - {localId: 30}
-          shadowSmooth: 0
-          shadowSmoothVersion: 1
-          sortingOrder: 1
-          textAdaptiveCanvasEnabled: false
-          textinputLock: false
-          underline: false
-          userEditable: false
-          verticalAlignment: 1
-          writingDirection: 0
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: true
     layer: 0
 visible: true
 config:
@@ -1046,6 +1629,7 @@ jsScriptSystems:
   - !<str> js/JSAssetSystem.js
   - !<str> js/GameRankingListSystem.js
   - !<str> js/AmazingProEditor.js
+  - !<str> js/IEJsEntrySystemScript.js
 enableMultiTouch: false
 enableLightMultiPass: false
 pixelLightCount: 4
@@ -1095,6 +1679,81 @@ prefabInstanceConfig:
             __class: Map
             sharedMaterials:
               - !<str> -#0
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 5143341460056218713, b: 3598571914601647778}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            serializedProperty:
+              __class: ScriptSerializedProperty
+              name: !<str> ""
+              guid: {a: 5457793449966251421, b: 13478474914932956804}
+              properties:
+                __class: Map
+                _position: {x: 0, y: 0}
+                angularDamping: 0
+                damping: 0
+                force: {x: 0, y: 0}
+                freezeX: false
+                freezeY: false
+                freezeZ: false
+                gravityScale: 1
+                initialAngularVelocity: 0
+                initialVelocity: {x: 0, y: 0}
+                mass: 1
+                rotation: 0
+                static: true
+                torque: 0
+                useGravity: false
+          modifyPropertiesPaths:
+            __class: Map
+            serializedProperty:
+              - !<str> -guid
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 5208995039498966987, b: 3026371853725093022}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            serializedProperty:
+              __class: ScriptSerializedProperty
+              name: !<str> ""
+              guid: {a: 4995332487616113752, b: 10378716516588941190}
+              properties:
+                __class: Map
+                emitCollisionEvent: false
+                fitImage: true
+                isTangible: false
+                offset: {x: 0, y: 0}
+                showCollider: true
+                size: {x: 3.118672, y: 30.12754}
+          modifyPropertiesPaths:
+            __class: Map
+            serializedProperty:
+              - !<str> -guid
+        - __class: ComponentOverride
+          name: !<str> ""
+          overrideObjectGuid: {a: 4884012838554453128, b: 8210296319861933244}
+          componentOverrideType:
+            __class: ComponentOverrideType
+            value: Modify
+          modifyProperties:
+            __class: Map
+            serializedProperty:
+              __class: ScriptSerializedProperty
+              name: !<str> ""
+              guid: {a: 5301421571793504919, b: 9516932082299872646}
+              properties:
+                __class: Map
+          modifyPropertiesPaths:
+            __class: Map
+            serializedProperty:
+              - !<str> -guid
         - __class: EntityOverride
           name: !<str> ""
           overrideObjectGuid: {a: 4828365036917385987, b: 4838761706436382885}
@@ -1164,6 +1823,8 @@ prefabInstanceConfig:
       prefabInstancId: {a: 0, b: 0}
       parentId: {a: 1676673396922178722, b: 8847049072144957826}
       transformSiblingIndex: 2
+      strippedObjects:
+        - {localId: 6}
 resourceRendererType:
   __class: RendererType
   value: Auto
@@ -1178,6 +1839,7 @@ parent: {localId: 3}
 children:
   - {localId: 4}
   - {localId: 5}
+  - {localId: 6}
   - {localId: 7}
   - {localId: 8}
   - {localId: 9}
@@ -1233,6 +1895,9 @@ pivot: {x: 0.5, y: 0}
 anchors: {x: 0.07517891, y: 1.646553, z: 0.2049676, w: 0.7942334}
 pixelsPerUnit: 32
 enablePivotMatrix: true
+--- !ScreenTransform &6
+prefab: {localId: 1, path: 2b5b4a3f-575b-323c-d3a7-95785963806f}
+prefabObjectGuid: {a: 5533560666591649383, b: 14723610311856229249}
 --- !ScreenTransform &7
 name: !<str> ""
 guid: {a: 18250736257599864219, b: 9025226426298266278}
@@ -1326,19 +1991,19 @@ enablePivotMatrix: false
 name: !<str> ""
 guid: {a: 2685039834826517633, b: 3748592932971300484}
 enabled: true
-localPosition: {x: 0.1467667, y: 0.01887131, z: 0}
+localPosition: {x: 3.958408, y: 1.521598, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 11}
 mobility:
   __class: Mobility
   value: Dynamic
-anchoredPosition: {x: 4.696533, y: 0.6038818}
-sizeDelta: {x: 720, y: 1280}
+anchoredPosition: {x: 126.6691, y: 48.69113}
+sizeDelta: {x: 413.7167, y: 128.9208}
 pivot: {x: 0.7771479, y: 0.858451}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
-enablePivotMatrix: false
+enablePivotMatrix: true
 --- !ScreenTransform &13
 name: !<str> ""
 guid: {a: 4415470178010973931, b: 10882553817156229537}
@@ -1374,7 +2039,7 @@ sizeDelta: {x: 720, y: 1280}
 pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
-enablePivotMatrix: false
+enablePivotMatrix: true
 --- !ScreenTransform &15
 name: !<str> ""
 guid: {a: 1679400808107688017, b: 2207463345827506818}
@@ -1392,7 +2057,561 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
+--- !LetterStyle &16
+name: !<str> ""
+guid: {a: 5052529654282128652, b: 2982258168560347070}
+version: 101
+fontId: !<str> ""
+fontfamily: !<str> font/douyinti.otf
+fontSize: 361.6898193359375
+fontPixelSize: -1
+fontStyle:
+  __class: FontStyle
+  value: NORMAL
+italicAngle: 10
+boldValue: 0.00800000037997961
+fontDecoration:
+  __class: FontDecorationType
+  value: NONE
+decorationWidth: 0.03999999910593033
+decorationOffset: 0.1500000059604645
+fill: {localId: 17}
+effectStyleId: !<str> ""
+effectStylePath: !<str> ""
+effectStyleParams: !<str> ""
+innerShadows:
+  - {localId: 18}
+letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+letterBgAlpha: 0
+selected: false
+--- !LetterStyleLayer &17
+name: !<str> ""
+guid: {a: 5619139239038597578, b: 14191464914596252093}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5596814668266378382, b: 12147800527723876255}
+  properties:
+    __class: Map
+    gradientColor1: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor2: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: FILL
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 1, g: 1, b: 1, a: 1}
+gradientColors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0
+shadowAngle: -45
+shadowFeather: -1
+shadowDiffuse: -1
 --- !LetterStyleLayer &18
+name: !<str> ""
+guid: {a: 5289514095341570478, b: 14886347236876674699}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 4965779331478173714, b: 16701386721674379453}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: INNER_SHADOW
+enable: false
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 0.9}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0.05000000074505806
+shadowAngle: -30
+shadowFeather: 0
+shadowDiffuse: -1
+--- !TextTypeSettingParam &19
+name: !<str> ""
+guid: {a: 5026345167080101337, b: 6341804995028924605}
+textAdaptiveCanvasEnabled: false
+autoAdaptDpiEnabled: false
+horizontalPadding: 0
+verticalPadding: 0
+letterSpacing: 0
+lineSpacing: 0
+wordWrapWidth: 15000
+wordWrapHeight: 15000
+canvasWHFixed: {x: 8274.335, y: 2578.416}
+typeSettingKind:
+  __class: TypesettingKind
+  value: HORIZONTAL
+typeSettingDirect:
+  __class: TypesettingDirect
+  value: LEFT2RIGHT
+typeSettingAlign:
+  __class: TypesettingAlign
+  value: CENTER
+typeSettingAlignVertical:
+  __class: TypesettingAlignVertical
+  value: CENTER
+lineBreakType:
+  __class: LineBreakType
+  value: AUTO_LINEBREAK
+enablePathTypeSetting: false
+mergingIntoOneLine: true
+arcCurveAngle: 0
+closestLineSpacing: false
+isWordWrappingEnabled: true
+autoWrapByWord: false
+wrappingEnabled: true
+autoFontSizeMax: 999999
+autoFontSizeMin: -1
+numberOfLines: 0
+containerSize: {x: 8274.335, y: 2578.416}
+wrapMode:
+  __class: WrappingMode
+  value: Wrap
+targetFontSize: inf
+widthFitMinFontSize: -1
+layoutMode:
+  __class: LayoutMode
+  value: AutoWidth
+--- !TextCanvas &20
+name: !<str> ""
+guid: {a: 4945340940619471438, b: 5863553922756278701}
+textRect: {x: -4137.167, y: -753.5205, w: 8274.335, h: 1507.041}
+canvasEnabled: false
+canvasColor: {x: 0, y: 0, z: 0, w: 1}
+canvasRoundCornerEnabled: false
+canvasWrappText: false
+canvasRoundRadius: 0
+canvasRoundRadiusScale: 0
+canvasCustomizedEnabled: false
+canvasWHCustomized: {x: 0, y: 0}
+canvasOffsetCustomized: {x: 0, y: 0}
+renderToRT: false
+renderToRTSizeMode: 0
+RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
+targetRTExtraSize: {x: 0, y: 0}
+canvasStyle:
+  __class: CanvasStyle
+  value: BoundingBox
+pixelTextRect: {x: -4137.167, y: -753.5205, w: 8274.335, h: 1507.041}
+--- !TextBackground &21
+name: !<str> ""
+guid: {a: 5283224656288696817, b: 13599744683288316296}
+enabled: true
+startIndex: 0
+endIndex: 0
+loop: false
+loopGap: 0
+renderType:
+  __class: TextBackgroundRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+alpha: 1
+scale: 1
+rotation: 0
+expandX: 0
+expandY: 0
+offsetX: 0
+offsetY: 0
+roundness: 0
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientStyle:
+  __class: GradientStyle
+  value: Linear
+--- !LetterStyle &22
+name: !<str> ""
+guid: {a: 5747424202563956216, b: 11518840716280864654}
+version: 101
+fontId: !<str> ""
+fontfamily: !<str> font/douyinti.otf
+fontSize: 361.6898193359375
+fontPixelSize: -1
+fontStyle:
+  __class: FontStyle
+  value: NORMAL
+italicAngle: 10
+boldValue: 0.00800000037997961
+fontDecoration:
+  __class: FontDecorationType
+  value: NONE
+decorationWidth: 0.03999999910593033
+decorationOffset: 0.1500000059604645
+fill: {localId: 23}
+effectStyleId: !<str> ""
+effectStylePath: !<str> ""
+effectStyleParams: !<str> ""
+innerShadows:
+  - {localId: 24}
+letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+letterBgAlpha: 0
+selected: false
+--- !LetterStyleLayer &23
+name: !<str> ""
+guid: {a: 5117811428503930338, b: 15793512207282189491}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5649050880322432801, b: 3702474458851271577}
+  properties:
+    __class: Map
+    gradientColor1: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor2: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: FILL
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 1, g: 1, b: 1, a: 1}
+gradientColors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0
+shadowAngle: -45
+shadowFeather: -1
+shadowDiffuse: -1
+--- !LetterStyleLayer &24
+name: !<str> ""
+guid: {a: 5174842056741066055, b: 5155333902236634802}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5590449487424963857, b: 438578954322121096}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: INNER_SHADOW
+enable: false
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 0.9}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0.05000000074505806
+shadowAngle: -30
+shadowFeather: 0
+shadowDiffuse: -1
+--- !TextTypeSettingParam &25
+name: !<str> ""
+guid: {a: 5718123396644959435, b: 1110793984831490492}
+textAdaptiveCanvasEnabled: false
+autoAdaptDpiEnabled: false
+horizontalPadding: 0
+verticalPadding: 0
+letterSpacing: 0
+lineSpacing: 0
+wordWrapWidth: 15000
+wordWrapHeight: 15000
+canvasWHFixed: {x: 14400, y: 25600}
+typeSettingKind:
+  __class: TypesettingKind
+  value: HORIZONTAL
+typeSettingDirect:
+  __class: TypesettingDirect
+  value: LEFT2RIGHT
+typeSettingAlign:
+  __class: TypesettingAlign
+  value: LEFT
+typeSettingAlignVertical:
+  __class: TypesettingAlignVertical
+  value: CENTER
+lineBreakType:
+  __class: LineBreakType
+  value: AUTO_LINEBREAK
+enablePathTypeSetting: false
+mergingIntoOneLine: true
+arcCurveAngle: 0
+closestLineSpacing: false
+isWordWrappingEnabled: true
+autoWrapByWord: false
+wrappingEnabled: true
+autoFontSizeMax: 999999
+autoFontSizeMin: -1
+numberOfLines: 0
+containerSize: {x: 14400, y: 25600}
+wrapMode:
+  __class: WrappingMode
+  value: Wrap
+targetFontSize: inf
+widthFitMinFontSize: -1
+layoutMode:
+  __class: LayoutMode
+  value: AutoWidth
+--- !TextCanvas &26
+name: !<str> ""
+guid: {a: 5705264706016433711, b: 9321916844319802783}
+textRect: {x: -7200, y: -753.5205, w: 14400, h: 1507.041}
+canvasEnabled: false
+canvasColor: {x: 0, y: 0, z: 0, w: 1}
+canvasRoundCornerEnabled: false
+canvasWrappText: false
+canvasRoundRadius: 0
+canvasRoundRadiusScale: 0
+canvasCustomizedEnabled: false
+canvasWHCustomized: {x: 0, y: 0}
+canvasOffsetCustomized: {x: 0, y: 0}
+renderToRT: false
+renderToRTSizeMode: 0
+RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
+targetRTExtraSize: {x: 0, y: 0}
+canvasStyle:
+  __class: CanvasStyle
+  value: BoundingBox
+pixelTextRect: {x: -7200, y: -753.5205, w: 14400, h: 1507.041}
+--- !TextBackground &27
+name: !<str> ""
+guid: {a: 5128893447181085892, b: 10546931182800040850}
+enabled: true
+startIndex: 0
+endIndex: 0
+loop: false
+loopGap: 0
+renderType:
+  __class: TextBackgroundRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+alpha: 1
+scale: 1
+rotation: 0
+expandX: 0
+expandY: 0
+offsetX: 0
+offsetY: 0
+roundness: 0
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientStyle:
+  __class: GradientStyle
+  value: Linear
+--- !LetterStyle &28
+name: !<str> ""
+guid: {a: 5457953906544793508, b: 5755874106005479051}
+version: 101
+fontId: !<str> ""
+fontfamily: !<str> font/douyinti.otf
+fontSize: 217.0138854980469
+fontPixelSize: -1
+fontStyle:
+  __class: FontStyle
+  value: NORMAL
+italicAngle: 10
+boldValue: 0.00800000037997961
+fontDecoration:
+  __class: FontDecorationType
+  value: NONE
+decorationWidth: 0.03999999910593033
+decorationOffset: 0.1500000059604645
+fill: {localId: 29}
+effectStyleId: !<str> ""
+effectStylePath: !<str> ""
+effectStyleParams: !<str> ""
+shadows:
+  - {localId: 30}
+innerShadows:
+  - {localId: 32}
+letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+letterBgAlpha: 0
+selected: false
+--- !LetterStyleLayer &29
+name: !<str> ""
+guid: {a: 5320725696166126404, b: 12024595251662595247}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5097944344449812413, b: 10834105557802407850}
+  properties:
+    __class: Map
+    gradientColor1: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor2: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: FILL
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 1, g: 1, b: 1, a: 1}
+gradientColors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0
+shadowAngle: -45
+shadowFeather: -1
+shadowDiffuse: -1
+--- !LetterStyleLayer &30
 name: !<str> ""
 guid: {a: 5243732349022311768, b: 8198920272169383061}
 serializedProperty:
@@ -1444,8 +2663,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 19}
---- !LetterStyleLayer &19
+  - {localId: 31}
+--- !LetterStyleLayer &31
 name: !<str> ""
 guid: {a: 5373472244827654216, b: 14032771200256796073}
 serializedProperty:
@@ -1494,20 +2713,179 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !Transform &21
+--- !LetterStyleLayer &32
+name: !<str> ""
+guid: {a: 4717562469878926042, b: 12905563502792729003}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5233015153859534016, b: 16223312810794019719}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: INNER_SHADOW
+enable: false
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 0.9}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0.05000000074505806
+shadowAngle: -30
+shadowFeather: 0
+shadowDiffuse: -1
+--- !TextTypeSettingParam &33
+name: !<str> ""
+guid: {a: 5377491867488499313, b: 2925062615241393599}
+textAdaptiveCanvasEnabled: false
+autoAdaptDpiEnabled: false
+horizontalPadding: 0
+verticalPadding: 0
+letterSpacing: 0
+lineSpacing: 0
+wordWrapWidth: 15000
+wordWrapHeight: 15000
+canvasWHFixed: {x: 14400, y: 25600}
+typeSettingKind:
+  __class: TypesettingKind
+  value: HORIZONTAL
+typeSettingDirect:
+  __class: TypesettingDirect
+  value: LEFT2RIGHT
+typeSettingAlign:
+  __class: TypesettingAlign
+  value: CENTER
+typeSettingAlignVertical:
+  __class: TypesettingAlignVertical
+  value: CENTER
+lineBreakType:
+  __class: LineBreakType
+  value: AUTO_LINEBREAK
+enablePathTypeSetting: false
+mergingIntoOneLine: true
+arcCurveAngle: 0
+closestLineSpacing: false
+isWordWrappingEnabled: true
+autoWrapByWord: false
+wrappingEnabled: true
+autoFontSizeMax: 999999
+autoFontSizeMin: -1
+numberOfLines: 0
+containerSize: {x: 14400, y: 25600}
+wrapMode:
+  __class: WrappingMode
+  value: Wrap
+targetFontSize: inf
+widthFitMinFontSize: -1
+layoutMode:
+  __class: LayoutMode
+  value: AutoWidth
+--- !TextCanvas &34
+name: !<str> ""
+guid: {a: 4825302006023255890, b: 803096401841286294}
+textRect: {x: -7200, y: -904.2245, w: 14400, h: 1808.449}
+canvasEnabled: false
+canvasColor: {x: 0, y: 0, z: 0, w: 1}
+canvasRoundCornerEnabled: false
+canvasWrappText: false
+canvasRoundRadius: 0
+canvasRoundRadiusScale: 0
+canvasCustomizedEnabled: false
+canvasWHCustomized: {x: 0, y: 0}
+canvasOffsetCustomized: {x: 0, y: 0}
+renderToRT: false
+renderToRTSizeMode: 0
+RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
+targetRTExtraSize: {x: 0, y: 0}
+canvasStyle:
+  __class: CanvasStyle
+  value: BoundingBox
+pixelTextRect: {x: -7200, y: -904.2245, w: 14400, h: 1808.449}
+--- !TextBackground &35
+name: !<str> ""
+guid: {a: 5651184259230597892, b: 17427898715142272661}
+enabled: true
+startIndex: 0
+endIndex: 0
+loop: false
+loopGap: 0
+renderType:
+  __class: TextBackgroundRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+alpha: 1
+scale: 1
+rotation: 0
+expandX: 0
+expandY: 0
+offsetX: 0
+offsetY: 0
+roundness: 0
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientStyle:
+  __class: GradientStyle
+  value: Linear
+--- !Transform &36
 name: !<str> ""
 guid: {a: 12703648959605599773, b: 11069188263942339246}
 enabled: true
 localPosition: {x: 0, y: 0, z: 40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 22}
+parent: {localId: 37}
 children:
-  - {localId: 23}
+  - {localId: 38}
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &22
+--- !Transform &37
 name: !<str> ""
 guid: {a: 14502285359148895565, b: 6990832493604956058}
 enabled: true
@@ -1515,18 +2893,18 @@ localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 children:
-  - {localId: 21}
+  - {localId: 36}
 mobility:
   __class: Mobility
   value: Dynamic
---- !ScreenTransform &23
+--- !ScreenTransform &38
 name: !<str> ""
 guid: {a: 5279305931016844863, b: 17335620103758861733}
 enabled: true
 localPosition: {x: -23.84438, y: 0, z: -40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 21}
+parent: {localId: 36}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1536,7 +2914,88 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !LetterStyleLayer &24
+--- !LetterStyle &39
+name: !<str> ""
+guid: {a: 4915246133007432047, b: 9293099019752275888}
+version: 101
+fontId: !<str> ""
+fontfamily: !<str> font/douyinti.otf
+fontSize: 260.4166564941406
+fontPixelSize: -1
+fontStyle:
+  __class: FontStyle
+  value: NORMAL
+italicAngle: 10
+boldValue: 0.00800000037997961
+fontDecoration:
+  __class: FontDecorationType
+  value: NONE
+decorationWidth: 0.03999999910593033
+decorationOffset: 0.1500000059604645
+fill: {localId: 40}
+effectStyleId: !<str> ""
+effectStylePath: !<str> ""
+effectStyleParams: !<str> ""
+shadows:
+  - {localId: 41}
+  - {localId: 43}
+innerShadows:
+  - {localId: 45}
+letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+letterBgAlpha: 0
+selected: false
+--- !LetterStyleLayer &40
+name: !<str> ""
+guid: {a: 5609756626120049199, b: 209249342229222818}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 4978722364296396551, b: 1852458690893655946}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
+    gradientColor2: {r: 0.1, g: 0.38125, b: 1, a: 1}
+    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: FILL
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0.7625, g: 0.2859375, b: 0, a: 1}
+gradientColors:
+  - {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
+  - {r: 0.1, g: 0.38125, b: 1, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0
+shadowAngle: -45
+shadowFeather: -1
+shadowDiffuse: -1
+--- !LetterStyleLayer &41
 name: !<str> ""
 guid: {a: 4710868592583539893, b: 1495256886244204727}
 serializedProperty:
@@ -1590,8 +3049,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 25}
---- !LetterStyleLayer &25
+  - {localId: 42}
+--- !LetterStyleLayer &42
 name: !<str> ""
 guid: {a: 4829434516183276391, b: 12861607758288196483}
 serializedProperty:
@@ -1643,7 +3102,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &26
+--- !LetterStyleLayer &43
 name: !<str> ""
 guid: {a: 5087236045420531926, b: 11513784443220059062}
 serializedProperty:
@@ -1697,8 +3156,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 27}
---- !LetterStyleLayer &27
+  - {localId: 44}
+--- !LetterStyleLayer &44
 name: !<str> ""
 guid: {a: 5316096405558108415, b: 5404558936533070259}
 serializedProperty:
@@ -1750,7 +3209,247 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &28
+--- !LetterStyleLayer &45
+name: !<str> ""
+guid: {a: 4787216138128132436, b: 11226046805062189460}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 4677240279383268762, b: 15294966569067233161}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: INNER_SHADOW
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 1, g: 0.875, b: 0, a: 0.9}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0.000199999994947575
+shadowAngle: 19
+shadowFeather: 0.002777777845039964
+shadowDiffuse: -1
+--- !TextTypeSettingParam &46
+name: !<str> ""
+guid: {a: 4925777601612435871, b: 4354847453008879021}
+textAdaptiveCanvasEnabled: false
+autoAdaptDpiEnabled: false
+horizontalPadding: 0
+verticalPadding: 0
+letterSpacing: 0
+lineSpacing: 0
+wordWrapWidth: 15000
+wordWrapHeight: 15000
+canvasWHFixed: {x: 22749.14, y: 15166.11}
+typeSettingKind:
+  __class: TypesettingKind
+  value: HORIZONTAL
+typeSettingDirect:
+  __class: TypesettingDirect
+  value: LEFT2RIGHT
+typeSettingAlign:
+  __class: TypesettingAlign
+  value: CENTER
+typeSettingAlignVertical:
+  __class: TypesettingAlignVertical
+  value: CENTER
+lineBreakType:
+  __class: LineBreakType
+  value: AUTO_LINEBREAK
+enablePathTypeSetting: false
+mergingIntoOneLine: true
+arcCurveAngle: 0
+closestLineSpacing: false
+isWordWrappingEnabled: true
+autoWrapByWord: false
+wrappingEnabled: true
+autoFontSizeMax: 999999
+autoFontSizeMin: -1
+numberOfLines: 0
+containerSize: {x: 22749.14, y: 15166.11}
+wrapMode:
+  __class: WrappingMode
+  value: Wrap
+targetFontSize: inf
+widthFitMinFontSize: -1
+layoutMode:
+  __class: LayoutMode
+  value: AutoWidth
+--- !TextCanvas &47
+name: !<str> ""
+guid: {a: 4664843755600294164, b: 5353230035081508271}
+textRect: {x: -7200, y: -625, w: 14400, h: 1250}
+canvasEnabled: false
+canvasColor: {x: 0, y: 0, z: 0, w: 1}
+canvasRoundCornerEnabled: false
+canvasWrappText: false
+canvasRoundRadius: 0
+canvasRoundRadiusScale: 0
+canvasCustomizedEnabled: false
+canvasWHCustomized: {x: 0, y: 0}
+canvasOffsetCustomized: {x: 0, y: 0}
+renderToRT: false
+renderToRTSizeMode: 0
+RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
+targetRTExtraSize: {x: 0, y: 0}
+canvasStyle:
+  __class: CanvasStyle
+  value: BoundingBox
+pixelTextRect: {x: -7200, y: -625, w: 14400, h: 1250}
+--- !TextBackground &48
+name: !<str> ""
+guid: {a: 4638520804700356115, b: 5799143755661833618}
+enabled: true
+startIndex: 0
+endIndex: 0
+loop: false
+loopGap: 0
+renderType:
+  __class: TextBackgroundRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+alpha: 1
+scale: 1
+rotation: 0
+expandX: 0
+expandY: 0
+offsetX: 0
+offsetY: 0
+roundness: 0
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientStyle:
+  __class: GradientStyle
+  value: Linear
+--- !LetterStyle &49
+name: !<str> ""
+guid: {a: 5431261538594455949, b: 7601865066459421329}
+version: 101
+fontId: !<str> ""
+fontfamily: !<str> font/douyinti.otf
+fontSize: 260.4166564941406
+fontPixelSize: -1
+fontStyle:
+  __class: FontStyle
+  value: NORMAL
+italicAngle: 10
+boldValue: 0.00800000037997961
+fontDecoration:
+  __class: FontDecorationType
+  value: NONE
+decorationWidth: 0.03999999910593033
+decorationOffset: 0.1500000059604645
+fill: {localId: 50}
+effectStyleId: !<str> ""
+effectStylePath: !<str> ""
+effectStyleParams: !<str> ""
+shadows:
+  - {localId: 51}
+  - {localId: 53}
+innerShadows:
+  - {localId: 55}
+letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+letterBgAlpha: 0
+selected: false
+--- !LetterStyleLayer &50
+name: !<str> ""
+guid: {a: 5188541704469199949, b: 12831849578624273567}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5300104100309014044, b: 544375686845269632}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
+    gradientColor2: {r: 0.1, g: 0.38125, b: 1, a: 1}
+    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: FILL
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0.7625, g: 0.2859375, b: 0, a: 1}
+gradientColors:
+  - {r: 0.05143229, g: 0.02083333, b: 1, a: 1}
+  - {r: 0.1, g: 0.38125, b: 1, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0
+shadowAngle: -45
+shadowFeather: -1
+shadowDiffuse: -1
+--- !LetterStyleLayer &51
 name: !<str> ""
 guid: {a: 4924099446084648570, b: 9176674933891738003}
 serializedProperty:
@@ -1804,8 +3503,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 29}
---- !LetterStyleLayer &29
+  - {localId: 52}
+--- !LetterStyleLayer &52
 name: !<str> ""
 guid: {a: 4813199589328640325, b: 10195091613728774054}
 serializedProperty:
@@ -1857,7 +3556,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &30
+--- !LetterStyleLayer &53
 name: !<str> ""
 guid: {a: 4933739981884299124, b: 1131934480070876325}
 serializedProperty:
@@ -1911,8 +3610,8 @@ shadowAngle: -45
 shadowFeather: 0
 shadowDiffuse: -1
 shadowStrokes:
-  - {localId: 31}
---- !LetterStyleLayer &31
+  - {localId: 54}
+--- !LetterStyleLayer &54
 name: !<str> ""
 guid: {a: 4981764642541384380, b: 15698218064354975401}
 serializedProperty:
@@ -1964,3 +3663,162 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
+--- !LetterStyleLayer &55
+name: !<str> ""
+guid: {a: 4994348791939978905, b: 1634023085979097752}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5047066279450300712, b: 810310541401770379}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: INNER_SHADOW
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 1, g: 0.875, b: 0, a: 0.9}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0.000199999994947575
+shadowAngle: 19
+shadowFeather: 0.002777777845039964
+shadowDiffuse: -1
+--- !TextTypeSettingParam &56
+name: !<str> ""
+guid: {a: 5018644117327090968, b: 13751195230089018274}
+textAdaptiveCanvasEnabled: false
+autoAdaptDpiEnabled: false
+horizontalPadding: 0
+verticalPadding: 0
+letterSpacing: 0
+lineSpacing: 0
+wordWrapWidth: 15000
+wordWrapHeight: 15000
+canvasWHFixed: {x: 22627.79, y: 15085.2}
+typeSettingKind:
+  __class: TypesettingKind
+  value: HORIZONTAL
+typeSettingDirect:
+  __class: TypesettingDirect
+  value: LEFT2RIGHT
+typeSettingAlign:
+  __class: TypesettingAlign
+  value: CENTER
+typeSettingAlignVertical:
+  __class: TypesettingAlignVertical
+  value: CENTER
+lineBreakType:
+  __class: LineBreakType
+  value: AUTO_LINEBREAK
+enablePathTypeSetting: false
+mergingIntoOneLine: true
+arcCurveAngle: 0
+closestLineSpacing: false
+isWordWrappingEnabled: true
+autoWrapByWord: false
+wrappingEnabled: true
+autoFontSizeMax: 999999
+autoFontSizeMin: -1
+numberOfLines: 0
+containerSize: {x: 22627.79, y: 15085.2}
+wrapMode:
+  __class: WrappingMode
+  value: Wrap
+targetFontSize: inf
+widthFitMinFontSize: -1
+layoutMode:
+  __class: LayoutMode
+  value: AutoWidth
+--- !TextCanvas &57
+name: !<str> ""
+guid: {a: 5720313487957797069, b: 17945116409681168287}
+textRect: {x: -7200, y: -625, w: 14400, h: 1250}
+canvasEnabled: false
+canvasColor: {x: 0, y: 0, z: 0, w: 1}
+canvasRoundCornerEnabled: false
+canvasWrappText: false
+canvasRoundRadius: 0
+canvasRoundRadiusScale: 0
+canvasCustomizedEnabled: false
+canvasWHCustomized: {x: 0, y: 0}
+canvasOffsetCustomized: {x: 0, y: 0}
+renderToRT: false
+renderToRTSizeMode: 0
+RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
+targetRTExtraSize: {x: 0, y: 0}
+canvasStyle:
+  __class: CanvasStyle
+  value: BoundingBox
+pixelTextRect: {x: -7200, y: -625, w: 14400, h: 1250}
+--- !TextBackground &58
+name: !<str> ""
+guid: {a: 5459305124983188535, b: 5973182045076404379}
+enabled: true
+startIndex: 0
+endIndex: 0
+loop: false
+loopGap: 0
+renderType:
+  __class: TextBackgroundRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+alpha: 1
+scale: 1
+rotation: 0
+expandX: 0
+expandY: 0
+offsetX: 0
+offsetY: 0
+roundness: 0
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientStyle:
+  __class: GradientStyle
+  value: Linear

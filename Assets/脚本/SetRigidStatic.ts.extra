@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "cad8d8b4-b0e8-e075-dda2-9d9ce5ce732c",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "SetRigidStatic",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": false,
+    "isUserScript": true
+  }
+]

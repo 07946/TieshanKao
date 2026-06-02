@@ -1,17 +1,89 @@
-declare function customNode(): (target: BaseUserConstructor<BasicScriptNode>) => void;
-declare function component(): (target: BaseUserConstructor<APJS.BasicScriptComponent>) => void;
-declare function input(type?: string): any;
-declare function output(type?: string): any;
-
 /**
- * Internal decorator used to mark properties that should serialize scene object references.
- * This is typically used internally by the engine for proper scene object serialization.
+ * Decorator that marks a class as a custom node.
+ * Custom nodes can be used in visual scripting graphs to create reusable logic blocks.
+ * This decorator should be applied to classes that extend BasicScriptNode.
  *
- * @param target - The target object
- * @param key - The property key
+ * @returns Class decorator function
  *
- * @internal
+ * @example
+ * ```typescript
+ * @customNode()
+ * export class MyCustomNode extends BasicScriptNode {
+ *   @input()
+ *   public inputValue: number = 0;
+ *
+ *   @output()
+ *   public outputValue: number = 0;
+ *
+ *   public execute(): void {
+ *     this.outputValue = this.inputValue * 2;
+ *   }
+ * }
+ * ```
  */
+declare function customNode(): (target: BaseUserConstructor<BasicScriptNode>) => void;
+/**
+ * Decorator that marks a class as a script component.
+ * Script components can be attached to scene objects to add custom behavior.
+ * This decorator should be applied to classes that extend APJS.BasicScriptComponent.
+ *
+ * @returns Class decorator function
+ *
+ * @example
+ * ```typescript
+ * @component()
+ * export class PlayerController extends APJS.BasicScriptComponent {
+ *   @serializeProperty
+ *   public moveSpeed: number = 5;
+ *
+ *   onUpdate(deltaTime: number): void {
+ *     // Movement logic here
+ *   }
+ * }
+ * ```
+ */
+declare function component<T extends typeof APJS.BasicScriptComponent>(): (target: T) => void;
+/**
+ * Decorator that marks a property as an input port for custom nodes.
+ * Input ports allow data to flow into the node from other nodes in a visual scripting graph.
+ *
+ * @example
+ * ```typescript
+ * @customNode()
+ * export class MathNode extends BasicScriptNode {
+ *   @input()
+ *   public operandA: number = 0;
+ *
+ *   @input()
+ *   public operandB: number = 0;
+ *
+ *   @output()
+ *   public result: number = 0;
+ * }
+ * ```
+ */
+declare function input(type?: string): (target: any, key: string) => any;
+/**
+ * Decorator that marks a property as an output port for custom nodes.
+ * Output ports allow data to flow from this node to other nodes in a visual scripting graph.
+ *
+ * @example
+ * ```typescript
+ * @customNode()
+ * export class StringConcatNode extends BasicScriptNode {
+ *   @input()
+ *   public stringA: string = "";
+ *
+ *   @input()
+ *   public stringB: string = "";
+ *
+ *   @output()
+ *   public concatenated: string = "";
+ * }
+ * ```
+ */
+declare function output(type?: string): (target: any, key: string) => any;
+
 declare function serializeSceneObjectFlag(target: any, key: string): void;
 /**
  * Decorator that marks a property for serialization.
@@ -22,7 +94,8 @@ declare function serializeSceneObjectFlag(target: any, key: string): void;
  *
  * @example
  * ```typescript
- * class PlayerData extends APJS.BasicScriptComponent {
+ * @component()
+ * export class PlayerData extends APJS.BasicScriptComponent {
  *   // Usage without parentheses
  *   @serializeProperty
  *   public playerName: string = "Player";
@@ -47,7 +120,8 @@ declare function serializeProperty(): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class GameSettings extends APJS.BasicScriptComponent {
+ * @component()
+ * export class GameSettings extends APJS.BasicScriptComponent {
  *   @serializeProperty
  *   public gameMode: string = "normal";
  *
@@ -66,7 +140,8 @@ declare function serializeProperty(target: any, key: string): void;
  *
  * @example
  * ```typescript
- * class LightController extends APJS.BasicScriptComponent {
+ * @component()
+ * export class LightController extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   @label("Light Color")
  *   public color: vec3 = new vec3(1, 1, 1);
@@ -91,7 +166,8 @@ declare function label(label: string): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class Statistics extends APJS.BasicScriptComponent {
+ * @component()
+ * export class Statistics extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public totalScore: number = 0;
  *
@@ -111,7 +187,8 @@ declare function readOnly(): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class PlayerStats extends APJS.BasicScriptComponent {
+ * @component()
+ * export class PlayerStats extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   @readOnly
  *   public playerId: string = "player_001";
@@ -134,7 +211,8 @@ declare function readOnly(target: any, key: string): void;
  *
  * @example
  * ```typescript
- * class CameraSettings extends APJS.BasicScriptComponent {
+ * @component()
+ * export class CameraSettings extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   @slider(0, 180, 1)
  *   public fov: number = 60;
@@ -161,7 +239,8 @@ declare function slider(min: number, max: number, step?: number): (target: any, 
  *
  * @example
  * ```typescript
- * class GridSettings extends APJS.BasicScriptComponent {
+ * @component()
+ * export class GridSettings extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   @spinBox(1, 100, 1)
  *   public gridSize: number = 10;
@@ -186,7 +265,8 @@ declare function spinBox(min: number, max: number, step?: number): (target: any,
  *
  * @example
  * ```typescript
- * class QualitySettings extends APJS.BasicScriptComponent {
+ * @component()
+ * export class QualitySettings extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   @dropDown([
  *       ["Low", 0],
@@ -206,17 +286,18 @@ declare function spinBox(min: number, max: number, step?: number): (target: any,
  * }
  * ```
  */
-declare function dropDown(options: [string, string][] | [string, number][]): (target: any, key: string) => any;
+declare function dropDown(options: [string, string][]|[string, number][]): (target: any, key: string) => any;
 /**
  * Decorator that creates a multi-line text area control for string properties in the inspector.
  * Useful for longer text content that needs multiple lines.
  *
- * @param height - The height of the text area in line height
+ * @param [height] - Optional height of the text area in line height. Default is 3.
  * @returns Property decorator function
  *
  * @example
  * ```typescript
- * class DialogSystem extends APJS.BasicScriptComponent {
+ * @component()
+ * export class DialogSystem extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   @textArea(2)
  *   public dialogText: string = "Welcome to the game!";
@@ -231,7 +312,7 @@ declare function dropDown(options: [string, string][] | [string, number][]): (ta
  * }
  * ```
  */
-declare function textArea(height: number): (target: any, key: string) => any;
+declare function textArea(height?: number): (target: any, key: string) => any;
 /**
  * Decorator that adds a header text in the inspector UI, useful for grouping related properties.
  * Creates a visual section header to organize the inspector layout.
@@ -241,7 +322,8 @@ declare function textArea(height: number): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class PlayerController extends APJS.BasicScriptComponent {
+ * @component()
+ * export class PlayerController extends APJS.BasicScriptComponent {
  *   @header("Movement Settings")
  *   @serializeProperty()
  *   public moveSpeed: number = 5;
@@ -259,7 +341,8 @@ declare function header(content: string): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class EffectController extends APJS.BasicScriptComponent {
+ * @component()
+ * export class EffectController extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public enableEffect: boolean = false;
  *
@@ -283,7 +366,8 @@ declare function showIf(propertyName: string, condition: string | number | boole
  *
  * @example
  * ```typescript
- * class AdvancedSettings extends APJS.BasicScriptComponent {
+ * @component()
+ * export class AdvancedSettings extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   @tooltip("Controls the overall brightness of the scene")
  *   @slider(0, 2, 0.1)
@@ -305,7 +389,8 @@ declare function tooltip(content: string): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class GameManager extends APJS.BasicScriptComponent {
+ * @component()
+ * export class GameManager extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public gameTitle: string = "My Game";
  *
@@ -335,7 +420,8 @@ declare function separator(): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class AudioManager extends APJS.BasicScriptComponent {
+ * @component()
+ * export class AudioManager extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public masterVolume: number = 1;
  *
@@ -359,7 +445,8 @@ declare function separator(target: any, key: string): void;
  *
  * @example
  * ```typescript
- * class ComplexComponent extends APJS.BasicScriptComponent {
+ * @component()
+ * export class ComplexComponent extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public enabled: boolean = true;
  *
@@ -385,7 +472,8 @@ declare function space(heightPixels: number): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class MaterialSettings extends APJS.BasicScriptComponent {
+ * @component()
+ * export class MaterialSettings extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public materialName: string = "Default";
  *
@@ -423,7 +511,8 @@ declare function groupBegin(groupName: string): (target: any, key: string) => an
  *
  * @example
  * ```typescript
- * class VehicleController extends APJS.BasicScriptComponent {
+ * @component()
+ * export class VehicleController extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public vehicleType: string = "car";
  *
@@ -459,7 +548,8 @@ declare function groupEnd(): (target: any, key: string) => any;
  *
  * @example
  * ```typescript
- * class WeaponStats extends APJS.BasicScriptComponent {
+ * @component()
+ * export class WeaponStats extends APJS.BasicScriptComponent {
  *   @serializeProperty()
  *   public weaponName: string = "Sword";
  *
@@ -478,5 +568,43 @@ declare function groupEnd(): (target: any, key: string) => any;
  * ```
  */
 declare function groupEnd(target: any, key: string): void;
+/**
+ * Decorator that disables the pin functionality for a property in the inspector UI.
+ * When applied to a property, it prevents users from pinning that property to the component header.
+ * Can be used with or without parentheses.
+ *
+ * @returns Property decorator function when used with parentheses
+ *
+ * @example
+ * ```typescript
+ * @component()
+ * export class MyComponent extends APJS.BasicScriptComponent {
+ *   @serializeProperty()
+ *   @disablePin()
+ *   public importantConfig: string = "critical setting";
+ *
+ *   @serializeProperty()
+ *   @disablePin
+ *   public temporaryValue: number = 0;
+ * }
+ * ```
+ */
 declare function disablePin(): (target: any, key: string) => any;
+/**
+ * Decorator that disables the pin functionality for a property in the inspector UI.
+ * This is the direct application form without parentheses.
+ *
+ * @param target - The target object
+ * @param key - The property key
+ *
+ * @example
+ * ```typescript
+ * @component()
+ * export class MyComponent extends APJS.BasicScriptComponent {
+ *   @serializeProperty()
+ *   @disablePin
+ *   public importantConfig: string = "critical setting";
+ * }
+ * ```
+ */
 declare function disablePin(target: any, key: string): void;

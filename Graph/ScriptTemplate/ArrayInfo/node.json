@@ -39,7 +39,11 @@
 		"Material",
 		"ContactInfo",
 		"RayHitInfo2D",
-		"RayHitInfo"
+		"RayHitInfo",
+		"GameRankingInfo",
+		"VoteDataInfo",
+		"RatingDataInfo",
+		"GroupGameRankingInfo"
 	],
 	"category": "Utility",
 	"version": "2.0.0",

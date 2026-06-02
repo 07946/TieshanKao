@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "c55c60ac-861b-c634-fdab-d8c932e2895c",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "DelayStatic",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

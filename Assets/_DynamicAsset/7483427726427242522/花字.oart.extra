@@ -6,21 +6,22 @@
     },
     "extraType": "ArtTextResItem",
     "name": "花字",
-    "expandInPanel": false,
-    "objGuid": "",
     "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
     "rttiType": "ArtTextAsset",
     "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
     "letterFillMode": 1,
-    "letterGradientQuality": 0,
     "letterColor": [
       0.1328125,
       0,
       0.8500000238418579,
       1
     ],
+    "letterGradientQuality": 0,
     "letterGradientColor1": [
       0.0514322929084301,
       0.02083333395421505,
@@ -42,25 +43,25 @@
     "letterGradientColorPos1": 0,
     "letterGradientColorPos2": 1,
     "letterGradientColorPos3": 0.5,
-    "letterGradientAngle": 90,
     "letterGradientRangeMode": 1,
+    "letterGradientAngle": 90,
+    "textFillArea": 0,
     "letterTextureScale": 1,
     "letterTextureOffsetX": 0,
     "letterTextureOffsetY": 0,
-    "letterAlpha": 1,
-    "textFillArea": 0,
     "letterTextureFlipX": false,
     "letterTextureFlipY": false,
     "letterTextureAlpha": 1,
     "letterTextureAngle": 0,
     "letterTextureRange": -1,
+    "letterAlpha": 1,
     "outlineLayers": [
       {
         "_rtti": {
-          "handle": 4119661133
+          "handle": 757834597
         },
         "_typedRtti": {
-          "handle": 4119661133
+          "handle": 757834597
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -89,10 +90,10 @@
     "shadowLayers": [
       {
         "_rtti": {
-          "handle": 2684659402
+          "handle": 4025559287
         },
         "_typedRtti": {
-          "handle": 2684659402
+          "handle": 4025559287
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -124,6 +125,7 @@
     "shadowTextureGuids": [],
     "shadowOutlineTextureGuids": [],
     "innerShadowTextureGuids": [],
-    "resourceFilePath": "C:\\Users\\10799\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7483427726427242522\\花字.oart"
+    "objGuid": "",
+    "references": []
   }
 ]

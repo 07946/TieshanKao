@@ -6,14 +6,22 @@
     },
     "extraType": "ResItemVSSubgraph",
     "name": "播放反馈动效",
-    "expandInPanel": true,
-    "objGuid": "",
     "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
     "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
     "assetPackageID": "7322357090683699227",
     "resourceFilePath": "/Users/haoshengli/Library/Application Support/DouyinAR/package/7322357090683699227/播放反馈动效.ssubgraph",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000001e",
+        "propertyName": "SubgraphReference_0"
+      }
+    ],
     "combinedWithNodeLibary": true,
     "assetID": "7322357090683699227"
   }

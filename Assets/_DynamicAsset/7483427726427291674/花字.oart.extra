@@ -6,21 +6,22 @@
     },
     "extraType": "ArtTextResItem",
     "name": "花字",
-    "expandInPanel": false,
-    "objGuid": "",
     "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
     "rttiType": "ArtTextAsset",
     "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
     "letterFillMode": 0,
-    "letterGradientQuality": 0,
     "letterColor": [
       0.762499988079071,
       0.28593748807907104,
       0,
       1
     ],
+    "letterGradientQuality": 0,
     "letterGradientColor1": [
       1,
       1,
@@ -42,26 +43,26 @@
     "letterGradientColorPos1": 0,
     "letterGradientColorPos2": 1,
     "letterGradientColorPos3": 0.5,
-    "letterGradientAngle": 90,
     "letterGradientRangeMode": 1,
+    "letterGradientAngle": 90,
+    "textFillArea": 0,
     "letterTextureScale": 1,
     "letterTextureOffsetX": 0,
     "letterTextureOffsetY": 0,
-    "letterAlpha": 1,
-    "textFillArea": 0,
     "letterTextureFlipX": false,
     "letterTextureFlipY": false,
     "letterTextureAlpha": 1,
     "letterTextureAngle": 0,
     "letterTextureRange": -1,
+    "letterAlpha": 1,
     "outlineLayers": [],
     "shadowLayers": [
       {
         "_rtti": {
-          "handle": 47468350
+          "handle": 3818789578
         },
         "_typedRtti": {
-          "handle": 47468350
+          "handle": 3818789578
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -88,10 +89,10 @@
       },
       {
         "_rtti": {
-          "handle": 2664186195
+          "handle": 4264057303
         },
         "_typedRtti": {
-          "handle": 2664186195
+          "handle": 4264057303
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -120,10 +121,10 @@
     "innerShadowLayers": [
       {
         "_rtti": {
-          "handle": 518123259
+          "handle": 1802310608
         },
         "_typedRtti": {
-          "handle": 518123259
+          "handle": 1802310608
         },
         "_gradientQuality": 0,
         "_gradientColor1": {
@@ -154,6 +155,7 @@
     "shadowTextureGuids": [],
     "shadowOutlineTextureGuids": [],
     "innerShadowTextureGuids": [],
-    "resourceFilePath": "C:\\Users\\10799\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7483427726427291674\\花字.oart"
+    "objGuid": "",
+    "references": []
   }
 ]

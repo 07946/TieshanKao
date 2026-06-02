@@ -6,13 +6,21 @@
     },
     "extraType": "ResItemAnimatedTexture",
     "name": "爆炸",
-    "expandInPanel": false,
-    "objGuid": "",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
+    "version": "0.2.0",
     "rttiType": "Texture",
     "authorizationInfo": "",
-    "resourceFilePath": "D:\\DouyinAR\\Douyin AR\\Resources\\BuiltinResource\\assets\\jsAssets\\default.animTex"
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "D:\\DouyinAR\\Douyin AR\\Resources\\BuiltinResource\\assets\\jsAssets\\default.animTex",
+    "references": [
+      {
+        "guid": "90ff8355-29e9-f257-230d-3ed29eb0e2fb",
+        "propertyName": "textureSequence"
+      }
+    ]
   }
 ]

@@ -1,7 +1,7 @@
 {
   "name": "动感吃豆人",
-  "lastModified": "Thu, 11 Dec 2025 11:37:56 GMT",
-  "version": "7.5.1",
+  "lastModified": "Tue, 02 Jun 2026 01:49:00 GMT",
+  "version": "8.6.1",
   "internalVersion": "4.0.0",
   "toolName": "Douyin AR",
   "projectID": "45c6c851-952a-76b7-47ac-2010d213874d",
@@ -77,9 +77,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 35178524580,
-  "durationCreation": 178709785,
-  "durationBackground": 35268793,
+  "durationToCreate": 50090388438,
+  "durationCreation": 179185223,
+  "durationBackground": 35380290,
   "autoResetEffect": true,
   "selectedIdList": [],
   "effectHint": "",
@@ -88,7 +88,7 @@
   "LastVideoInput": {
     "type": "preview_localmedia",
     "name": "C:\\Users\\10799\\Videos\\铁山靠.mp4",
-    "index": 85,
+    "index": -1,
     "resourceUrl": "C:\\Users\\10799\\Videos\\铁山靠.mp4"
   },
   "inhouse_extension": {
@@ -106,11 +106,11 @@
   "templateName": "动感吃豆人",
   "soundStartTime": 0,
   "soundEndTime": 0,
-  "effectSize": 1965505,
+  "effectSize": 1961392,
   "effectPackagePath": "C:\\Users\\10799\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\submit\\package\\effect.zip",
   "effectUploadResult": {
-    "uri": "KlDTuQa1mJLs9cpntpX70O0R97tm4WNZ+qrFFqfFFi4gfX1h5k7iTXXA+jwVGT3S2e/GSTACFCpPoIZPEbgYK/glTy5aBJHx9wMh3A==",
-    "decrypted_uri": "ies.fe.effect/356bc9421bc50df4ce8b2981cb6a475a",
-    "url": "https://lf9-effectplatform-sign.byteeffecttos.com/ies.fe.effect/356bc9421bc50df4ce8b2981cb6a475a?x-expires=1766055461&x-signature=JUeKNa3OEL87xUxyXgk6HTU4Mp0%3D"
+    "uri": "eM5ltpLIzxFqNcGfUeU+ShxjZtZHX00atlprmr7WgN04BFSkMtDh6XY/UAiwviQQ/iJCq4+iXQd4dtd17LwUHQkn+nOcpQikgc+xjw==",
+    "decrypted_uri": "ies.fe.effect/196daa26213d509aa8bcca62195a0ceb",
+    "url": "https://lf6-effectplatform-sign.byteeffecttos.com/ies.fe.effect/196daa26213d509aa8bcca62195a0ceb?x-expires=1780969637&x-signature=MdCQ5dGjkrtP1TflZLm%2BYt1%2BCBo%3D"
   }
 }

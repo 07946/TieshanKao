@@ -6,13 +6,21 @@
     },
     "extraType": "ResItemAnimatedTexture",
     "name": "动作",
-    "expandInPanel": false,
-    "objGuid": "",
-    "version": "0.1.0",
-    "isVisibleInInspector": true,
-    "hideInPanel": false,
+    "version": "0.2.0",
     "rttiType": "Texture",
     "authorizationInfo": "",
-    "resourceFilePath": "D:\\DouyinAR\\Douyin AR\\Resources\\BuiltinResource\\assets\\jsAssets\\default.animTex"
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "D:\\DouyinAR\\Douyin AR\\Resources\\BuiltinResource\\assets\\jsAssets\\default.animTex",
+    "references": [
+      {
+        "guid": "8e2d43a1-6312-e571-1a6b-696cb5057007",
+        "propertyName": "textureSequence"
+      }
+    ]
   }
 ]

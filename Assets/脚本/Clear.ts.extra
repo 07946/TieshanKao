@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "76b28d73-4eda-35ed-34ee-9956b2abce9a",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "Clear",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

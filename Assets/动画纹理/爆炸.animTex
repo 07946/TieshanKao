@@ -15,9 +15,9 @@ serializedProperty:
     playMode: 0
     reverse: false
     textureSequence: {localId: 1, path: 90ff8355-29e9-f257-230d-3ed29eb0e2fb--90ff8355-29e9-f257-230d-3ed29eb0e2fb.seq}
-width: 376
-height: 376
-depth: 1
+width: 0
+height: 0
+depth: 0
 internalFormat:
   __class: InternalFormat
   value: RGBA8
@@ -47,4 +47,3 @@ wrapModeR:
   __class: WrapMode
   value: CLAMP
 maxAnisotropy: 1
-internalTexture: {localId: 1, path: Library/Artifact/90ff8355-29e9-f257-230d-3ed29eb0e2fb/4.png}
